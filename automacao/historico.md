@@ -172,3 +172,6 @@
 - 2026-11-28 12:06 (Brasília) — feed (imagem) 12h — OBRA REAL espelho com perfil de LED (cliente Katia) A/B (feed.jpg) — sem música — media id 17875323831648743
 - 2026-11-28 12:06 (Brasília) — story do feed — story_feed.jpg — media id 18062230805656642
 - 2026-11-28 12:06 (Brasília) — SEM Reel às 12h: o Reel 12h (videoporteiro, voz Iamin) foi retirado da fila pela nova estratégia aprovada pelo João em 27/11 (proibida voz de IA; 4–5 Reels/semana; dia sem Reel não é falha). Os Explica 3D prontos usam voz sintética, então nenhum foi publicado como emergência. João avisado.
+- 2026-11-28 19:14 (Brasília) — carrossel 19h — SOM "3 sinais de ganho errado no amplificador" (carrossel_1..6.jpg) — media id 17906499039655997
+- 2026-11-28 19:14 (Brasília) — story do carrossel — story_carrossel.jpg — media id 17996943248849235
+- 2026-11-28 19:14 (Brasília) — SEM Reel às 19h: o Reel 19h (ganho do amplificador, voz Iamin) foi retirado pela nova estratégia aprovada pelo João em 27/11 (proibida voz de IA; 4–5 Reels/semana). Os Explica 3D prontos usam voz sintética, então nenhum foi publicado como emergência. João avisado.
