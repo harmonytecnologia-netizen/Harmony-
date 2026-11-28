@@ -187,3 +187,5 @@
 | 2026-11-28 | 12h | story do feed | story_feed.jpg | — | 18099382301394459 |
 | 2026-11-28 | 12h | Reel JPC Ensina (capa) | ens003 limpar poeira reel.mp4 | survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18136476134498850 |
 | 2026-11-28 | 12h | story do Reel | reel.mp4 | survival_mode_blue_deer.mp3 | 18114118016098806 |
+| 2026-11-28 | 19h | carrossel (7 slides) | g6c009 Console x PC no GTA 6 | — | 18031275962879814 |
+| 2026-11-28 | 19h | story do carrossel | story_car.jpg | — | 18122675230784820 |
