@@ -182,3 +182,6 @@
 - 2026-11-29 12:05 (Brasília) — feed (imagem) 12h — OBRA REAL posto em Balneário Camboriú "Música da bomba à conveniência" (feed.jpg) — sem música — media id 18352585732270681
 - 2026-11-29 12:05 (Brasília) — story do feed — story_feed.jpg — media id 18049975523832884
 - 2026-11-29 12:05 (Brasília) — SEM Reel às 12h: plano do dia sem Reel (semana 23–29/11 já teve 6 Reels; nova estratégia 4–5/semana aprovada pelo João em 27/11). Os Explica 3D prontos usam voz sintética (proibida), então nenhum foi publicado como emergência. João avisado.
+- 2026-11-29 19:13 (Brasília) — carrossel 19h — AUTOMAÇÃO cena "Boa noite" "9 interruptores antes de dormir?" (carrossel_1..6.jpg) — media id 17945287785388276
+- 2026-11-29 19:13 (Brasília) — story do carrossel — story_carrossel.jpg — media id 18114354659259334
+- 2026-11-29 19:13 (Brasília) — SEM Reel às 19h: plano do dia sem Reel (semana 23–29/11 já teve 6 Reels; nova estratégia 4–5/semana aprovada pelo João em 27/11). Os Explica 3D prontos usam voz sintética (proibida), então nenhum foi publicado como emergência. João avisado.
