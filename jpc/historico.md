@@ -189,3 +189,6 @@
 | 2026-11-28 | 12h | story do Reel | reel.mp4 | survival_mode_blue_deer.mp3 | 18114118016098806 |
 | 2026-11-28 | 19h | carrossel (7 slides) | g6c009 Console x PC no GTA 6 | — | 18031275962879814 |
 | 2026-11-28 | 19h | story do carrossel | story_car.jpg | — | 18122675230784820 |
+| 2026-11-28 | 15h | story próprio | g6s047 | — | 18134918320834101 |
+| 2026-11-28 | 21h | story próprio | g6s048 | — | 18006832923008567 |
+| 2026-11-28 | 21h | story próprio | g6s049 | — | 18152683624549762 |
