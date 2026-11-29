@@ -3238,49 +3238,43 @@
   },
   {
    "grupo": 3,
-   "tema": "pasta %temp%",
-   "gancho": "A pasta que enche teu PC",
-   "destaque": "enche",
-   "capa": "APAGA ISSO DO SEU PC",
-   "capa_dest": "APAGA",
-   "fala_gancho": "Tem uma pasta escondida enchendo teu PC de lixo. Limpa ela assim.",
+   "tema": "o que ocupa espaço e SSD cheio",
+   "gancho": "SSD cheio deixa o PC lento",
+   "destaque": "cheio",
+   "capa": "SSD CHEIO = PC LENTO",
+   "capa_dest": "LENTO",
+   "fala_gancho": "SSD quase cheio deixa o PC lento. Descobre o que tá ocupando espaço.",
    "passos": [
     [
-     "Abre o Executar",
-     "Win + R",
-     "Aperta Windows e R pra abrir o Executar."
+     "Abre o Armazenamento",
+     "Win + I > Sistema > Armazenamento",
+     "Abre Configurações, Sistema, Armazenamento."
     ],
     [
-     "Digita %temp%",
-     "%temp% > OK",
-     "Digita por cento temp por cento e dá OK."
+     "Mostrar mais categorias",
+     "Mostrar mais categorias",
+     "Clica em Mostrar mais categorias. Ele mostra o que pesa."
     ],
     [
-     "Seleciona tudo",
-     "Ctrl + A > Delete",
-     "Aperta Control A e Delete. São só arquivos temporários."
+     "Aplicativos instalados",
+     "Aplicativos > Aplicativos instalados > Classificar por: Tamanho",
+     "Em Aplicativos instalados, classifica por tamanho e desinstala o jogo que você não joga mais."
     ],
     [
-     "Em uso? Ignorar",
-     "Marcar: fazer isso para todos > Ignorar",
-     "Se aparecer arquivo em uso, marca fazer para todos e clica em Ignorar."
-    ],
-    [
-     "Esvazia a Lixeira",
-     "Lixeira > Esvaziar",
-     "No fim, esvazia a Lixeira."
+     "Deixa espaço livre",
+     "Meta: 15–20% livre",
+     "Tenta deixar uns quinze a vinte por cento do SSD livre."
     ]
    ],
    "resumo": [
-    "Win + R",
-    "Digita %temp% e OK",
-    "Ctrl + A e Delete",
-    "Arquivo em uso? Marca 'fazer para todos' e Ignorar",
-    "Esvazia a Lixeira"
+    "Win + I > Sistema > Armazenamento",
+    "Mostrar mais categorias",
+    "Aplicativos > Aplicativos instalados > Classificar por: Tamanho > desinstala o que não usa",
+    "Deixa 15–20% do SSD livre"
    ],
-   "pergunta": "Quantos arquivos tinha na sua? 😅👇",
-   "tags": "#temp #limpezadepc #windows",
-   "fundo_capa": "pexels_mouse_mesa.jpg",
+   "pergunta": "Quanto espaço livre tem no seu? 👇",
+   "tags": "#ssd #armazenamento #pclento",
+   "fundo_capa": "real_20260526_105325.jpg",
    "videos": "pexels",
    "id": "ens007"
   },
@@ -3679,43 +3673,49 @@
   },
   {
    "grupo": 3,
-   "tema": "o que ocupa espaço e SSD cheio",
-   "gancho": "SSD cheio deixa o PC lento",
-   "destaque": "cheio",
-   "capa": "SSD CHEIO = PC LENTO",
-   "capa_dest": "LENTO",
-   "fala_gancho": "SSD quase cheio deixa o PC lento. Descobre o que tá ocupando espaço.",
+   "tema": "pasta %temp%",
+   "gancho": "A pasta que enche teu PC",
+   "destaque": "enche",
+   "capa": "APAGA ISSO DO SEU PC",
+   "capa_dest": "APAGA",
+   "fala_gancho": "Tem uma pasta escondida enchendo teu PC de lixo. Limpa ela assim.",
    "passos": [
     [
-     "Abre o Armazenamento",
-     "Win + I > Sistema > Armazenamento",
-     "Abre Configurações, Sistema, Armazenamento."
+     "Abre o Executar",
+     "Win + R",
+     "Aperta Windows e R pra abrir o Executar."
     ],
     [
-     "Mostrar mais categorias",
-     "Mostrar mais categorias",
-     "Clica em Mostrar mais categorias. Ele mostra o que pesa."
+     "Digita %temp%",
+     "%temp% > OK",
+     "Digita por cento temp por cento e dá OK."
     ],
     [
-     "Aplicativos instalados",
-     "Aplicativos > Classificar por tamanho",
-     "Em Aplicativos, ordena por tamanho e desinstala jogo que você não joga mais."
+     "Seleciona tudo",
+     "Ctrl + A > Delete",
+     "Aperta Control A e Delete. São só arquivos temporários."
     ],
     [
-     "Deixa espaço livre",
-     "Meta: 15–20% livre",
-     "Tenta deixar uns quinze a vinte por cento do SSD livre."
+     "Em uso? Ignorar",
+     "Marcar: fazer isso para todos > Ignorar",
+     "Se aparecer arquivo em uso, marca fazer para todos e clica em Ignorar."
+    ],
+    [
+     "Esvazia a Lixeira",
+     "Lixeira > Esvaziar",
+     "No fim, esvazia a Lixeira."
     ]
    ],
    "resumo": [
-    "Win + I > Sistema > Armazenamento",
-    "Mostrar mais categorias",
-    "Aplicativos > classificar por tamanho > desinstala o que não usa",
-    "Deixa 15–20% do SSD livre"
+    "Win + R",
+    "Digita %temp% e OK",
+    "Ctrl + A e Delete",
+    "Arquivo em uso? Marca 'fazer para todos' e Ignorar",
+    "Esvazia a Lixeira"
    ],
-   "pergunta": "Quanto espaço livre tem no seu? 👇",
-   "tags": "#ssd #armazenamento #pclento",
-   "fundo_capa": "real_20260526_105325.jpg",
+   "pergunta": "Quantos arquivos tinha na sua? 😅👇",
+   "tags": "#temp #limpezadepc #windows",
+   "fundo_capa": "pexels_mouse_mesa.jpg",
    "videos": "pexels",
    "id": "ens017"
   },
