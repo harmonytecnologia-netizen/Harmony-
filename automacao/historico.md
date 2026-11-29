@@ -175,3 +175,5 @@
 - 2026-11-28 19:14 (Brasília) — carrossel 19h — SOM "3 sinais de ganho errado no amplificador" (carrossel_1..6.jpg) — media id 17906499039655997
 - 2026-11-28 19:14 (Brasília) — story do carrossel — story_carrossel.jpg — media id 17996943248849235
 - 2026-11-28 19:14 (Brasília) — SEM Reel às 19h: o Reel 19h (ganho do amplificador, voz Iamin) foi retirado pela nova estratégia aprovada pelo João em 27/11 (proibida voz de IA; 4–5 Reels/semana). Os Explica 3D prontos usam voz sintética, então nenhum foi publicado como emergência. João avisado.
+- 2026-11-28 21:06 (Brasília) — story 15h (publicado na execução das 21h) — story_15h_1.jpg — media id 18123960922976932
+- 2026-11-28 21:06 (Brasília) — story 21h — story_21h_1.jpg — media id 18125990722934609
