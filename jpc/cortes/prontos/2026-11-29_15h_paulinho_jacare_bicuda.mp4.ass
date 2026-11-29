@@ -1,0 +1,83 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Anton,86,&H00FFFFFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:00.53,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}COMO{\r} É QUE
+Dialogue: 0,0:00:00.53,0:00:00.63,L,,0,0,0,,COMO {\c&H4FE1FF&\fscx112\fscy112}É{\r} QUE
+Dialogue: 0,0:00:00.63,0:00:00.68,L,,0,0,0,,COMO É {\c&H4FE1FF&\fscx112\fscy112}QUE{\r}
+Dialogue: 0,0:00:00.67,0:00:00.73,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}EU{\r} SAIO DAQUI
+Dialogue: 0,0:00:00.73,0:00:00.91,L,,0,0,0,,EU {\c&H4FE1FF&\fscx112\fscy112}SAIO{\r} DAQUI
+Dialogue: 0,0:00:00.91,0:00:01.13,L,,0,0,0,,EU SAIO {\c&H4FE1FF&\fscx112\fscy112}DAQUI{\r}
+Dialogue: 0,0:00:01.13,0:00:01.49,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}CARA?{\r} JOGUEI O
+Dialogue: 0,0:00:01.49,0:00:01.73,L,,0,0,0,,CARA? {\c&H4FE1FF&\fscx112\fscy112}JOGUEI{\r} O
+Dialogue: 0,0:00:01.73,0:00:01.79,L,,0,0,0,,CARA? JOGUEI {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:01.79,0:00:01.95,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}CARRO{\r} NA ÁGUA.
+Dialogue: 0,0:00:01.95,0:00:02.11,L,,0,0,0,,CARRO {\c&H4FE1FF&\fscx112\fscy112}NA{\r} ÁGUA.
+Dialogue: 0,0:00:02.11,0:00:02.33,L,,0,0,0,,CARRO NA {\c&H4FE1FF&\fscx112\fscy112}ÁGUA.{\r}
+Dialogue: 0,0:00:02.41,0:00:02.47,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}VOU{\r} MORRER PRO
+Dialogue: 0,0:00:02.47,0:00:02.71,L,,0,0,0,,VOU {\c&H4FE1FF&\fscx112\fscy112}MORRER{\r} PRO
+Dialogue: 0,0:00:02.71,0:00:02.81,L,,0,0,0,,VOU MORRER {\c&H4FE1FF&\fscx112\fscy112}PRO{\r}
+Dialogue: 0,0:00:02.81,0:00:03.71,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}JACARÉ.{\r} OLHA O
+Dialogue: 0,0:00:03.71,0:00:04.13,L,,0,0,0,,JACARÉ. {\c&H4FE1FF&\fscx112\fscy112}OLHA{\r} O
+Dialogue: 0,0:00:04.13,0:00:04.19,L,,0,0,0,,JACARÉ. OLHA {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:04.19,0:00:04.53,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}BICHINHO{\r} AÍ Ó.
+Dialogue: 0,0:00:04.53,0:00:04.69,L,,0,0,0,,BICHINHO {\c&H4FE1FF&\fscx112\fscy112}AÍ{\r} Ó.
+Dialogue: 0,0:00:04.69,0:00:04.83,L,,0,0,0,,BICHINHO AÍ {\c&H4FE1FF&\fscx112\fscy112}Ó.{\r}
+Dialogue: 0,0:00:05.73,0:00:06.15,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}TAMANHINHO{\r} DELE. SERÁ
+Dialogue: 0,0:00:06.15,0:00:07.13,L,,0,0,0,,TAMANHINHO {\c&H4FE1FF&\fscx112\fscy112}DELE.{\r} SERÁ
+Dialogue: 0,0:00:07.13,0:00:07.45,L,,0,0,0,,TAMANHINHO DELE. {\c&H4FE1FF&\fscx112\fscy112}SERÁ{\r}
+Dialogue: 0,0:00:07.45,0:00:07.55,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}QUE{\r} EU CONSIGO
+Dialogue: 0,0:00:07.55,0:00:07.63,L,,0,0,0,,QUE {\c&H4FE1FF&\fscx112\fscy112}EU{\r} CONSIGO
+Dialogue: 0,0:00:07.63,0:00:07.85,L,,0,0,0,,QUE EU {\c&H4FE1FF&\fscx112\fscy112}CONSIGO{\r}
+Dialogue: 0,0:00:07.85,0:00:08.05,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DAR{\r} UMA BICUDA
+Dialogue: 0,0:00:08.05,0:00:08.21,L,,0,0,0,,DAR {\c&H4FE1FF&\fscx112\fscy112}UMA{\r} BICUDA
+Dialogue: 0,0:00:08.21,0:00:08.65,L,,0,0,0,,DAR UMA {\c&H4FE1FF&\fscx112\fscy112}BICUDA{\r}
+Dialogue: 0,0:00:08.65,0:00:10.15,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NO...{\r} DAR UMA
+Dialogue: 0,0:00:11.04,0:00:11.42,L,,0,0,0,,NO... {\c&H4FE1FF&\fscx112\fscy112}DAR{\r} UMA
+Dialogue: 0,0:00:11.42,0:00:11.54,L,,0,0,0,,NO... DAR {\c&H4FE1FF&\fscx112\fscy112}UMA{\r}
+Dialogue: 0,0:00:11.54,0:00:11.88,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}BICUDA{\r} NO JACARÉ
+Dialogue: 0,0:00:11.88,0:00:12.02,L,,0,0,0,,BICUDA {\c&H4FE1FF&\fscx112\fscy112}NO{\r} JACARÉ
+Dialogue: 0,0:00:12.02,0:00:12.38,L,,0,0,0,,BICUDA NO {\c&H4FE1FF&\fscx112\fscy112}JACARÉ{\r}
+Dialogue: 0,0:00:12.38,0:00:12.48,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}E{\r} FUGIR? AÍ
+Dialogue: 0,0:00:12.48,0:00:13.88,L,,0,0,0,,E {\c&H4FE1FF&\fscx112\fscy112}FUGIR?{\r} AÍ
+Dialogue: 0,0:00:13.88,0:00:14.30,L,,0,0,0,,E FUGIR? {\c&H4FE1FF&\fscx112\fscy112}AÍ{\r}
+Dialogue: 0,0:00:14.30,0:00:15.08,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}CORRE!{\r} AI NÃO
+Dialogue: 0,0:00:15.08,0:00:15.26,L,,0,0,0,,CORRE! {\c&H4FE1FF&\fscx112\fscy112}AI{\r} NÃO
+Dialogue: 0,0:00:15.26,0:00:15.42,L,,0,0,0,,CORRE! AI {\c&H4FE1FF&\fscx112\fscy112}NÃO{\r}
+Dialogue: 0,0:00:15.42,0:00:16.92,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DÁ!{\r} NÃO DÁ,
+Dialogue: 0,0:00:16.96,0:00:17.38,L,,0,0,0,,DÁ! {\c&H4FE1FF&\fscx112\fscy112}NÃO{\r} DÁ,
+Dialogue: 0,0:00:17.38,0:00:17.54,L,,0,0,0,,DÁ! NÃO {\c&H4FE1FF&\fscx112\fscy112}DÁ,{\r}
+Dialogue: 0,0:00:17.58,0:00:17.68,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NÃO{\r} DÁ, NÃO
+Dialogue: 0,0:00:17.68,0:00:17.90,L,,0,0,0,,NÃO {\c&H4FE1FF&\fscx112\fscy112}DÁ,{\r} NÃO
+Dialogue: 0,0:00:17.90,0:00:18.02,L,,0,0,0,,NÃO DÁ, {\c&H4FE1FF&\fscx112\fscy112}NÃO{\r}
+Dialogue: 0,0:00:18.02,0:00:18.18,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DÁ,{\r} NÃO DÁ!
+Dialogue: 0,0:00:18.18,0:00:18.28,L,,0,0,0,,DÁ, {\c&H4FE1FF&\fscx112\fscy112}NÃO{\r} DÁ!
+Dialogue: 0,0:00:18.28,0:00:18.44,L,,0,0,0,,DÁ, NÃO {\c&H4FE1FF&\fscx112\fscy112}DÁ!{\r}
+Dialogue: 0,0:00:19.22,0:00:20.72,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}CORRE!{\r} VIM POR
+Dialogue: 0,0:00:21.34,0:00:21.76,L,,0,0,0,,CORRE! {\c&H4FE1FF&\fscx112\fscy112}VIM{\r} POR
+Dialogue: 0,0:00:21.76,0:00:21.90,L,,0,0,0,,CORRE! VIM {\c&H4FE1FF&\fscx112\fscy112}POR{\r}
+Dialogue: 0,0:00:21.90,0:00:22.16,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}TRÁS{\r} DELE, DAR
+Dialogue: 0,0:00:22.16,0:00:22.46,L,,0,0,0,,TRÁS {\c&H4FE1FF&\fscx112\fscy112}DELE,{\r} DAR
+Dialogue: 0,0:00:22.46,0:00:22.51,L,,0,0,0,,TRÁS DELE, {\c&H4FE1FF&\fscx112\fscy112}DAR{\r}
+Dialogue: 0,0:00:22.50,0:00:22.62,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}UMA{\r} BICUDA NELE,
+Dialogue: 0,0:00:22.62,0:00:22.94,L,,0,0,0,,UMA {\c&H4FE1FF&\fscx112\fscy112}BICUDA{\r} NELE,
+Dialogue: 0,0:00:22.94,0:00:23.22,L,,0,0,0,,UMA BICUDA {\c&H4FE1FF&\fscx112\fscy112}NELE,{\r}
+Dialogue: 0,0:00:23.22,0:00:23.38,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NÃO{\r} DÁ? DÁ
+Dialogue: 0,0:00:23.38,0:00:24.88,L,,0,0,0,,NÃO {\c&H4FE1FF&\fscx112\fscy112}DÁ?{\r} DÁ
+Dialogue: 0,0:00:28.80,0:00:29.22,L,,0,0,0,,NÃO DÁ? {\c&H4FE1FF&\fscx112\fscy112}DÁ{\r}
+Dialogue: 0,0:00:29.22,0:00:29.50,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SIM!{\r} AI NÃO!
+Dialogue: 0,0:00:29.50,0:00:30.10,L,,0,0,0,,SIM! {\c&H4FE1FF&\fscx112\fscy112}AI{\r} NÃO!
+Dialogue: 0,0:00:30.10,0:00:31.60,L,,0,0,0,,SIM! AI {\c&H4FE1FF&\fscx112\fscy112}NÃO!{\r}
+Dialogue: 0,0:00:32.72,0:00:34.22,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}AI!{\r} ROCKSTAR? ISSO
+Dialogue: 0,0:00:35.98,0:00:37.48,L,,0,0,0,,AI! {\c&H4FE1FF&\fscx112\fscy112}ROCKSTAR?{\r} ISSO
+Dialogue: 0,0:00:37.90,0:00:38.24,L,,0,0,0,,AI! ROCKSTAR? {\c&H4FE1FF&\fscx112\fscy112}ISSO{\r}
+Dialogue: 0,0:00:38.24,0:00:38.44,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}TÁ{\r} MEIO GORE!
+Dialogue: 0,0:00:38.44,0:00:38.56,L,,0,0,0,,TÁ {\c&H4FE1FF&\fscx112\fscy112}MEIO{\r} GORE!
+Dialogue: 0,0:00:38.56,0:00:39.10,L,,0,0,0,,TÁ MEIO {\c&H4FE1FF&\fscx112\fscy112}GORE!{\r}
