@@ -200,3 +200,4 @@
 | 2026-11-29 | 12h | story do feed | story_feed.jpg | — | 18013533575776740 |
 | 2026-11-29 | 12h | Reel JPC Ensina (capa) | ens004 PC liga e não dá vídeo reel.mp4 | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18424913422158766 |
 | 2026-11-29 | 12h | story do Reel | reel.mp4 | spontaneous_rodina.mp3 | 18085215404401638 |
+| 2026-11-29 | 14h52 | Reel corte GTA 6 | Paulinho: bicuda no jacaré, jacaré pegou ele (ivjSsjiHbZA 1:59:30–2:00:32, 3 pedaços) | capa 2026-11-29_15h_paulinho_jacare_bicuda.jpg; bad_news_steve_kane.mp3 | 18157853737604623 (story 18131134093834386) |
