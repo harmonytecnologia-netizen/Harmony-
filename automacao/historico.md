@@ -178,3 +178,4 @@
 - 2026-11-28 21:06 (Brasília) — story 15h (publicado na execução das 21h) — story_15h_1.jpg — media id 18123960922976932
 - 2026-11-28 21:06 (Brasília) — story 21h — story_21h_1.jpg — media id 18125990722934609
 - 2026-11-28 21h50 (Brasília) — CONFERÊNCIA Windsor — dia 28/11 completo pela nova estratégia: 1 feed (12h06 obra real espelho LED), 1 carrossel (19h13 3 sinais de ganho errado), 0 Reels (retirados pela nova estratégia de 27/11; semana 23–29/11 já teve 6 Reels), 5 stories (3 próprios: 09h05, 21h06, 21h06 + feed e carrossel; o das 15h saiu na rodada das 21h). Sem série em partes hoje. Métricas de 2 posts de 27/11 em aprendizados.md (feed Pousada 31/21; carrossel câmera 30/8 — capa sem número de novo abaixo). Fila 29 e 30/11 completas; **01/12 sem plano** → João avisado. Windsor OK (cache, plano TRIAL). Parcial <10 h: feed espelho 26/17, carrossel ganho 13/6.
+- 2026-11-29 09h · story · suíte com ar no app (obra real Itajaí) · media 18144272962619908
