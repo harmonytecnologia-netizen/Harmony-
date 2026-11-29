@@ -192,3 +192,4 @@
 | 2026-11-28 | 15h | story próprio | g6s047 | — | 18134918320834101 |
 | 2026-11-28 | 21h | story próprio | g6s048 | — | 18006832923008567 |
 | 2026-11-28 | 21h | story próprio | g6s049 | — | 18152683624549762 |
+| 2026-11-28 | 21h54 | conferência diária | Windsor OK (Trial, cache): 1 feed (imagem) 12h + 1 carrossel 19h + Reel JPC Ensina ens003; 8 stories (5 próprios: 2 das 09h, 15h g6s047 saiu atrasado às 21h10, 2 das 21h; + story do feed, do Reel e do carrossel). Sábado, Reel não obrigatório. Meta OK. Fila 29/11–01/12 completa, 54 links raw 200 | — | — |
