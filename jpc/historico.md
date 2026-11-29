@@ -196,3 +196,7 @@
 | 2026-11-29 | 07h20 | produção diária | Fila 29/11–02/12 completa. 29/11–01/12 já tinham Reel 12h JPC Ensina com capa (hoje ens004 PC liga e não dá vídeo). 02/12 criado: feed g6f014 'Fonte pro GTA 6', carrossel g6c013 'Configs que mais pesam em mundo aberto', stories g6s065–069, Reel ens007 'o que ocupa espaço e SSD cheio' (4 passos, 29,3 s, capa 'SSD CHEIO = PC LENTO'; survival_mode_blue_deer.mp3 — biblioteca só tem 5 músicas). Trocada no banco a ordem de '%temp%' (agora ens017, ~12/12) para não repetir 'arquivos temporários' de 27/11 em 14 dias; caminho Aplicativos > Aplicativos instalados > Classificar por: Tamanho conferido. GTA 6: sem versão PC/requisito oficial (Q1 2027 é só rumor, conferido) | — | — |
 | 2026-11-29 | 09h | story próprio | g6s050 | — | 17957205225340599 |
 | 2026-11-29 | 09h | story próprio | g6s051 | — | 18214620934366899 |
+| 2026-11-29 | 12h | feed (imagem) | g6f011 feed.jpg | — | 18405910381206735 |
+| 2026-11-29 | 12h | story do feed | story_feed.jpg | — | 18013533575776740 |
+| 2026-11-29 | 12h | Reel JPC Ensina (capa) | ens004 PC liga e não dá vídeo reel.mp4 | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18424913422158766 |
+| 2026-11-29 | 12h | story do Reel | reel.mp4 | spontaneous_rodina.mp3 | 18085215404401638 |
