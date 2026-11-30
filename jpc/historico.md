@@ -203,3 +203,6 @@
 | 2026-11-29 | 14h52 | Reel corte GTA 6 | Paulinho: bicuda no jacaré, jacaré pegou ele (ivjSsjiHbZA 1:59:30–2:00:32, 3 pedaços) | capa 2026-11-29_15h_paulinho_jacare_bicuda.jpg; bad_news_steve_kane.mp3 | 18157853737604623 (story 18131134093834386) |
 | 2026-11-29 | 19h | carrossel (7 slides) | g6c010 car_01–07.jpg | — | 18652928596046203 |
 | 2026-11-29 | 19h | story do carrossel | story_car.jpg | — | 18353717632271655 |
+| 2026-11-29 | 15h (atrasado, às 21h) | story próprio | g6s052 | — | 18150170584598144 |
+| 2026-11-29 | 21h | story próprio | g6s053 | — | 18097100339677966 |
+| 2026-11-29 | 21h | story próprio | g6s054 | — | 18122722166054136 |
