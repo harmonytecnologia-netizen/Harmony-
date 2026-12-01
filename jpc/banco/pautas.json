@@ -2471,7 +2471,7 @@
   {
    "id": "g6s079",
    "tipo": "noticia",
-   "texto": "A JPC está no modo GTA 6: dica de PC todo dia até ele chegar ao PC."
+   "texto": "GTA 6 já ganhou a 2ª atualização no console: mais de 100 bugs corrigidos. No PC, ainda sem data."
   },
   {
    "id": "g6s080",
@@ -3337,8 +3337,8 @@
    "passos": [
     [
      "Anota o código",
-     "Código de parada (stop code)",
-     "Tira foto do código de parada que aparece na tela. Ele diz a pista."
+     "Código de parada (tela azul ou preta)",
+     "Tira foto do código de parada que aparece na tela, azul ou preta no Windows 11 novo. Ele diz a pista."
     ],
     [
      "Desfaz a última mudança",

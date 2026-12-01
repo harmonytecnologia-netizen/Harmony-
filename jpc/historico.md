@@ -206,3 +206,4 @@
 | 2026-11-29 | 15h (atrasado, às 21h) | story próprio | g6s052 | — | 18150170584598144 |
 | 2026-11-29 | 21h | story próprio | g6s053 | — | 18097100339677966 |
 | 2026-11-29 | 21h | story próprio | g6s054 | — | 18122722166054136 |
+| 2026-12-01 | 07h35 | produção diária | Fila 01–04/12 completa. 01–02/12 já tinham Reel 12h JPC Ensina com capa (hoje ens006 verificação offline do Defender). 03/12: feed/carrossel/stories g6s070–074 + Reel ens008 RAM no slot certo/dual channel (5 passos, 34,5 s, foto real da placa na capa; spontaneous_rodina.mp3). 04/12: g6s075–079 + Reel ens009 tela azul (4 passos, 29,6 s; ego_chall_blue_deer.mp3) — passo 1 ajustado p/ "tela azul ou preta" (Windows 11 novo mostra tela preta). Story g6s079 = notícia da 2ª atualização do GTA 6 (30/11, 100+ correções, só console). GTA 6: sem versão PC/requisito oficial (conferido) | — | — |

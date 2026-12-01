@@ -114,7 +114,7 @@ g6_stories=[
  ("pergunta","O que você acha que vai pesar mais no GTA 6 no PC?"),
  ("ab","Mouse e teclado|Controle"),
  ("curiosidade","Hz é do monitor, FPS é do PC. Os dois juntos deixam o jogo liso."),
- ("noticia","A JPC está no modo GTA 6: dica de PC todo dia até ele chegar ao PC."),
+ ("noticia","GTA 6 já ganhou a 2ª atualização no console: mais de 100 bugs corrigidos. No PC, ainda sem data."),
 ]
 
 # Reels próprios (1 por dia na chave 12h). Texto animado + narração Piper + música da biblioteca.

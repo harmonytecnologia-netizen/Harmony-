@@ -93,7 +93,7 @@ ensina=[
   "pergunta":"O seu tá em dual channel? 👇","tags":"#memoriaram #dualchannel #upgrade","fundo_capa":"real_20260604_121703.jpg","videos":"reais"},
  {"grupo":5,"tema":"tela azul","gancho":"Tela azul? Não entra em pânico","destaque":"Tela azul","capa":"TELA AZUL? FAZ ISSO","capa_dest":"TELA AZUL",
   "fala_gancho":"Deu tela azul? Calma. Faz isso antes de formatar.",
-  "passos":[("Anota o código","Código de parada (stop code)","Tira foto do código de parada que aparece na tela. Ele diz a pista."),
+  "passos":[("Anota o código","Código de parada (tela azul ou preta)","Tira foto do código de parada que aparece na tela, azul ou preta no Windows 11 novo. Ele diz a pista."),
             ("Desfaz a última mudança","Driver ou programa novo","Instalou driver ou programa novo? Desinstala ou volta a versão anterior."),
             ("Atualiza Windows e drivers","Configurações > Windows Update","Roda o Windows Update e atualiza o driver de vídeo no site oficial."),
             ("Testa a memória","Iniciar > Diagnóstico de Memória do Windows","Pesquisa Diagnóstico de Memória do Windows e manda reiniciar e verificar.")],
