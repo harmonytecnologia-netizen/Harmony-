@@ -193,3 +193,8 @@
 - 2026-12-01 12:12 (Brasília) — story do feed — story_feed.jpg — media id 17894882139621889
 - 2026-12-01 12:12 (Brasília) — Reel MOVE Explica 3D 12h — SOM ganho do amplificador "Volume no meio e já distorce?" (reel_12h.mp4; render pronto de animacoes/explica_ganho_3d nunca publicado, SEM a voz de IA e com o selo da Iamin apagado — só texto + música, conforme a nova estratégia) — música Stake Out — Alex Jones, Xander Jones — media id 17983220150919109 (2ª tentativa; 1ª deu container ERROR)
 - 2026-12-01 12:12 (Brasília) — story do Reel — reel_12h.mp4 — música Stake Out — Alex Jones, Xander Jones — media id 18145138054624885
+- 2026-12-01 19:16 (Brasília) — EMERGÊNCIA 19h (plano de 01/12 sem chave "19h").
+- 2026-12-01 19:16 (Brasília) — carrossel 19h — REDE "40 aparelhos no seu Wi-Fi?" (carrossel_1..6.jpg, pronto em fila/2026-11-30, nunca publicado) — media id 18031010126860337
+- 2026-12-01 19:16 (Brasília) — story do carrossel — story_carrossel.jpg — media id 17911015152599740
+- 2026-12-01 19:16 (Brasília) — Reel MOVE Explica 3D 19h — SEGURANÇA câmera no Wi-Fi × cabo PoE "Sua câmera trava quando alguém chega?" (reel_19h.mp4; render pronto de animacoes/explica_camera_poe_3d, nunca publicado, SEM voz de IA e com o selo da Iamin apagado — só texto + música) — música Ten — Anno Domini Beats — media id 18113033780637657
+- 2026-12-01 19:16 (Brasília) — story do Reel — reel_19h.mp4 — música Ten — Anno Domini Beats — media id 18119650976029291
