@@ -7,5 +7,28 @@
    "arquivo": "story_09h_1.jpg"
   }
  ],
- "publicado_09h": true
+ "publicado_09h": true,
+ "tema_12h": "EMERGÊNCIA 12h (sem chave 12h): feed OBRA REAL cabo de rede antes do gesso (pronto em fila/2026-11-30, que não foi publicado) + Reel MOVE Explica 3D ganho do amplificador (pronto, nunca publicado) sem a voz de IA e sem selo da Iamin, só texto + música Stake Out.",
+ "musica_reel": "12h: Stake Out — Alex Jones, Xander Jones (Biblioteca de áudio do YouTube)",
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "O cabo de rede nasce antes do gesso. 🔌\n\nTV, câmeras e access points funcionam melhor no cabo — e o melhor momento de passar esse cabo é antes do forro e da parede fecharem. Depois, só tomada e acabamento, sem canaleta e sem improviso.\n\nSua obra está em qual etapa? Comenta 👇 Salve para a sua obra. Projeto de rede pelo direct.\n\nObra real MOVE.\n\n#RedeEstruturada #Obra #CasaInteligente #WiFi #Reforma #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 8000,
+   "legenda": "Volume no meio e o som já distorce? 🔊\n\nOlha o botão de GANHO do amplificador. No máximo, a onda é cortada: o som racha e o tweeter esquenta.\n\nO certo: com a fonte em ~80%, subir o ganho só até antes de distorcer. Mesmo volume, som limpo.\n\nSeu ganho está no máximo? Comenta: SIM ou NÃO 👇 Salve para conferir no seu som.\n\nMOVE Explica.\n\n#HomeTheater #SomAmbiente #Amplificador #ProjetoDeSom #Hifi #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ]
 }
