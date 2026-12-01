@@ -1,0 +1,10 @@
+{
+ "tema": "EMERGÊNCIA (fila vazia em 01/12): story 09h dica de obra — som e rede em eletroduto próprio, fora do tubo da elétrica (quadro real de obra).",
+ "plano_b": true,
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ]
+}
