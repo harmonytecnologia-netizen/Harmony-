@@ -1494,6 +1494,136 @@
      "b": "Placa de vídeo atualizada pelo site oficial."
     }
    ]
+  },
+  {
+   "id": "g6c022",
+   "capa": "GTA 6: as atualizações até agora",
+   "slides": [
+    {
+     "t": "Lançamento",
+     "b": "19/11: saiu só no PS5 e Xbox Series X|S."
+    },
+    {
+     "t": "2ª atualização",
+     "b": "30/11: mais de 100 correções de bugs no console."
+    },
+    {
+     "t": "Polêmica",
+     "b": "Parte da galera reclamou de mudança no visual depois do patch."
+    },
+    {
+     "t": "PC",
+     "b": "Ainda sem versão, data ou requisito oficial."
+    },
+    {
+     "t": "Enquanto isso",
+     "b": "Deixa o PC em dia: driver, SSD com espaço e memória em dual channel."
+    }
+   ]
+  },
+  {
+   "id": "g6c023",
+   "capa": "SSD cheio deixa o jogo travando",
+   "slides": [
+    {
+     "t": "Por quê",
+     "b": "SSD lotado fica mais lento pra gravar e ler."
+    },
+    {
+     "t": "Folga",
+     "b": "Deixe uns 15–20% livres (dica geral)."
+    },
+    {
+     "t": "Ver o que ocupa",
+     "b": "Configurações > Sistema > Armazenamento."
+    },
+    {
+     "t": "Limpar",
+     "b": "Limpeza recomendada e Sensor de Armazenamento."
+    },
+    {
+     "t": "Upgrade",
+     "b": "Jogo grande pede SSD maior: manda ORÇAMENTO."
+    }
+   ]
+  },
+  {
+   "id": "g6c024",
+   "capa": "Antes de comprar peça: 5 perguntas",
+   "slides": [
+    {
+     "t": "1",
+     "b": "Qual jogo e em qual resolução você joga?"
+    },
+    {
+     "t": "2",
+     "b": "Sua fonte aguenta a peça nova?"
+    },
+    {
+     "t": "3",
+     "b": "Cabe no gabinete? Mede antes."
+    },
+    {
+     "t": "4",
+     "b": "A placa-mãe é compatível?"
+    },
+    {
+     "t": "5",
+     "b": "Qual peça está segurando o PC hoje? Gerenciador de Tarefas mostra."
+    }
+   ]
+  },
+  {
+   "id": "g6c025",
+   "capa": "Mundo aberto: o que pesa no PC (estimativa)",
+   "slides": [
+    {
+     "t": "Cidade cheia",
+     "b": "Muito carro e gente puxa o processador."
+    },
+    {
+     "t": "Textura alta",
+     "b": "Gasta memória da placa de vídeo (VRAM)."
+    },
+    {
+     "t": "Distância de visão",
+     "b": "Mais coisa na tela = mais trabalho pra placa."
+    },
+    {
+     "t": "Carregamento",
+     "b": "SSD NVMe ajuda a carregar o mapa sem engasgo."
+    },
+    {
+     "t": "Resumo",
+     "b": "Estimativa JPC com base em jogos de mundo aberto atuais. Nada oficial do GTA 6 no PC."
+    }
+   ]
+  },
+  {
+   "id": "g6c026",
+   "capa": "Cuidados com o PC no verão",
+   "slides": [
+    {
+     "t": "Calor",
+     "b": "Peça quente perde desempenho e vida útil."
+    },
+    {
+     "t": "Poeira",
+     "b": "Limpa os filtros do gabinete com o PC desligado da tomada."
+    },
+    {
+     "t": "Lugar",
+     "b": "Nada de PC dentro de armário fechado."
+    },
+    {
+     "t": "Energia",
+     "b": "Filtro de linha bom ou nobreak contra pico de luz."
+    },
+    {
+     "t": "Esquentando muito?",
+     "b": "Manda TÉCNICO no Direct que a gente vê."
+    }
+   ]
   }
  ],
  "stories": [

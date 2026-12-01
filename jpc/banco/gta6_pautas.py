@@ -283,3 +283,12 @@ g6_stories[30:30]=[
 _g=[x for x in g6_feed if x["titulo"] in ("44,9 milhões? Estimativa","PC em 2027? É rumor")]
 for x in _g: g6_feed.remove(x)
 g6_feed[8:8]=[_g[1],_g[0]] if _g[0]["titulo"].startswith("PC") else _g
+
+# 01/12/2026: +5 carrosséis (banco estava com 6 dias)
+g6_car+=[
+ {"capa":"GTA 6: as atualizações até agora","slides":[("Lançamento","19/11: saiu só no PS5 e Xbox Series X|S."),("2ª atualização","30/11: mais de 100 correções de bugs no console."),("Polêmica","Parte da galera reclamou de mudança no visual depois do patch."),("PC","Ainda sem versão, data ou requisito oficial."),("Enquanto isso","Deixa o PC em dia: driver, SSD com espaço e memória em dual channel.")]},
+ {"capa":"SSD cheio deixa o jogo travando","slides":[("Por quê","SSD lotado fica mais lento pra gravar e ler."),("Folga","Deixe uns 15–20% livres (dica geral)."),("Ver o que ocupa","Configurações > Sistema > Armazenamento."),("Limpar","Limpeza recomendada e Sensor de Armazenamento."),("Upgrade","Jogo grande pede SSD maior: manda ORÇAMENTO.")]},
+ {"capa":"Antes de comprar peça: 5 perguntas","slides":[("1","Qual jogo e em qual resolução você joga?"),("2","Sua fonte aguenta a peça nova?"),("3","Cabe no gabinete? Mede antes."),("4","A placa-mãe é compatível?"),("5","Qual peça está segurando o PC hoje? Gerenciador de Tarefas mostra.")]},
+ {"capa":"Mundo aberto: o que pesa no PC (estimativa)","slides":[("Cidade cheia","Muito carro e gente puxa o processador."),("Textura alta","Gasta memória da placa de vídeo (VRAM)."),("Distância de visão","Mais coisa na tela = mais trabalho pra placa."),("Carregamento","SSD NVMe ajuda a carregar o mapa sem engasgo."),("Resumo","Estimativa JPC com base em jogos de mundo aberto atuais. Nada oficial do GTA 6 no PC.")]},
+ {"capa":"Cuidados com o PC no verão","slides":[("Calor","Peça quente perde desempenho e vida útil."),("Poeira","Limpa os filtros do gabinete com o PC desligado da tomada."),("Lugar","Nada de PC dentro de armário fechado."),("Energia","Filtro de linha bom ou nobreak contra pico de luz."),("Esquentando muito?","Manda TÉCNICO no Direct que a gente vê.")]},
+]
