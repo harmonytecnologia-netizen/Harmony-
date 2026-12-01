@@ -188,3 +188,8 @@
 - 2026-11-29 21:06 (Brasília) — story 15h (publicado na execução das 21h) — enquete TV × telão (obra real BC) — story_15h_1.jpg — media id 18115332752224086
 - 2026-11-29 21:06 (Brasília) — story 21h — cinema de domingo — story_21h_1.jpg — media id 18139283339495208
 - 2026-12-01 09:06 (rodada 09h) · 09h · story EMERGÊNCIA (fila 01/12 vazia) · dica de obra: som e rede em eletroduto próprio, fora do tubo da elétrica (quadro real obra_quadro_22) · story_09h_1.jpg · media 18139992643779058
+- 2026-12-01 12:12 (Brasília) — EMERGÊNCIA 12h (plano de 01/12 sem chave "12h"). Obs.: a fila de 30/11 inteira NÃO foi publicada (sem registro e sem post no Windsor); o feed pronto de 30/11 foi reaproveitado hoje.
+- 2026-12-01 12:12 (Brasília) — feed (imagem) 12h — OBRA REAL cabo de rede antes do gesso "O cabo de rede nasce antes do gesso" (feed.jpg, pronto em fila/2026-11-30, nunca publicado) — sem música — media id 18036435506913278 (2ª tentativa; a 1ª falhou: Instagram não baixou o link raw)
+- 2026-12-01 12:12 (Brasília) — story do feed — story_feed.jpg — media id 17894882139621889
+- 2026-12-01 12:12 (Brasília) — Reel MOVE Explica 3D 12h — SOM ganho do amplificador "Volume no meio e já distorce?" (reel_12h.mp4; render pronto de animacoes/explica_ganho_3d nunca publicado, SEM a voz de IA e com o selo da Iamin apagado — só texto + música, conforme a nova estratégia) — música Stake Out — Alex Jones, Xander Jones — media id 17983220150919109 (2ª tentativa; 1ª deu container ERROR)
+- 2026-12-01 12:12 (Brasília) — story do Reel — reel_12h.mp4 — música Stake Out — Alex Jones, Xander Jones — media id 18145138054624885

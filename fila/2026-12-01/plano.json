@@ -30,5 +30,6 @@
    "acao": "create_story",
    "arquivo": "reel_12h.mp4"
   }
- ]
+ ],
+ "publicado_12h": true
 }
