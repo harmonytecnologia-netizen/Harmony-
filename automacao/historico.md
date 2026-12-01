@@ -187,3 +187,4 @@
 - 2026-11-29 19:13 (Brasília) — SEM Reel às 19h: plano do dia sem Reel (semana 23–29/11 já teve 6 Reels; nova estratégia 4–5/semana aprovada pelo João em 27/11). Os Explica 3D prontos usam voz sintética (proibida), então nenhum foi publicado como emergência. João avisado.
 - 2026-11-29 21:06 (Brasília) — story 15h (publicado na execução das 21h) — enquete TV × telão (obra real BC) — story_15h_1.jpg — media id 18115332752224086
 - 2026-11-29 21:06 (Brasília) — story 21h — cinema de domingo — story_21h_1.jpg — media id 18139283339495208
+- 2026-12-01 09:06 (rodada 09h) · 09h · story EMERGÊNCIA (fila 01/12 vazia) · dica de obra: som e rede em eletroduto próprio, fora do tubo da elétrica (quadro real obra_quadro_22) · story_09h_1.jpg · media 18139992643779058
