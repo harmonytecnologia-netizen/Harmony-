@@ -31,5 +31,35 @@
    "arquivo": "reel_12h.mp4"
   }
  ],
- "publicado_12h": true
+ "publicado_12h": true,
+ "tema_19h": "EMERGÊNCIA 19h (sem chave 19h): carrossel REDE \"40 aparelhos no seu Wi-Fi?\" (pronto em fila/2026-11-30, nunca publicado) + Reel MOVE Explica 3D SEGURANÇA câmera no Wi-Fi × cabo PoE (render pronto de animacoes/explica_camera_poe_3d, nunca publicado) sem voz de IA e sem selo da Iamin, só texto + música Ten.",
+ "musica_reel_19h": "Ten — Anno Domini Beats (Biblioteca de áudio do YouTube)",
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg",
+    "carrossel_6.jpg"
+   ],
+   "legenda": "40 aparelhos no seu Wi-Fi? TV, câmeras, celulares, assistentes de voz, ar-condicionado… a conta sobe rápido. 📶\n\n01 · Roteador da operadora fechado no nicho perde sinal e não dá conta.\n02 · O que não se mexe vai no cabo: TV e câmeras.\n03 · Access point no teto, um por área, com cabo — no lugar do repetidor na tomada.\n04 · Rede separada para visitas e para a automação.\n\nE o jeito certo: rack organizado, cabos identificados e nobreak.\n\nQuantos aparelhos tem aí? Chuta um número 👇 Salve e envie para quem está em obra. Projeto de rede pelo direct.\n\nImagens conceito.\n\n#RedeEstruturada #WiFi #CasaInteligente #AccessPoint #BalneárioCamboriú #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_19h.mp4",
+   "thumb_offset": 1000,
+   "legenda": "Sua câmera trava justo quando alguém chega? 📹\n\nWi-Fi fraco = imagem congelada. Longe do roteador, o sinal não chega e a gravação falha no momento que importa.\n\nO certo: cabo de rede com PoE até a câmera. Energia e imagem no mesmo cabo, direto do rack. Grava sem travar, dia e noite.\n\nA sua é no cabo ou no Wi-Fi? Comenta 👇 Salve para conferir na sua obra.\n\nMOVE Explica.\n\n#Segurança #CameraDeSeguranca #PoE #RedeEstruturada #CasaInteligente #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_19h.mp4"
+  }
+ ]
 }
