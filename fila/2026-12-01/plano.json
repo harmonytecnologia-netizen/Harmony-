@@ -62,5 +62,12 @@
    "arquivo": "reel_19h.mp4"
   }
  ],
- "publicado_19h": true
+ "publicado_19h": true,
+ "tema_21h": "EMERGÊNCIA 21h (sem chaves 15h/21h): story SOM AMBIENTE \"Só a música aparece.\" — caixa embutida no forro (ChatGPT b7, pronto em 30/11 e nunca publicado; re-renderizado para terça). Ambiente conceito.",
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
 }
