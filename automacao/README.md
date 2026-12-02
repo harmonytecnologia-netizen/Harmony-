@@ -235,6 +235,7 @@ Planilha "Cronograma Instagram MOVE": https://claude.ai/artifact/U6qvqshwLh2DwVR
 ## Aprendizados das métricas (18/11/2026 — feeds projeto real × ambiente conceito)
 - Padrão em 5 feeds de imagem (12–17/11): os 2 com foto de PROJETO/OBRA REAL (área gourmet 14/11, cozinha LED 15/11) fizeram 36–38 views / 21–25 contas; os 3 de AMBIENTE CONCEITO (suíte 12/11, boa noite 13/11, dia de instalação 17/11) fizeram 15–31 views / 11–12 contas. Todos com 0 interação.
 - Regra: o feed das 12h usa foto de projeto/obra real da MOVE sempre que houver (quadros de vídeo real com mais de 7 dias servem); ambiente conceito só quando não houver nenhuma real disponível, e sempre com pergunta/dor grande na arte.
+- **Atualização 01/12 (3+ posts):** os 3 melhores feeds do perfil são obra real: Candeias BC 89/51, posto BC 75/50, espelho LED A×B 64/45 — ~3x os de conceito (22–27 / 14–15). Negócio conhecido do litoral com a cidade no texto é o melhor tema de feed. Mas TODOS os 7 feeds de obra real tiveram 0 curtidas/comentários: o alcance veio, a conversa não. Próximo teste (1 mudança): pergunta de resposta em 1 toque na arte e na legenda ("Manda um 🔊 se quer assim").
 
 ## Aprendizados das métricas (19/11/2026 — 6 carrosséis 13–18/11)
 - Padrão em 6 carrosséis (projetor×TV 13/11 21h, rack 14/11 19h, fio neutro 17/11 15h, TV na medida 18/11 19h e outros): 5–14 contas e ZERO curtida/salvo/envio em todos. Horário (15h, 19h, 21h) e tema prático não mudaram nada; a capa de "título + ambiente" não é mostrada além da base.

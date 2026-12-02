@@ -68,7 +68,12 @@
   {
    "acao": "create_story",
    "arquivo": "story_21h_1.jpg"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_2.jpg"
   }
  ],
- "publicado_21h": true
+ "publicado_21h": true,
+ "tema_21h_extra": "CONFERÊNCIA 21h50: só 2 stories próprios no dia → publicado o 3º: enquete \"Sua TV está no cabo ou no Wi-Fi?\" (story 15h de 30/11, nunca publicado; quadro real de obra)."
 }
