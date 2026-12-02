@@ -7,5 +7,28 @@
    "arquivo": "story_09h_1.jpg"
   }
  ],
- "publicado_09h": true
+ "publicado_09h": true,
+ "tema_12h": "EMERGÊNCIA 12h (sem chave 12h): feed AUTOMAÇÃO cena Pôr do sol \"Um toque e a sala entra no clima.\" (ChatGPT img_1122/c4, usada em 22/11, layout premium novo; ambiente conceito) + Reel MOVE Explica SEGURANÇA videoporteiro no celular (render pronto de animacoes/seguranca_videoporteiro, nunca publicado — único Explica pronto fora dos últimos 30 dias; SEM voz de IA e sem selo da Iamin, só texto + música Free Advice).",
+ "musica_reel": "12h: Free Advice — Chris von Sneidern (Biblioteca de áudio do YouTube)",
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Um toque e a sala entra no clima. 🌅\n\nCena \"Pôr do sol\": a luz baixa sozinha, a cortina fecha até a metade e a música começa no volume certo. Um botão no teclado, no app ou por voz — sem passar de interruptor em interruptor.\n\nQual cena você teria na sua casa? Comenta 👇 Salve para a sua obra. Projeto de automação pelo direct.\n\nAmbiente conceito.\n\n#Automacao #CasaInteligente #SomAmbiente #AltoPadrao #BalneárioCamboriú #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 1000,
+   "legenda": "Perdeu 3 entregas este mês? 📦\n\nA campainha toca e você não está em casa. Com o videoporteiro no celular, ela toca onde você estiver: você vê, fala e abre o portãozinho pelo app — sem sair da reunião.\n\nEncomenda dentro e tudo gravado.\n\nVocê atende o portão pelo celular? Comenta: SIM ou NÃO 👇 Salve para mostrar para quem cuida da obra.\n\nMOVE Explica.\n\n#Seguranca #Videoporteiro #CasaInteligente #Interfone #Automacao #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ]
 }
