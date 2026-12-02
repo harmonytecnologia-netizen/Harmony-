@@ -198,3 +198,6 @@
 - 2026-12-01 19:16 (Brasília) — story do carrossel — story_carrossel.jpg — media id 17911015152599740
 - 2026-12-01 19:16 (Brasília) — Reel MOVE Explica 3D 19h — SEGURANÇA câmera no Wi-Fi × cabo PoE "Sua câmera trava quando alguém chega?" (reel_19h.mp4; render pronto de animacoes/explica_camera_poe_3d, nunca publicado, SEM voz de IA e com o selo da Iamin apagado — só texto + música) — música Ten — Anno Domini Beats — media id 18113033780637657
 - 2026-12-01 19:16 (Brasília) — story do Reel — reel_19h.mp4 — música Ten — Anno Domini Beats — media id 18119650976029291
+- 2026-12-01 21:12 (rodada 21h) — EMERGÊNCIA 21h (plano de 01/12 sem chaves "15h" e "21h"; 15h já tinha passado, 1 story na rodada).
+- 2026-12-01 21:12 (rodada 21h) · 21h · story EMERGÊNCIA · SOM AMBIENTE "Só a música aparece." — caixa embutida no forro (ChatGPT planob/img_1129/b7.png, story de 30/11 nunca publicado, re-renderizado com "Terça à noite"; ambiente conceito) · story_21h_1.jpg · media 18133473793862142
+- 2026-12-01 — total do dia: 6 stories próprios (09h, 12h ×2, 19h ×2, 21h), 1 feed, 1 carrossel, 2 Reels.
