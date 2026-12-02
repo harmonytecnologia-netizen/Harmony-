@@ -31,5 +31,24 @@
    "arquivo": "reel_12h.mp4"
   }
  ],
- "publicado_12h": true
+ "publicado_12h": true,
+ "tema_19h": "EMERGÊNCIA 19h (sem chave 19h): carrossel HOME CINEMA × vizinho \"Seu grave desce 1 andar inteiro?\" (6 slides, imagens ChatGPT img_1122/img_1118 de 18 e 22/11, ambientes conceito) + story. SEM Reel: nenhum MOVE Explica pronto fora dos últimos 30 dias (videoporteiro, o último, saiu às 12h).",
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg",
+    "carrossel_6.jpg"
+   ],
+   "legenda": "Seu grave desce 1 andar inteiro? 🔊\n\nNo apartamento, o grave atravessa a laje antes de qualquer outro som. 4 cuidados para curtir o cinema sem virar assunto da reunião de condomínio:\n\n1. Sub fora do móvel (dentro dele a madeira vibra junto)\n2. Sub no chão, sobre tapete ou EVA\n3. Lã de rocha sobre cada caixa de embutir no forro\n4. Calibração com o microfone do receiver, crossover em 80 Hz e boost de grave desligado\n\nSom bom é bom em qualquer volume. Qual desses a sua sala já tem? Comenta 👇 Salve para a sua obra e mande para quem mora em cima de você 😅\n\nAmbientes conceito.\n\n#HomeCinema #HomeTheater #Subwoofer #Apartamento #AltoPadrao #BalneárioCamboriú #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ]
 }
