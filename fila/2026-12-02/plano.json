@@ -1,0 +1,10 @@
+{
+ "tema": "EMERGÊNCIA (fila vazia em 02/12): story 09h dica de obra — fotografe a laje antes de fechar (quadro real obra_quadro_18).",
+ "plano_b": true,
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ]
+}
