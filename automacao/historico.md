@@ -209,3 +209,7 @@
 - 2026-12-02 12:10 (Brasília) — story do feed — story_feed.jpg — media id 18354134590255546
 - 2026-12-02 12:10 (Brasília) — Reel MOVE Explica 12h — SEGURANÇA videoporteiro no celular "Perdeu 3 entregas este mês?" (reel_12h.mp4; render pronto de animacoes/seguranca_videoporteiro, retirado da fila de 28/11 e nunca publicado — único Explica pronto que não saiu nos últimos 30 dias; SEM a voz de IA e sem o selo da Iamin, só texto + música; cenas ChatGPT com movimento de câmera, não 3D) — música Free Advice — Chris von Sneidern — media id 17883923388631740
 - 2026-12-02 12:10 (Brasília) — story do Reel — reel_12h.mp4 — música Free Advice — Chris von Sneidern — media id 18654734014027406
+- 2026-12-02 19:14 (Brasília) — EMERGÊNCIA 19h (plano de 02/12 sem chave "19h").
+- 2026-12-02 19:14 (Brasília) — carrossel 19h — HOME CINEMA × vizinho "Seu grave desce 1 andar inteiro?" (carrossel_1..6.jpg, produzido na hora com automacao/planob/dia_0212_19h.py; imagens ChatGPT img_1122 e img_1118, ambientes conceito) — media id 18132856063891463
+- 2026-12-02 19:14 (Brasília) — story do carrossel — story_carrossel.jpg — media id 17932515219182272
+- 2026-12-02 19:14 (Brasília) — SEM Reel às 19h: nenhum MOVE Explica pronto fora dos últimos 30 dias (todos os renders de animacoes/ e anuncios/ saíram entre 13 e 26/11 ou em 01–02/12; o último inédito, videoporteiro, saiu às 12h). João avisado.
