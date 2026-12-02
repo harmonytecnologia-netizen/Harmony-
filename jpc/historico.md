@@ -222,3 +222,7 @@
 | 2026-12-02 | 07h | produção diária | Fila 02–05/12 completa. 02–04/12 já tinham Reel 12h JPC Ensina com capa (hoje ens007 'o que ocupa espaço e SSD cheio'). 05/12 criado: feed g6f017 'PS5, Series X e Series S', carrossel g6c016 XMP/EXPO, stories g6s080–084, Reel ens010 Modo de Jogo (4 passos, 26,3 s, capa 'ATIVA O MODO DE JOGO'; bad_news_steve_kane.mp3; caminho Configurações > Jogos > Modo de Jogo conferido). Stories g6s080/082 reescritos: 'US$ 3,79 bi no 1º dia' não confirmado na busca → trocado por trilha original do Justice em 11/12 e estimativa ~US$ 1,8 bi até o lançamento. GTA 6: sem versão PC/requisito oficial (conferido) | — | — |
 | 2026-12-02 | 09h | story próprio | g6s065 story_1.jpg | — | 17888465859626868 |
 | 2026-12-02 | 09h | story próprio | g6s066 story_2.jpg | — | 18126706972984601 |
+| 2026-12-02 | 12h | feed (imagem) | g6f014 feed.jpg | — | 18079555313471026 |
+| 2026-12-02 | 12h | story do feed | story_feed.jpg | — | 18029694890923671 |
+| 2026-12-02 | 12h | Reel JPC Ensina (capa) | ens007 reel.mp4 'o que ocupa espaço e SSD cheio' | survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18141014743648598 |
+| 2026-12-02 | 12h | story do Reel | reel.mp4 | survival_mode_blue_deer.mp3 | 18108316628565223 |
