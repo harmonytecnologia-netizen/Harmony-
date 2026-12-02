@@ -215,3 +215,6 @@
 | 2026-12-01 | 12h | story do Reel | reel.mp4 | bad_news_steve_kane.mp3 | 17968861263215310 |
 | 2026-12-01 | 19h | carrossel (7 slides) | g6c012 car_01–07.jpg | — | 18147686803594995 |
 | 2026-12-01 | 19h | story do carrossel | story_car.jpg | — | 18173671699473338 |
+| 2026-12-01 | 15h | story próprio | g6s062 story_3.jpg | — | 18360750907172462 |
+| 2026-12-01 | 21h | story próprio | g6s063 story_4.jpg | — | 18120555802822033 |
+| 2026-12-01 | 21h | story próprio | g6s064 story_5.jpg | — | 18006054659800357 |
