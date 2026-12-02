@@ -226,3 +226,5 @@
 | 2026-12-02 | 12h | story do feed | story_feed.jpg | — | 18029694890923671 |
 | 2026-12-02 | 12h | Reel JPC Ensina (capa) | ens007 reel.mp4 'o que ocupa espaço e SSD cheio' | survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18141014743648598 |
 | 2026-12-02 | 12h | story do Reel | reel.mp4 | survival_mode_blue_deer.mp3 | 18108316628565223 |
+| 2026-12-02 | 19h | carrossel (7 slides) | g6c013 car_01–07 'Configs que mais pesam em mundo aberto' | — | 18109283987354737 |
+| 2026-12-02 | 19h | story do carrossel | story_car.jpg | — | 18122379149327770 |
