@@ -210,9 +210,9 @@ g6_reels+=[
  _leo,
 ]
 g6_stories+=[
- ("noticia","Recorde: US$ 3,79 bilhões em vendas do GTA 6 no 1º dia, segundo a Rockstar."),
+ ("noticia","Trilha original do GTA 6, feita pelo duo Justice, sai em 11/12. Bora ouvir no PC?"),
  ("pergunta","Você já comprou o GTA 6 ou tá esperando sair no PC?"),
- ("curiosidade","O GTA 5 fez cerca de US$ 800 milhões no 1º dia. O GTA 6 passou de US$ 3,7 bilhões."),
+ ("curiosidade","Estimativa da imprensa: GTA 6 fez ~US$ 1,8 bi até o dia do lançamento — mais que o dobro do recorde do GTA 5."),
  ("ab","Vice City de dia|Vice City de noite"),
  ("agenda","PC pronto pro GTA 6 chegar ao PC? Manda GTA6 no Direct."),
  ("dica","Gerenciador de Tarefas > Desempenho > Memória: confira a velocidade da sua RAM."),
