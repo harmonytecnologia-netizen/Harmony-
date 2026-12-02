@@ -2777,6 +2777,106 @@
    "id": "g6s114",
    "tipo": "agenda",
    "texto": "PC montado, testado e enviado pra todo o Brasil. Manda ORÇAMENTO no Direct."
+  },
+  {
+   "id": "g6s115",
+   "tipo": "dica",
+   "texto": "Jogo engasgando? Gerenciador de Tarefas (Ctrl+Shift+Esc) mostra o que tá pesando."
+  },
+  {
+   "id": "g6s116",
+   "tipo": "pergunta",
+   "texto": "Você joga mais de dia ou de madrugada?"
+  },
+  {
+   "id": "g6s117",
+   "tipo": "ab",
+   "texto": "Volante|Controle"
+  },
+  {
+   "id": "g6s118",
+   "tipo": "curiosidade",
+   "texto": "Memória em dual channel = 2 pentes iguais nos slots certos. Ajuda o processador a respirar."
+  },
+  {
+   "id": "g6s119",
+   "tipo": "agenda",
+   "texto": "Upgrade de RAM, SSD ou placa? Manda ORÇAMENTO no Direct."
+  },
+  {
+   "id": "g6s120",
+   "tipo": "noticia",
+   "texto": "Trilha original do GTA 6 (Justice) chega em 11/12. Vai ouvir enquanto joga?"
+  },
+  {
+   "id": "g6s121",
+   "tipo": "dica",
+   "texto": "Driver de vídeo atualizado = menos bug em jogo novo. Baixa no site da NVIDIA, AMD ou Intel."
+  },
+  {
+   "id": "g6s122",
+   "tipo": "ab",
+   "texto": "Moto|Carro esportivo"
+  },
+  {
+   "id": "g6s123",
+   "tipo": "pergunta",
+   "texto": "Qual missão do GTA 6 te fez largar o controle de raiva?"
+  },
+  {
+   "id": "g6s124",
+   "tipo": "curiosidade",
+   "texto": "SSD NVMe lê muito mais rápido que HD. Mapa grande carrega sem engasgo."
+  },
+  {
+   "id": "g6s125",
+   "tipo": "dica",
+   "texto": "Desligue o PC da tomada antes de abrir o gabinete. Sempre."
+  },
+  {
+   "id": "g6s126",
+   "tipo": "ab",
+   "texto": "Monitor 144 Hz|Monitor 4K"
+  },
+  {
+   "id": "g6s127",
+   "tipo": "agenda",
+   "texto": "PC esquentando ou desligando sozinho? Manda TÉCNICO no Direct."
+  },
+  {
+   "id": "g6s128",
+   "tipo": "pergunta",
+   "texto": "Jason ou Lucia: com quem você mais curte jogar?"
+  },
+  {
+   "id": "g6s129",
+   "tipo": "curiosidade",
+   "texto": "Monitor de 144 Hz só mostra 144 Hz se tiver ligado no Windows: Configurações > Sistema > Tela > Tela avançada."
+  },
+  {
+   "id": "g6s130",
+   "tipo": "dica",
+   "texto": "Crack de jogo é a porta nº 1 de vírus. Não vale o risco."
+  },
+  {
+   "id": "g6s131",
+   "tipo": "ab",
+   "texto": "Gabinete com vidro|Gabinete fechado"
+  },
+  {
+   "id": "g6s132",
+   "tipo": "pergunta",
+   "texto": "Quanto de espaço livre tem no seu SSD agora? Chuta 👇"
+  },
+  {
+   "id": "g6s133",
+   "tipo": "agenda",
+   "texto": "PC pronto pra quando o GTA 6 chegar ao PC: manda GTA6 no Direct."
+  },
+  {
+   "id": "g6s134",
+   "tipo": "noticia",
+   "texto": "GTA 6 segue só no PS5 e Xbox Series. PC: sem data e sem requisito oficial."
   }
  ],
  "reels": [

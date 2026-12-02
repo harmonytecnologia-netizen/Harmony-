@@ -292,3 +292,27 @@ g6_car+=[
  {"capa":"Mundo aberto: o que pesa no PC (estimativa)","slides":[("Cidade cheia","Muito carro e gente puxa o processador."),("Textura alta","Gasta memória da placa de vídeo (VRAM)."),("Distância de visão","Mais coisa na tela = mais trabalho pra placa."),("Carregamento","SSD NVMe ajuda a carregar o mapa sem engasgo."),("Resumo","Estimativa JPC com base em jogos de mundo aberto atuais. Nada oficial do GTA 6 no PC.")]},
  {"capa":"Cuidados com o PC no verão","slides":[("Calor","Peça quente perde desempenho e vida útil."),("Poeira","Limpa os filtros do gabinete com o PC desligado da tomada."),("Lugar","Nada de PC dentro de armário fechado."),("Energia","Filtro de linha bom ou nobreak contra pico de luz."),("Esquentando muito?","Manda TÉCNICO no Direct que a gente vê.")]},
 ]
+
+# 02/12/2026: +20 stories (banco estava com 6 dias)
+g6_stories+=[
+ ("dica","Jogo engasgando? Gerenciador de Tarefas (Ctrl+Shift+Esc) mostra o que tá pesando."),
+ ("pergunta","Você joga mais de dia ou de madrugada?"),
+ ("ab","Volante|Controle"),
+ ("curiosidade","Memória em dual channel = 2 pentes iguais nos slots certos. Ajuda o processador a respirar."),
+ ("agenda","Upgrade de RAM, SSD ou placa? Manda ORÇAMENTO no Direct."),
+ ("noticia","Trilha original do GTA 6 (Justice) chega em 11/12. Vai ouvir enquanto joga?"),
+ ("dica","Driver de vídeo atualizado = menos bug em jogo novo. Baixa no site da NVIDIA, AMD ou Intel."),
+ ("ab","Moto|Carro esportivo"),
+ ("pergunta","Qual missão do GTA 6 te fez largar o controle de raiva?"),
+ ("curiosidade","SSD NVMe lê muito mais rápido que HD. Mapa grande carrega sem engasgo."),
+ ("dica","Desligue o PC da tomada antes de abrir o gabinete. Sempre."),
+ ("ab","Monitor 144 Hz|Monitor 4K"),
+ ("agenda","PC esquentando ou desligando sozinho? Manda TÉCNICO no Direct."),
+ ("pergunta","Jason ou Lucia: com quem você mais curte jogar?"),
+ ("curiosidade","Monitor de 144 Hz só mostra 144 Hz se tiver ligado no Windows: Configurações > Sistema > Tela > Tela avançada."),
+ ("dica","Crack de jogo é a porta nº 1 de vírus. Não vale o risco."),
+ ("ab","Gabinete com vidro|Gabinete fechado"),
+ ("pergunta","Quanto de espaço livre tem no seu SSD agora? Chuta 👇"),
+ ("agenda","PC pronto pra quando o GTA 6 chegar ao PC: manda GTA6 no Direct."),
+ ("noticia","GTA 6 segue só no PS5 e Xbox Series. PC: sem data e sem requisito oficial."),
+]
