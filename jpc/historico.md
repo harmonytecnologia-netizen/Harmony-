@@ -239,5 +239,5 @@
 | 2026-12-03 | 12h | story do feed | story_feed.jpg | — | 18185608909430993 |
 | 2026-12-03 | 12h | Reel JPC Ensina (capa) | ens008 reel.mp4 'colocar memória RAM em dual channel' | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 17983978272160137 |
 | 2026-12-03 | 12h | story do Reel | reel.mp4 | spontaneous_rodina.mp3 | 18014155433776029 |
-2026-12-03 | 19h | create_carousel_post | g6c014 | — | 17973457665249074
-2026-12-03 | 19h | create_story | story_car | — | 17883349128554945
+| 2026-12-03 | 19h | carrossel 7 slides | g6c014 car_01..07.jpg | — | 17973457665249074 |
+| 2026-12-03 | 19h | story do carrossel | story_car.jpg | — | 17883349128554945 |
