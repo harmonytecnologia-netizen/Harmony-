@@ -213,3 +213,7 @@
 - 2026-12-02 19:14 (Brasília) — carrossel 19h — HOME CINEMA × vizinho "Seu grave desce 1 andar inteiro?" (carrossel_1..6.jpg, produzido na hora com automacao/planob/dia_0212_19h.py; imagens ChatGPT img_1122 e img_1118, ambientes conceito) — media id 18132856063891463
 - 2026-12-02 19:14 (Brasília) — story do carrossel — story_carrossel.jpg — media id 17932515219182272
 - 2026-12-02 19:14 (Brasília) — SEM Reel às 19h: nenhum MOVE Explica pronto fora dos últimos 30 dias (todos os renders de animacoes/ e anuncios/ saíram entre 13 e 26/11 ou em 01–02/12; o último inédito, videoporteiro, saiu às 12h). João avisado.
+- 2026-12-02 21:07 (rodada 21h) — EMERGÊNCIA 15h/21h (plano de 02/12 sem chaves "15h" e "21h"; o dia tinha só 1 story próprio, então 2 stories na rodada). Produzidos com automacao/planob/dia_0212_21h.py.
+- 2026-12-02 21:07 (rodada 21h) · 15h · story EMERGÊNCIA · BASTIDOR REAL dica rápida "Cortina motorizada nasce na obra." (img_1129/hb_obra, nunca publicado) · story_15h_1.jpg · media 18080833988462705
+- 2026-12-02 21:07 (rodada 21h) · 21h · story EMERGÊNCIA · ENQUETE obra real "Noite de filme: telão ou TV?" (img_1129/telao, nunca publicado) · story_21h_1.jpg · media 18189373777449554
+- 2026-12-02 — total do dia: 3 stories próprios (09h, 15h, 21h) + stories de feed, Reel 12h e carrossel; 1 feed, 1 carrossel, 1 Reel. **Fila de 03/12 em diante continua vazia.**

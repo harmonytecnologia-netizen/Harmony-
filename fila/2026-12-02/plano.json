@@ -65,5 +65,7 @@
    "acao": "create_story",
    "arquivo": "story_21h_1.jpg"
   }
- ]
+ ],
+ "publicado_15h": true,
+ "publicado_21h": true
 }
