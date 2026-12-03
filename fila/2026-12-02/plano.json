@@ -51,5 +51,19 @@
    "arquivo": "story_carrossel.jpg"
   }
  ],
- "publicado_19h": true
+ "publicado_19h": true,
+ "tema_15h": "EMERGÊNCIA (sem chave 15h; publicado na rodada 21h): bastidor real \"Cortina motorizada nasce na obra.\" (img_1129/hb_obra, nunca publicado)",
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "tema_21h": "EMERGÊNCIA (sem chave 21h): enquete obra real \"Noite de filme: telão ou TV?\" (img_1129/telao, nunca publicado)",
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
 }
