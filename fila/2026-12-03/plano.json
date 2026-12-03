@@ -19,6 +19,16 @@
   {
    "acao": "create_story",
    "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 14000,
+   "legenda": "Som fraco na área gourmet? Olha a bitola do cabo. 🔊\n\nTrecho longo com fio fino (0,5 mm²) “come” a potência no caminho: o amplificador entrega, mas a caixa recebe menos — e o grave fica sem força.\n\nO certo: trecho longo com cabo próprio de caixa de 2,5 mm², sem emendas. A potência chega inteira.\n\nQual a bitola do cabo da sua área gourmet? Comenta 👇 Salve para conferir na sua obra.\n\nMOVE Explica.\n\n#SomAmbiente #AreaGourmet #Sonorizacao #CaboDeCaixa #HomeTheater #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
   }
  ],
  "tema_15h": "Story próprio: bastidor real boliche Itapema \"Achou a caixa de som?\" (teaser do Reel das 19h).",
@@ -29,7 +39,7 @@
   }
  ],
  "tema_19h": "Carrossel OBRA REAL Mariscal \"4 furos que a pedra não perdoa\" (6 slides, quadros reais) + Reel OBRA REAL antes × depois boliche/game center em Itapema (áudio real do lugar + música Its Been Sold — Chris von Sneidern).",
- "musica_reel": "19h: Its Been Sold — Chris von Sneidern (YouTube Audio Library) + áudio real da obra por baixo",
+ "musica_reel": "12h (EMERGÊNCIA): Exes — Patrick Jordan Patrikios (YouTube Audio Library) · 19h: Its Been Sold — Chris von Sneidern (YouTube Audio Library) + áudio real da obra por baixo",
  "19h": [
   {
    "acao": "create_carousel_post",
@@ -65,5 +75,6 @@
    "arquivo": "story_21h_1.jpg"
   }
  ],
- "collab": "Reel 19h: obra em estabelecimento (boliche Itapema) — se a API não permitir Collab, o João adiciona o perfil do boliche como colaborador pelo app."
+ "collab": "Reel 19h: obra em estabelecimento (boliche Itapema) — se a API não permitir Collab, o João adiciona o perfil do boliche como colaborador pelo app.",
+ "obs_12h": "EMERGÊNCIA Reel 12h: plano sem Reel às 12h → MOVE Explica 3D cabo de caixa fino (animacoes/explica_cabo_fino_3d, render pronto nunca publicado, sem voz), trilha MOVE Original trocada por Exes (remixar_trilha.py)."
 }

@@ -1,0 +1,5 @@
+{"video": "../../automacao/animacoes/explica_cabo_fino_3d/MOVE_explica.mp4",
+ "saida": "reel_12h.mp4",
+ "musica": "../../automacao/musicas/Exes - Patrick Jordan Patrikios.mp3", "musica_inicio": null,
+ "efeitos": [{"t": 0.0, "som": "impacto", "vol": 0.6}, {"t": 11.2, "som": "riser", "dur": 1.2}, {"t": 12.4, "som": "swoosh", "vol": 0.6}],
+ "duck_db": 14, "lufs": -14}
