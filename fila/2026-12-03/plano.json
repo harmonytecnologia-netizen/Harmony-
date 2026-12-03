@@ -1,6 +1,6 @@
 {
  "data": "2026-12-03",
- "obs": "Plano criado na rodada de emergência das 09h (fila vazia).",
+ "obs": "Plano criado na rodada de emergência das 09h (fila vazia). Completado pela produção diária das 11h (PC ligado): 12h feed Mariscal; 15h; 19h carrossel + Reel boliche; 21h.",
  "09h": [
   {
    "tipo": "story",
@@ -20,5 +20,50 @@
    "acao": "create_story",
    "arquivo": "story_feed.jpg"
   }
- ]
+ ],
+ "tema_15h": "Story próprio: bastidor real boliche Itapema \"Achou a caixa de som?\" (teaser do Reel das 19h).",
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "tema_19h": "Carrossel OBRA REAL Mariscal \"4 furos que a pedra não perdoa\" (6 slides, quadros reais) + Reel OBRA REAL antes × depois boliche/game center em Itapema (áudio real do lugar + música Its Been Sold — Chris von Sneidern).",
+ "musica_reel": "19h: Its Been Sold — Chris von Sneidern (YouTube Audio Library) + áudio real da obra por baixo",
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg",
+    "carrossel_6.jpg"
+   ],
+   "legenda": "4 furos que a pedra não perdoa. 🪨\n\nObra nossa em Mariscal, Bombinhas: bancada e parede em mármore verde, com automação. Na pedra não existe \"depois a gente ajusta\". O que entrou no projeto antes da marmoraria cortar:\n\n1. Cada ponto marcado na parede antes do revestimento\n2. Recorte do interruptor no eixo certo, pela planta\n3. Tomada embutida na bancada, que some quando não está em uso\n4. Tomada e teclado no mesmo vidro: uma caixa, um recorte só\n\nQual desses a sua obra ainda não definiu? Comenta 👇 Salve e mande para o seu arquiteto. Planta pelo direct.\n\n#Automacao #CasaInteligente #Marmore #Bancada #AltoPadrao #Bombinhas #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_19h.mp4",
+   "thumb_offset": 12500,
+   "legenda": "Isso aqui era um salão vazio. 🎳\n\nBoliche e game center em Itapema: laje crua e forro aberto → som no forro, fita de LED desenhando o teto e telas em todas as pistas. Cabo e caixa entram ANTES do forro fechar — por isso você quase não acha as caixas de som.\n\nAchou alguma? Salve para a sua obra.\n\nComenta: você jogaria aqui? SIM ou NÃO 👇\n\n#Itapema #SomAmbiente #Iluminacao #ProjetoComercial #Boliche #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_19h.mp4"
+  }
+ ],
+ "tema_21h": "Story próprio: enquete obra real boliche Itapema \"Quinta à noite: boliche ou cinema?\".",
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ],
+ "collab": "Reel 19h: obra em estabelecimento (boliche Itapema) — se a API não permitir Collab, o João adiciona o perfil do boliche como colaborador pelo app."
 }
