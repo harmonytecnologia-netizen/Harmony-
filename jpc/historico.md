@@ -231,3 +231,4 @@
 | 2026-12-02 | 15h | story próprio | g6s067 story_3.jpg | — | 18129144472939366 |
 | 2026-12-02 | 21h | story próprio | g6s068 story_4.jpg | — | 18123556037086031 |
 | 2026-12-02 | 21h | story próprio | g6s069 story_5.jpg | — | 17878056000639423 |
+| 2026-12-02 | 21h55 | conferência diária | Windsor OK (Trial, cache): 1 feed (imagem) 12h + 1 carrossel 19h + Reel JPC Ensina ens007 (quarta, Reel obrigatório OK); 8 stories (5 próprios: 2 das 09h, 15h g6s067 saiu atrasado às 21h11, 2 das 21h; + story do feed, do Reel e do carrossel). Meta OK. Fila 03–05/12 completa (09h, 12h, 15h, 19h, 21h), 51 links raw 200 | — | — |
