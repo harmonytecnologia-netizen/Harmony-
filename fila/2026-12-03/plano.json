@@ -1,12 +1,24 @@
 {
-  "data": "2026-12-03",
-  "obs": "Plano criado na rodada de emergência das 09h (fila vazia).",
-  "09h": [
-    {
-      "tipo": "story",
-      "arquivo": "story_09h_1.jpg",
-      "tema": "EMERGÊNCIA · bastidor real dica rápida: som e energia nunca no mesmo eletroduto (obra_quadro_15)"
-    }
-  ],
-  "publicado_09h": true
+ "data": "2026-12-03",
+ "obs": "Plano criado na rodada de emergência das 09h (fila vazia).",
+ "09h": [
+  {
+   "tipo": "story",
+   "arquivo": "story_09h_1.jpg",
+   "tema": "EMERGÊNCIA · bastidor real dica rápida: som e energia nunca no mesmo eletroduto (obra_quadro_15)"
+  }
+ ],
+ "publicado_09h": true,
+ "tema_12h": "OBRA REAL Mariscal (Bombinhas): teclado touch no mármore verde \"O plástico sai no último dia.\" (quadro de cliente mariscal/VID-20250918-WA0039 6,5 s, nunca usado). Sem Reel às 12h.",
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "O plástico sai no último dia. ✨\n\nTeclado touch recortado no mármore verde, numa obra nossa em Mariscal, Bombinhas. Nada de fileira de interruptores: cada botão liga uma cena — luz da bancada, sanca, música — e a pedra fica limpa.\n\nO segredo é o recorte combinado com a marmoraria ANTES da pedra chegar, com a caixa e o neutro no lugar certo.\n\nNa sua obra, a pedra já está medida? Comenta 👇 Salve para mostrar para o seu arquiteto. Projeto pelo direct.\n\n#Automacao #CasaInteligente #Marmore #AltoPadrao #Bombinhas #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ]
 }
