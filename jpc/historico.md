@@ -228,3 +228,6 @@
 | 2026-12-02 | 12h | story do Reel | reel.mp4 | survival_mode_blue_deer.mp3 | 18108316628565223 |
 | 2026-12-02 | 19h | carrossel (7 slides) | g6c013 car_01–07 'Configs que mais pesam em mundo aberto' | — | 18109283987354737 |
 | 2026-12-02 | 19h | story do carrossel | story_car.jpg | — | 18122379149327770 |
+| 2026-12-02 | 15h | story próprio | g6s067 story_3.jpg | — | 18129144472939366 |
+| 2026-12-02 | 21h | story próprio | g6s068 story_4.jpg | — | 18123556037086031 |
+| 2026-12-02 | 21h | story próprio | g6s069 story_5.jpg | — | 17878056000639423 |
