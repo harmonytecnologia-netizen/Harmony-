@@ -76,5 +76,7 @@
   }
  ],
  "collab": "Reel 19h: obra em estabelecimento (boliche Itapema) — se a API não permitir Collab, o João adiciona o perfil do boliche como colaborador pelo app.",
- "obs_12h": "EMERGÊNCIA Reel 12h: plano sem Reel às 12h → MOVE Explica 3D cabo de caixa fino (animacoes/explica_cabo_fino_3d, render pronto nunca publicado, sem voz), trilha MOVE Original trocada por Exes (remixar_trilha.py)."
+ "obs_12h": "EMERGÊNCIA Reel 12h: plano sem Reel às 12h → MOVE Explica 3D cabo de caixa fino (animacoes/explica_cabo_fino_3d, render pronto nunca publicado, sem voz), trilha MOVE Original trocada por Exes (remixar_trilha.py).",
+ "publicado_12h": true,
+ "obs_12h_resultado": "Feed e story do feed publicados. Reel 12h (2 tentativas) e story do Reel (1 tentativa): Windsor deu timeout de 180 s nas 3 chamadas e o Reel não apareceu na conferência — status incerto; não repetir sem conferir no app (evitar duplicado)."
 }
