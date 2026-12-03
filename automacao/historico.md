@@ -228,3 +228,7 @@
 - 2026-12-03 12:06 (Brasília) — story do feed — story_feed.jpg — media id 18118101836145247
 - 2026-12-03 12:07–12:20 (Brasília) — EMERGÊNCIA Reel 12h (plano de 03/12 sem Reel às 12h). Reel MOVE Explica 3D — SOM cabo de caixa fino "Som fraco na área gourmet?" (reel_12h.mp4; render pronto de animacoes/explica_cabo_fino_3d, NUNCA publicado — planejado p/ 16/11 e não saiu; sem voz; trilha MOVE Original trocada com remixar_trilha.py) — música Exes — Patrick Jordan Patrikios (YouTube Audio Library; antes só constava em troca de trilha, nunca foi ao ar) — **NÃO CONFIRMADO**: 2 tentativas de create_video_post deram timeout de 180 s no Windsor e o Reel não apareceu na conferência (feed apareceu) — media id: — (sem retorno)
 - 2026-12-03 12:17 (Brasília) — story do Reel — reel_12h.mp4 — música Exes — **NÃO CONFIRMADO** (timeout de 180 s no Windsor) — media id: — (sem retorno). João avisado para conferir no app antes de qualquer nova tentativa.
+- 2026-12-03 19:13 (Brasília) · 19h · carrossel OBRA REAL Mariscal (Bombinhas) "4 furos que a pedra não perdoa" (6 slides, carrossel_1–6.jpg) · media id 18189376735421926
+- 2026-12-03 19:13 (Brasília) · 19h · story do carrossel · story_carrossel.jpg · media id 18121240688605148
+- 2026-12-03 19:13 (Brasília) · 19h · Reel OBRA REAL antes × depois boliche/game center Itapema "Isso aqui era um salão vazio." (reel_19h.mp4, thumb 12,5 s, música Its Been Sold — Chris von Sneidern + áudio real) · media id 18146156683653998
+- 2026-12-03 19:13 (Brasília) · 19h · story do Reel · reel_19h.mp4 · media id 18083066960742325
