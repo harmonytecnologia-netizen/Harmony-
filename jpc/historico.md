@@ -235,3 +235,7 @@
 | 2026-12-03 | 07h20 | produção diária | Fila 03–06/12 completa. 03–05/12 já tinham Reel 12h JPC Ensina com capa (hoje ens008 RAM no slot certo/dual channel). 06/12 criado: feed g6f018 'Dual channel no GTA 6', carrossel g6c017 'Gargalo', stories g6s085–089, Reel ens011 'extensões e programas suspeitos' (4 passos, 29,4 s, capa 'NAVEGADOR CHEIO DE PROPAGANDA?'; survival_mode_blue_deer.mp3 — biblioteca só tem 5 músicas). Caminho Configurações > Aplicativos > Aplicativos instalados conferido. GTA 6: sem versão PC/requisito oficial (conferido) | — | — |
 | 2026-12-03 | 09h | story próprio | g6s070 story_1.jpg | — | 17982622296131072 |
 | 2026-12-03 | 09h | story próprio | g6s071 story_2.jpg | — | 18135824672492288 |
+| 2026-12-03 | 12h | feed (imagem) | g6f015 feed.jpg | — | 18144739342627699 |
+| 2026-12-03 | 12h | story do feed | story_feed.jpg | — | 18185608909430993 |
+| 2026-12-03 | 12h | Reel JPC Ensina (capa) | ens008 reel.mp4 'colocar memória RAM em dual channel' | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 17983978272160137 |
+| 2026-12-03 | 12h | story do Reel | reel.mp4 | spontaneous_rodina.mp3 | 18014155433776029 |
