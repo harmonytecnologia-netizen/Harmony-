@@ -15,7 +15,10 @@ O João colocou ~70 vídeos organizados por obra/cliente. Regra: 1 obra por Reel
 | 9 | ballneario | 2 vídeos | obra em Balneário | a fazer |
 | 10 | lap tv suportes | 4 vídeos curtos | instalação de suporte de TV | a fazer |
 | 11 | clientes | 20 vídeos variados (2024–2026) | separar por tema; dá para 3–4 Reels | VID-20250716-WA0165 (sala com caixas de torre) = Reel 30/11 com áudio real; VID_20250707_150147 em feed/story 30/11 |
-| 12 | cliente mariscal | 9 vídeos, alguns ENORMES (1,6 GB, 1,08 GB, 799 MB) | obra em Mariscal | a fazer — os 3 maiores passam do limite de 400 MB da transferência: comprimir no PC antes ou usar só os menores |
+| 13 | boliche itapema (nova, 23 e 27/11) | 8 vídeos: salão cru (forro aberto) → game center/boliche pronto com LED no teto e caixas no forro | antes × depois | FEITO — Reel 03/12 19h + stories 15h/21h 03/12 (vídeos 22.45.05 e 16.31.13 ainda com trechos livres) |
+| 12 | cliente mariscal | 9 vídeos, alguns ENORMES (1,6 GB, 1,08 GB, 799 MB) | obra em Mariscal | VID-20250918-WA0039 e VID-20250707-WA0022 em feed + carrossel 03/12 (teclado touch no mármore verde) — os 3 maiores passam do limite de 400 MB da transferência: comprimir no PC antes ou usar só os menores |
 | — | WhatsApp Unknown 2026-11-14 at 22.14.51 (pasta e .zip em Vídeos) | ver conteúdo | — | a verificar |
 
 Cuidados: não mostrar rosto/nome de cliente pessoa física nem endereço; estabelecimentos comerciais (hotel, bar, posto, pousada) podem ser citados como obra realizada. Vídeos do WhatsApp vêm com rotação (1024x576 + metadado) — o ffmpeg já gira certo.
+
+- 03/12: área de lazer com piscina e luz de festa (clientes/VID-20250228-WA0200 e WA0202) = Reel 05/12 19h com áudio real. Quadros de vários vídeos de 'clientes', romanza, katia, itajai, floripa e House Beer usados em feed/carrossel/stories de 04–06/12 (ver historico.md).
