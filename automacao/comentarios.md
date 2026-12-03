@@ -15,3 +15,5 @@ Uma linha por comentário já tratado (respondido ou encaminhado ao João). A ta
 | 18122708584971793 | move.s.a | 2026-11-19 | própria conta | (resposta nossa "Sempre irmao" — ignorar) |
 | 18653965459063534 | yasmin.joaopaulo | 2026-11-24 | respondido | Yasmin, seus aplausos fazem o nosso dia! Obrigado por acompanhar cada projeto de perto 💫 |
 | 18209499922373916 | move.s.a | 2026-11-24 | própria conta | (resposta nossa — ignorar) |
+| 18137857444863204 | yasmin.joaopaulo | 2026-12-02 | respondido | Exatamente, Yasmin! Praticidade no dia a dia é o que guia cada projeto nosso. Obrigado por participar 😉 |
+| 18013798160781657 | move.s.a | 2026-12-02 | própria conta | (resposta nossa — ignorar) |
