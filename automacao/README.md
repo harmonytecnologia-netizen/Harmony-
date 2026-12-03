@@ -242,6 +242,10 @@ Planilha "Cronograma Instagram MOVE": https://claude.ai/artifact/U6qvqshwLh2DwVR
 - Regra: a capa (slide 1) do carrossel passa a ser o quadro mais forte do Reel do dia (3D ou obra real) + 1 frase de dor com número grande ("3 erros que…", "5 cm que…"); slide 2 já com a resposta. Mudar só a capa no próximo teste para saber se foi ela.
 - **Validado em 25/11 (3 posts):** carrosséis com capa de dor + número passaram da média antiga (≈30 views / 11 contas): Wi-Fi 19/11 36/21, nobreak 20/11 46/19, RJ45 24/11 53/23 (1º com 2 comentários e 1 envio). Regra fixa: toda capa de carrossel = dor em 1 frase + número grande.
 
+## Aprendizados das métricas (02/12/2026 — Reels sem voz de IA e carrosséis conceito)
+- Reels SEM voz de IA (só texto + música), 01–02/12: ganho/SOM 124 views, pulo 53%; câmera PoE 61 views, pulo 60%; videoporteiro 35 views em <24 h, pulo 56%. Pulo caiu um pouco (antes 60–65%), mas todos seguem <250 e com 19–24% assistido: tirar a voz de IA não basta, falta a voz do João / obra real em vídeo. Som segue o melhor tema.
+- Carrosséis 100% imagem conceito de 29/11, 01/12 e 02/12: 15, 8 e 7 contas (com obra real, Wi-Fi 19/11: 21 contas; RJ45: 23). Regra: todo carrossel com pelo menos 2 slides de OBRA REAL da MOVE.
+
 ## Referências de concorrentes (estilo a seguir)
 Pedido do João: acompanhar vídeos de concorrentes e fazer "engenharia inversa" (mesma estrutura, com cenários e pessoas diferentes, sempre no padrão MOVE de alto padrão). Nunca copiar vídeo, marca, música ou texto deles.
 
