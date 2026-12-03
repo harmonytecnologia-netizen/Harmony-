@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-05",
+ "obs": "Produção diária 03/12 (PC ligado). Quadros reais (img_1204) + Reel OBRA REAL área de lazer/festa com ÁUDIO REAL (animacoes/obra_area_festa, clientes/VID-20250228-WA0200 e WA0202), sem voz de IA e sem música de biblioteca. 5º Reel da semana.",
+ "musica_reel": "19h: áudio real da obra (som da festa na área de lazer) — sem faixa de biblioteca",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Cada mesa com o seu cabo. 🖥️\n\nEscritório que montamos: rede cabeada em todas as estações. Computador fixo vai no cabo, Wi-Fi fica para celular e notebook — é assim que a chamada não cai e o sistema não trava no meio do expediente.\n\nNo seu escritório, os computadores estão no cabo ou no Wi-Fi? Comenta 👇 Salve para quem cuida da TI. Projeto de rede pelo direct.\n\n#RedeEstruturada #Escritorio #Cabeamento #WiFi #Empresas #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "1 cabo por mesa: a rede não cai. 🔌\n\n4 cuidados que fizemos neste escritório antes de ligar o primeiro computador:\n\n1. Ponto de rede em cada estação — computador fixo sempre no cabo\n2. Cada cabo crimpado na ordem, testado e etiquetado\n3. Tela e som da sala de reunião também no cabo (videochamada sem congelar)\n4. Rede em eletroduto próprio, longe da elétrica, definida no projeto da obra\n\nQual desses o seu escritório já tem? Comenta 👇 Salve e mande para o responsável pela obra.\n\n#RedeEstruturada #Escritorio #Cabeamento #Empresas #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_19h.mp4",
+   "thumb_offset": 900,
+   "legenda": "Sua área de lazer vira balada? 🎉\n\nObra real, som real: é assim que essa área de lazer ficou. Luz de festa, som e telão pensados juntos — e a piscina entrando no clima. Nada de caixinha improvisada no canto: cabo, caixa e luz entram no projeto antes da festa.\n\nAumenta o volume. Salve para a sua obra.\n\nComenta: festa em casa, SIM ou NÃO? 👇\n\n#AreaDeLazer #SomAmbiente #Iluminacao #Piscina #Festa #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_19h.mp4"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}

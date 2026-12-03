@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-06",
+ "obs": "Produção diária 03/12 (PC ligado). Quadros reais de obras (img_1204). Sem Reel (semana 30/11–06/12 com 5 Reels).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Luz que desenha a recepção. ✨\n\nObra real: perfil de LED em arco na parede e linhas no forro, em cenas por horário — mais clara de dia, aconchegante no fim da tarde. Sem fileira de interruptores: a cena muda sozinha.\n\nNa sua empresa, a luz da recepção muda ao longo do dia? Comenta 👇 Salve para o seu projeto. Fale com a MOVE pelo direct.\n\n#Iluminacao #LED #Automacao #Recepcao #ProjetoComercial #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "3 decisões que o gesso esconde. 🏗️\n\nDepois que o forro fecha, mudar custa quebra-quebra. Em obras reais nossas, isto foi definido antes:\n\n1. Luz em cenas: lustre e LED em circuitos separados, cada um com o seu módulo\n2. Caixa de som: recorte e fiação com o forro aberto, grelha pintada no teto\n3. Cortina motorizada: ponto de energia no forro e sanca com fundo para o trilho do motor\n\nDecide antes, fecha uma vez só. Qual dos três você ainda não decidiu? Comenta 👇 Salve e mande a planta pelo direct.\n\n#Automacao #CasaInteligente #CortinaMotorizada #Iluminacao #SomAmbiente #AltoPadrao #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-04",
+ "obs": "Produção diária 03/12 (PC ligado). Quadros REAIS de obras nunca publicados (automacao/planob/img_1204, script planob/dias_0412a0612.py). Sem Reel (semana 30/11–06/12 já tem 4; nova estratégia 4–5/semana).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Linhas de luz no forro. ✨\n\nPerfil de LED embutido no gesso, numa sala de TV que fizemos: à noite ele desenha o ambiente; de dia, quase some. O rasgo no forro, a fonte e o ponto do módulo entram no projeto antes do gesso fechar.\n\nVocê colocaria linhas de luz na sua sala? Comenta SIM ou NÃO 👇 Salve para mostrar ao seu arquiteto. Projeto pelo direct.\n\n#Iluminacao #LED #Automacao #SalaDeTV #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg",
+    "carrossel_6.jpg"
+   ],
+   "legenda": "5 passos para o som sumir no forro. 🔊\n\nDo forro aberto até só a música aparecer — tudo em obras reais nossas:\n\n1. O cabo passa com o forro aberto, identificado ponta a ponta\n2. Caixa de embutir feita para forro (fixação por garras, grelha fina)\n3. Recorte medido pela planta: distância da parede e do sofá\n4. Caixa no mesmo eixo dos spots, forro limpo\n5. Grelha pintada na cor do teto\n\nNinguém vê. Todo mundo ouve. Qual passo a sua obra está agora? Comenta 👇 Salve e mande a planta pelo direct.\n\n#SomAmbiente #SomEmbutido #Sonorizacao #Forro #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
