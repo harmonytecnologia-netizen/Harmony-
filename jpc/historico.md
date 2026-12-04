@@ -249,3 +249,7 @@
 | 2026-12-04 | 08h32 | corte GTA 6 (rodada 20h de 03/12, atrasada) | sem post: navegador do app não salva downloads (2ª rodada seguida); João avisado | — | — |
 | 2026-12-04 | 09h | story próprio | g6s075 story_1.jpg | — | 17914681407575250 |
 | 2026-12-04 | 09h | story próprio | g6s076 story_2.jpg | — | 18520186744097003 |
+| 2026-12-04 | 12h | feed (imagem) | g6f016 feed.jpg 'GTA 5 console x PC' | — | 18045323576641669 |
+| 2026-12-04 | 12h | story do feed | story_feed.jpg | — | 18103706600412935 |
+| 2026-12-04 | 12h | Reel JPC Ensina (capa) | ens009 reel.mp4 'Tela azul' + capa.jpg | ego_chall_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18152771983484465 |
+| 2026-12-04 | 12h | story do Reel | reel.mp4 | ego_chall_blue_deer.mp3 + narração Piper | 18116200139153405 |
