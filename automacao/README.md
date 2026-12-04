@@ -244,6 +244,7 @@ Planilha "Cronograma Instagram MOVE": https://claude.ai/artifact/U6qvqshwLh2DwVR
 
 ## Aprendizados das métricas (02/12/2026 — Reels sem voz de IA e carrosséis conceito)
 - Reels SEM voz de IA (só texto + música), 01–02/12: ganho/SOM 124 views, pulo 53%; câmera PoE 61 views, pulo 60%; videoporteiro 35 views em <24 h, pulo 56%. Pulo caiu um pouco (antes 60–65%), mas todos seguem <250 e com 19–24% assistido: tirar a voz de IA não basta, falta a voz do João / obra real em vídeo. Som segue o melhor tema.
+- (03/12) Fechou o padrão em 3 Reels 3D sem voz (ganho 125, PoE 68, videoporteiro 49 views; pulo 53–64%; 4,4–5,3 s assistidos): **pausar MOVE Explica 3D sem voz** até existir gravação do João. Reel de emergência = obra real em vídeo com áudio real (boliche Itapema 03/12: 11,5 s de tempo médio nas primeiras horas, o maior desde 14/11).
 - Carrosséis 100% imagem conceito de 29/11, 01/12 e 02/12: 15, 8 e 7 contas (com obra real, Wi-Fi 19/11: 21 contas; RJ45: 23). Regra: todo carrossel com pelo menos 2 slides de OBRA REAL da MOVE.
 
 ## Referências de concorrentes (estilo a seguir)
