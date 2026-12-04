@@ -27,7 +27,8 @@
   "g6f015",
   "g6f016",
   "g6f017",
-  "g6f018"
+  "g6f018",
+  "g6f022"
  ],
  "carrosseis": [
   "car001",
@@ -55,7 +56,8 @@
   "g6c014",
   "g6c015",
   "g6c016",
-  "g6c017"
+  "g6c017",
+  "g6c018"
  ],
  "stories": [
   "st000",
@@ -192,7 +194,12 @@
   "g6s086",
   "g6s087",
   "g6s088",
-  "g6s089"
+  "g6s089",
+  "g6s090",
+  "g6s091",
+  "g6s092",
+  "g6s093",
+  "g6s094"
  ],
  "fundos": [
   "pexels_pc_build_10405280.jpg",
@@ -393,6 +400,13 @@
   "ia_2026-11-15_1.jpg",
   "ia_2026-11-14_4.jpg",
   "ia_2026-11-15_3.jpg",
+  "pexels_gamer_telas.jpg",
+  "ia_2026-11-14_1.jpg",
+  "pexels_homem_jogando.jpg",
+  "pexels_mouse_mesa.jpg",
+  "ia_2026-11-15_1.jpg",
+  "pexels_setup_roxo.jpg",
+  "ia_2026-11-15_3.jpg",
   "pexels_gamer_telas.jpg"
  ],
  "musicas": [
@@ -483,6 +497,10 @@
   [
    "2026-12-06",
    "survival_mode_blue_deer.mp3"
+  ],
+  [
+   "2026-12-07",
+   "spontaneous_rodina.mp3"
   ]
  ],
  "reels": [
@@ -509,6 +527,7 @@
   "ens008",
   "ens009",
   "ens010",
-  "ens011"
+  "ens011",
+  "ens012"
  ]
 }
