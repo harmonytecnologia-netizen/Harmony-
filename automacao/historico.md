@@ -232,3 +232,5 @@
 - 2026-12-03 19:13 (Brasília) · 19h · story do carrossel · story_carrossel.jpg · media id 18121240688605148
 - 2026-12-03 19:13 (Brasília) · 19h · Reel OBRA REAL antes × depois boliche/game center Itapema "Isso aqui era um salão vazio." (reel_19h.mp4, thumb 12,5 s, música Its Been Sold — Chris von Sneidern + áudio real) · media id 18146156683653998
 - 2026-12-03 19:13 (Brasília) · 19h · story do Reel · reel_19h.mp4 · media id 18083066960742325
+- 2026-12-03 21:05 (rodada 21h) · story 15h · bastidor boliche Itapema "Achou a caixa de som?" · media 18042319283850144
+- 2026-12-03 21:05 (rodada 21h) · story 21h · enquete boliche Itapema "Quinta à noite: boliche ou cinema?" · media 18455873404123672
