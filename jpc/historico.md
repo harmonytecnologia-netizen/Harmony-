@@ -253,3 +253,4 @@
 | 2026-12-04 | 12h | story do feed | story_feed.jpg | — | 18103706600412935 |
 | 2026-12-04 | 12h | Reel JPC Ensina (capa) | ens009 reel.mp4 'Tela azul' + capa.jpg | ego_chall_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18152771983484465 |
 | 2026-12-04 | 12h | story do Reel | reel.mp4 | ego_chall_blue_deer.mp3 + narração Piper | 18116200139153405 |
+| 2026-12-04 | 15h43 | corte GTA 6 (rodada 15h) | sem post: navegador do app continua sem salvar downloads (3ª rodada seguida); sem live nova; João avisado | — | — |
