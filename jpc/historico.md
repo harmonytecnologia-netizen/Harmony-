@@ -254,3 +254,5 @@
 | 2026-12-04 | 12h | Reel JPC Ensina (capa) | ens009 reel.mp4 'Tela azul' + capa.jpg | ego_chall_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18152771983484465 |
 | 2026-12-04 | 12h | story do Reel | reel.mp4 | ego_chall_blue_deer.mp3 + narração Piper | 18116200139153405 |
 | 2026-12-04 | 15h43 | corte GTA 6 (rodada 15h) | sem post: navegador do app continua sem salvar downloads (3ª rodada seguida); sem live nova; João avisado | — | — |
+| 2026-12-04 | 19h | carrossel (7 slides) | g6c015 car_01..07.jpg 'GTA 6: os recordes até agora' | — | 17979789438184918 |
+| 2026-12-04 | 19h | story do carrossel | story_car.jpg | — | 18104128610644529 |
