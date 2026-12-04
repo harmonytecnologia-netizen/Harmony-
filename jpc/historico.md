@@ -241,3 +241,6 @@
 | 2026-12-03 | 12h | story do Reel | reel.mp4 | spontaneous_rodina.mp3 | 18014155433776029 |
 | 2026-12-03 | 19h | carrossel 7 slides | g6c014 car_01..07.jpg | — | 17973457665249074 |
 | 2026-12-03 | 19h | story do carrossel | story_car.jpg | — | 17883349128554945 |
+| 2026-12-03 | 15h | story próprio | g6s072 story_3.jpg | — | 18117471115868558 |
+| 2026-12-03 | 21h | story próprio | g6s073 story_4.jpg | — | 18015889685993821 |
+| 2026-12-03 | 21h | story próprio | g6s074 story_5.jpg | — | 18024791312947485 |
