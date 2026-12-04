@@ -6,7 +6,7 @@ O João colocou ~70 vídeos organizados por obra/cliente. Regra: 1 obra por Reel
 |---|---|---|---|---|
 | 1 | hotel candeias balneario camboriu | 15 vídeos (WhatsApp, 8–83 s) + 5 fotos: Clube Candeias (lounge com jardim vertical, escada colorida, restaurante com TVs, fachada, caixa/amplificador no rack) | "Som ambiente em hotel em BC": fachada → escada → lounge → TVs → equipamento | FEITO — Reel 20/11 12h (8 vídeos) + feed e 3 stories 20/11 |
 | 2 | House Beer | 1 vídeo + 2 fotos 09/04/2026, 1 vídeo 2024 | sonorização de bar/cervejaria em BC | a fazer |
-| 3 | posto | 2 vídeos 09/04/2026 (38 MB e 12 MB) | sonorização de posto em BC | quadros no feed + story 29/11 (vídeo ainda livre para Reel com áudio real) |
+| 3 | posto | 2 vídeos 09/04/2026 (38 MB e 12 MB) | sonorização de posto em BC | quadros no feed + story 29/11; Reel OBRA REAL com áudio real na fila 07/12 12h (animacoes/obra_posto_bc) + quadro de 200854 no story 15h 07/12 |
 | 4 | romanza | 3 vídeos (1 de 121 MB) | obra comercial (marcenaria, forro) | 2 quadros de VID-20250415-WA0071 em stories 28/11 |
 | 5 | pousada sunset porto belo | 2 vídeos + 5 fotos | som em pousada, Porto Belo | a fazer |
 | 6 | floripa | 4 vídeos | obra em Florianópolis | a fazer |
@@ -22,3 +22,5 @@ O João colocou ~70 vídeos organizados por obra/cliente. Regra: 1 obra por Reel
 Cuidados: não mostrar rosto/nome de cliente pessoa física nem endereço; estabelecimentos comerciais (hotel, bar, posto, pousada) podem ser citados como obra realizada. Vídeos do WhatsApp vêm com rotação (1024x576 + metadado) — o ffmpeg já gira certo.
 
 - 03/12: área de lazer com piscina e luz de festa (clientes/VID-20250228-WA0200 e WA0202) = Reel 05/12 19h com áudio real. Quadros de vários vídeos de 'clientes', romanza, katia, itajai, floripa e House Beer usados em feed/carrossel/stories de 04–06/12 (ver historico.md).
+
+- 04/12: Clube Candeias — vídeos 08.38.16, 08.38.45 e 08.39.56 (quadros novos: lounge/mezanino, escada, mesas, caixa no forro) em story 09h, carrossel 19h e story 21h de 07/12. clientes/VID-20250417-WA0098 (sala de reunião, tela desfocada) no feed 07/12. 'lap tv suportes' são vídeos de produto em fundo branco (não é obra).
