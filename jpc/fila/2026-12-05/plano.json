@@ -1,85 +1,86 @@
 {
- "data": "2026-12-05",
- "perfil": "harmony_computer",
- "conta_windsor": "17841445277894628",
- "09h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_1.jpg",
-   "pauta": "g6s080"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_2.jpg",
-   "pauta": "g6s081"
-  }
- ],
- "publicado_09h": true,
- "12h": [
-  {
-   "acao": "create_image_post",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/feed.jpg",
-   "legenda": "Como o GTA 6 roda nos consoles, segundo as análises de lançamento: PS5 e Xbox Series X partem de 1440p e escalam pra 4K; o Series S parte de 720p e vai pra 1080p. 📺\n\nPC bom, quando a versão sair, deve deixar você escolher resolução e qualidade do seu jeito.\n\nVocê joga em qual? 👇\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
-   "pauta": "g6f017"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_feed.jpg"
-  },
-  {
-   "acao": "create_video_post",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/reel.mp4",
-   "capa": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/capa.jpg",
-   "legenda": "🎓 JPC ENSINA: Ativa isso antes de jogar 👇\n\n1️⃣ Win + I (Configurações)\n2️⃣ Jogos\n3️⃣ Modo de Jogo > Ativado\n4️⃣ Fecha navegador e downloads antes de jogar\n\n💾 Salva pra fazer depois e manda pro amigo que tem PC lento\n\nO seu tava ligado? 👇\n\nPrecisa de ajuda? Manda TÉCNICO ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#pcgamer #dicasdepc #windows11 #manutencaodepc #pclento #hardware #setupgamer #gamerbrasil #mododejogo #fps #gamer",
-   "musica": "bad_news_steve_kane.mp3 (Biblioteca de áudio do YouTube) + narração Piper",
-   "pauta": "ens010",
-   "tipo_reel": "JPC Ensina",
-   "tema": "Modo de Jogo"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/reel.mp4",
-   "tipo": "video"
-  }
- ],
- "15h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_3.jpg",
-   "pauta": "g6s082"
-  }
- ],
- "19h": [
-  {
-   "acao": "create_carousel_post",
-   "arquivos": [
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_01.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_02.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_03.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_04.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_05.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_06.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_07.jpg"
-   ],
-   "legenda": "Como ligar o XMP/EXPO (passo a passo) 👉 arrasta pro lado!\n\n💾 Salva pra consultar depois e manda pro amigo.\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
-   "pauta": "g6c016"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_car.jpg"
-  }
- ],
- "21h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_4.jpg",
-   "pauta": "g6s083"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_5.jpg",
-   "pauta": "g6s084"
-  }
- ],
- "publicado_12h": true
+  "data": "2026-12-05",
+  "perfil": "harmony_computer",
+  "conta_windsor": "17841445277894628",
+  "09h": [
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_1.jpg",
+      "pauta": "g6s080"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_2.jpg",
+      "pauta": "g6s081"
+    }
+  ],
+  "publicado_09h": true,
+  "12h": [
+    {
+      "acao": "create_image_post",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/feed.jpg",
+      "legenda": "Como o GTA 6 roda nos consoles, segundo as análises de lançamento: PS5 e Xbox Series X partem de 1440p e escalam pra 4K; o Series S parte de 720p e vai pra 1080p. 📺\n\nPC bom, quando a versão sair, deve deixar você escolher resolução e qualidade do seu jeito.\n\nVocê joga em qual? 👇\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
+      "pauta": "g6f017"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_feed.jpg"
+    },
+    {
+      "acao": "create_video_post",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/reel.mp4",
+      "capa": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/capa.jpg",
+      "legenda": "🎓 JPC ENSINA: Ativa isso antes de jogar 👇\n\n1️⃣ Win + I (Configurações)\n2️⃣ Jogos\n3️⃣ Modo de Jogo > Ativado\n4️⃣ Fecha navegador e downloads antes de jogar\n\n💾 Salva pra fazer depois e manda pro amigo que tem PC lento\n\nO seu tava ligado? 👇\n\nPrecisa de ajuda? Manda TÉCNICO ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#pcgamer #dicasdepc #windows11 #manutencaodepc #pclento #hardware #setupgamer #gamerbrasil #mododejogo #fps #gamer",
+      "musica": "bad_news_steve_kane.mp3 (Biblioteca de áudio do YouTube) + narração Piper",
+      "pauta": "ens010",
+      "tipo_reel": "JPC Ensina",
+      "tema": "Modo de Jogo"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/reel.mp4",
+      "tipo": "video"
+    }
+  ],
+  "15h": [
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_3.jpg",
+      "pauta": "g6s082"
+    }
+  ],
+  "19h": [
+    {
+      "acao": "create_carousel_post",
+      "arquivos": [
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_01.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_02.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_03.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_04.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_05.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_06.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/car_07.jpg"
+      ],
+      "legenda": "Como ligar o XMP/EXPO (passo a passo) 👉 arrasta pro lado!\n\n💾 Salva pra consultar depois e manda pro amigo.\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
+      "pauta": "g6c016"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_car.jpg"
+    }
+  ],
+  "21h": [
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_4.jpg",
+      "pauta": "g6s083"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-05/story_5.jpg",
+      "pauta": "g6s084"
+    }
+  ],
+  "publicado_12h": true,
+  "publicado_19h": true
 }

@@ -268,3 +268,5 @@
 | 2026-12-05 | 12h | Reel JPC Ensina (capa) | ens010 reel.mp4 'Modo de Jogo' + capa.jpg | bad_news_steve_kane.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 17879612019580751 |
 | 2026-12-05 | 12h | story do Reel | reel.mp4 | bad_news_steve_kane.mp3 + narração Piper | 18164779657503018 |
 | 2026-12-05 | 18h15 | corte GTA 6 (rodada 20h) | sem post: navegador do app continua sem salvar downloads (4ª rodada seguida); sem live nova; João avisado | — | — |
+| 2026-12-05 | 19h | carrossel (7 slides) | g6c016 car_01..07.jpg 'Como ligar o XMP/EXPO (passo a passo)' | — | 18177228115458087 |
+| 2026-12-05 | 19h | story do carrossel | story_car.jpg (1ª tentativa deu erro "mídia não encontrada", conferido que não saiu, 2ª OK) | — | 17982006537152310 |
