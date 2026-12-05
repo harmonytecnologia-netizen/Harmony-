@@ -263,3 +263,7 @@
 | 2026-12-05 | 07h40 | produção diária | Fila 05–08/12 completa. 05–07/12 já tinham Reel 12h JPC Ensina com capa (hoje ens010). 08/12 criado: feed g6f024 'Driver em dia' (g6f019 XMP pulado: repetia carrossel XMP de 05/12), carrossel g6c024 'Antes de comprar peça: 5 perguntas' (g6c019 notebook x desktop pulado: repetia feed de 07/12), stories g6s095–099, Reel ens013 'instalar SSD NVMe' (5 passos, 33,1 s, capa 'INSTALA SEU SSD'; ego_chall_blue_deer.mp3). GTA 6: sem versão PC/requisito oficial (conferido) | — | — |
 | 2026-12-05 | 09h | story próprio | g6s080 story_1.jpg | — | 18192965713414561 |
 | 2026-12-05 | 09h | story próprio | g6s081 story_2.jpg (1ª tentativa deu erro "mídia não encontrada", conferido que não saiu, 2ª OK) | — | 18125430014516853 |
+| 2026-12-05 | 12h | post de feed (imagem) | g6f017 feed.jpg 'GTA 6 nos consoles: resolução' | — | 18131916599492590 |
+| 2026-12-05 | 12h | story do feed | story_feed.jpg (1ª tentativa deu erro "mídia não encontrada", conferido que não saiu, 2ª OK) | — | 18120909779329314 |
+| 2026-12-05 | 12h | Reel JPC Ensina (capa) | ens010 reel.mp4 'Modo de Jogo' + capa.jpg | bad_news_steve_kane.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 17879612019580751 |
+| 2026-12-05 | 12h | story do Reel | reel.mp4 | bad_news_steve_kane.mp3 + narração Piper | 18164779657503018 |
