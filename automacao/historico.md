@@ -244,3 +244,4 @@
 - 2026-12-04 19:12 (Brasília) · 19h · carrossel OBRA REAL "5 passos para o som sumir no forro." (6 slides, carrossel_1–6.jpg) · media id 18440535592147797
 - 2026-12-04 19:12 (Brasília) · 19h · story do carrossel · story_carrossel.jpg · media id 18280273018310010
 - 2026-12-04 19:12 (Brasília) — SEM Reel às 19h: plano de 04/12 sem Reel pela estratégia de 27/11 aprovada pelo João (4–5 Reels/semana; semana já com 4) e MOVE Explica 3D sem voz pausado desde 03/12 (README). Emergência de Reel não acionada (mesma decisão das 12h); João avisado do conflito com a regra "1 Reel todo dia" da tarefa agendada.
+- 2026-12-04 21h (rodada 21:04): story 15h (story_15h_1.jpg, quadro real de obra) — media 18050740997828996; story 21h (story_21h_1.jpg, quadro real de obra) — media 18504109612105056.
