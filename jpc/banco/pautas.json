@@ -326,6 +326,62 @@
    "sub": "Pacote 'GTA 6 PC/Xbox' vazado não é versão oficial. Além de pirataria, é a isca perfeita pra vírus e roubo de conta.",
    "legenda": "🚨 Viu 'GTA 6 vazado rodando no PC' pra baixar? NÃO BAIXA.\n\nNão é versão oficial: é pirataria e isca perfeita pra vírus, minerador e roubo de conta (Steam, banco, Instagram).\n\nVersão de PC oficial ainda não foi anunciada. Manda pro amigo 👇",
    "id": "g6f026"
+  },
+  {
+   "titulo": "Fonte genérica? Perigo",
+   "destaque": "Fonte",
+   "sub": "A fonte alimenta tudo. Fonte fraca ou sem certificação derruba o PC e pode queimar peça.",
+   "legenda": "A peça que ninguém mostra no setup é a que mais importa: a FONTE. ⚡\n\nFonte genérica ou fraca pode desligar o PC em jogo pesado e até levar peça junto. Antes de trocar a placa de vídeo, confere se a fonte aguenta.\n\nVocê sabe a marca e a potência da sua? 👇",
+   "id": "g6f027"
+  },
+  {
+   "titulo": "HD no PC em 2026?",
+   "destaque": "HD",
+   "sub": "Jogo grande de mundo aberto em HD mecânico = carregamento lento e textura aparecendo tarde.",
+   "legenda": "Ainda joga com tudo num HD mecânico? 🐢\n\nJogo de mundo aberto lê muita coisa do disco o tempo todo. No HD, carrega devagar e a textura aparece atrasada. SSD NVMe é o upgrade que mais se sente no dia a dia.\n\nSeu Windows tá no SSD ou no HD? 👇",
+   "id": "g6f028"
+  },
+  {
+   "titulo": "144 Hz ligado?",
+   "destaque": "144 Hz",
+   "sub": "Comprou monitor de 144 Hz e ele roda a 60? Confere em Configurações > Sistema > Tela > Tela avançada.",
+   "legenda": "Monitor de 144 Hz rodando a 60 Hz é mais comum do que parece. 🖥️\n\nConfere: Configurações > Sistema > Tela > Tela avançada > Escolha uma taxa de atualização. E usa cabo DisplayPort ou HDMI que aguente.\n\nO seu tá em quantos Hz? 👇",
+   "id": "g6f029"
+  },
+  {
+   "titulo": "Gabinete respira?",
+   "destaque": "respira",
+   "sub": "Ventoinha de entrada na frente, saída atrás e em cima. Fluxo de ar certo baixa a temperatura.",
+   "legenda": "PC bonito com RGB mas cozinhando por dentro? 🔥\n\nRegra simples: ar frio entra pela frente (e por baixo), ar quente sai por trás e por cima. Ventoinha virada errada atrapalha tudo.\n\nQuantas ventoinhas tem no seu? 👇",
+   "id": "g6f030"
+  },
+  {
+   "titulo": "Pacote de PC pronto pro GTA 6",
+   "destaque": "pronto",
+   "sub": "Base pensada pro GTA 6 chegar ao PC: SSD NVMe, 32 GB em dual channel, placa com folga de VRAM. (estimativa JPC, sem requisito oficial)",
+   "legenda": "Quer deixar o PC pronto pra quando o GTA 6 chegar ao PC? 🎯\n\nNossa estimativa (sem requisito oficial ainda): SSD NVMe, 16 GB no mínimo (32 GB melhor) em dual channel e placa de vídeo com folga de VRAM. Nada de promessa de FPS: a Rockstar não divulgou requisito.\n\nO que falta no seu? 👇",
+   "id": "g6f031"
+  },
+  {
+   "titulo": "Pasta térmica seca",
+   "destaque": "Pasta térmica",
+   "sub": "PC com anos de uso esquentando? A pasta térmica do processador pode ter ressecado.",
+   "legenda": "PC de 3, 4 anos esquentando do nada? 🌡️\n\nAlém da poeira, a pasta térmica entre o processador e o cooler resseca com o tempo. Trocar é manutenção simples pra quem sabe — se não sabe, chama quem sabe.\n\nQuando foi a última vez que limpou o seu? 👇",
+   "id": "g6f032"
+  },
+  {
+   "titulo": "Windows atualizado",
+   "destaque": "atualizado",
+   "sub": "Atualização do Windows traz correção de segurança e de desempenho. Configurações > Windows Update.",
+   "legenda": "Aquela atualização do Windows que você vive adiando? 😅\n\nEla traz correção de segurança e, às vezes, de desempenho em jogo. Configurações > Windows Update > Verificar atualizações. Faz quando não for jogar.\n\nVocê atualiza ou adia sempre? 👇",
+   "id": "g6f033"
+  },
+  {
+   "titulo": "Cabo de vídeo no lugar certo",
+   "destaque": "lugar certo",
+   "sub": "Tem placa de vídeo? O cabo do monitor vai NA PLACA, não na placa-mãe.",
+   "legenda": "Erro clássico: placa de vídeo nova e o cabo do monitor ligado na placa-mãe. 🤦\n\nSe tem placa de vídeo, o cabo vai nas saídas dela (as de baixo, na traseira). Senão você joga no vídeo integrado ou fica sem imagem.\n\nJá viu alguém fazer isso? 👇",
+   "id": "g6f034"
   }
  ],
  "carrosseis": [
@@ -1622,6 +1678,84 @@
     {
      "t": "Esquentando muito?",
      "b": "Manda TÉCNICO no Direct que a gente vê."
+    }
+   ]
+  },
+  {
+   "id": "g6c027",
+   "capa": "PC travando no jogo? 5 testes",
+   "slides": [
+    {
+     "t": "1",
+     "b": "Ctrl+Shift+Esc: veja se CPU, memória ou disco estão em 100%."
+    },
+    {
+     "t": "2",
+     "b": "Fecha o que roda em segundo plano (navegador, launcher)."
+    },
+    {
+     "t": "3",
+     "b": "Atualiza o driver da placa de vídeo pelo site oficial."
+    },
+    {
+     "t": "4",
+     "b": "Confere temperatura e poeira (PC desligado da tomada)."
+    },
+    {
+     "t": "5",
+     "b": "Não resolveu? Manda TÉCNICO no Direct."
+    }
+   ]
+  },
+  {
+   "id": "g6c028",
+   "capa": "Upgrade por etapas: a ordem",
+   "slides": [
+    {
+     "t": "1º SSD",
+     "b": "Windows e jogos no SSD NVMe."
+    },
+    {
+     "t": "2º Memória",
+     "b": "16 GB+ em dual channel (2 pentes)."
+    },
+    {
+     "t": "3º Placa de vídeo",
+     "b": "A que mais pesa no FPS."
+    },
+    {
+     "t": "4º Fonte",
+     "b": "Se a placa nova pedir mais energia."
+    },
+    {
+     "t": "Dúvida?",
+     "b": "Manda ORÇAMENTO no Direct que a gente monta a ordem do seu."
+    }
+   ]
+  },
+  {
+   "id": "g6c029",
+   "capa": "GTA 6 no PC: o que já se sabe",
+   "slides": [
+    {
+     "t": "Plataformas",
+     "b": "Saiu em 19/11/2026 só no PS5 e Xbox Series X|S."
+    },
+    {
+     "t": "PC",
+     "b": "Sem versão, data ou requisito oficial anunciado."
+    },
+    {
+     "t": "Histórico",
+     "b": "GTA 5 chegou ao PC uns 19 meses depois do console."
+    },
+    {
+     "t": "Cuidado",
+     "b": "'Versão PC' pra baixar hoje = golpe ou vírus."
+    },
+    {
+     "t": "Enquanto isso",
+     "b": "Base pronta: SSD, 16–32 GB, placa com folga (estimativa JPC, sem requisito oficial)."
     }
    ]
   }
