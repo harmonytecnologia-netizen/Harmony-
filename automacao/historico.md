@@ -257,3 +257,4 @@
 - 2026-12-05 19:15 (Brasília) · 19h · story do carrossel · story_carrossel.jpg · media id 18119792729172064
 - 2026-12-05 19:15 (Brasília) · 19h · Reel OBRA REAL área de lazer/festa "Sua área de lazer vira balada?" (reel_19h.mp4, áudio real da obra, thumb 900 ms) · media id 18111455465209815 — plano trouxe Reel obra real, não MOVE Explica 3D; Reel MOVE Explica 3D do dia já saiu às 12h (18123329530965716)
 - 2026-12-05 19:15 (Brasília) · 19h · story do Reel · reel_19h.mp4 · media id 18124423975762973
+- 2026-12-05 21h05 (rodada 21h) — story 15h (story_15h_1.jpg) media 18646868812021746; story 21h (story_21h_1.jpg) media 18119474897012587 — tema: rede cabeada no escritório / obra real
