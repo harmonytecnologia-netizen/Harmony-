@@ -64,6 +64,11 @@ música com direitos (só Biblioteca de áudio do YouTube ou trilha própria).
      depois `video.captureStream()` + MediaRecorder (video/webm;codecs=vp9,opus, 12 Mbps, start(1000)) por 40–70 s em tempo real.
   3. Baixar: Blob dos pedaços -> `<a download>`.click(); cai em C:\Users\PC\Downloads como <uuid>.tmp do mesmo tamanho do blob.
      device_list_dir (pasta Downloads já liberada) -> device_stage_files -> ffmpeg para mp4 30 fps antes do corte.py.
+     SE O DOWNLOAD NÃO SALVAR (quebrado desde 03/12): Blob -> base64 em window.__b64 (btoa em blocos de 32768 bytes) e devolver em
+     pedaços de 900.000 caracteres pelo javascript_tool: `'@@W<i>@@'+window.__b64.slice(i*900000,(i+1)*900000)+'@@FIM@@'`
+     (último pedaço com padEnd p/ ficar >300 mil). Cada resultado vai para arquivo em ~/.claude/projects/<proj>/<sessão>/tool-results/;
+     juntar em Python (regex @@W(\d+)@@ ... @@FIM@@, base64 decode) e conferir o tamanho com b.size. Acima de ~950 mil caracteres
+     o resultado é truncado (262 mil). ~10 chamadas em paralelo por vez. Para ver a cena antes: canvas.drawImage(video)->toDataURL jpeg.
   4. No PC não há yt-dlp/4K Video Downloader e o terminal não aceita digitação pelo computer use; sites tipo cobalt travam na verificação anti-robô.
 - Legenda: `--corrigir "ERRADA:CERTA" "NO@EXPLODE?:NÃO"` no corte.py corrige palavras do Whisper (uma por regra; @PROXIMA = só antes dessa palavra).
 - Webcam do Paulinho (layout das lives do YouTube 1920x1080): canto superior esquerdo, `--layout cam-cima --cam 10,15,495,270`.
