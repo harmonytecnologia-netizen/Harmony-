@@ -278,3 +278,7 @@
 | 2026-12-06 | 07h30 | produção diária | Fila 06–09/12 completa. 06–08/12 já tinham Reel 12h JPC Ensina com capa (hoje ens011 'extensões e programas suspeitos'). 09/12 criado: feed g6f020 'Gargalo: o vilão', carrossel g6c020 'Config gráfica: o que baixar primeiro', stories g6s100–104, Reel ens014 'PC reiniciando sozinho / esquentando' (4 passos, 27,9 s, capa 'PC REINICIANDO SOZINHO?'; bad_news_steve_kane.mp3; caminho Gerenciador de Tarefas > Desempenho > GPU). +20 stories no banco. GTA 6: sem versão PC/requisito oficial (só rumor de 2027, conferido); 68 links raw 200. Obs.: Piper falhou na 1ª tentativa (modelo ainda baixando), 2ª OK | — | — |
 | 2026-12-06 | 09h | story próprio | g6s085 story_1.jpg | — | 18582092281077708 |
 | 2026-12-06 | 09h | story próprio | g6s086 story_2.jpg | — | 17991837617908068 |
+| 2026-12-06 | 12h | post de feed (imagem) | g6f018 feed.jpg 'Tem 16 GB num pente só? (dual channel)' | — | 17884499175547735 |
+| 2026-12-06 | 12h | story do feed | story_feed.jpg | — | 18039112724909812 |
+| 2026-12-06 | 12h | Reel JPC Ensina (capa) | ens011 reel.mp4 'extensões e programas suspeitos' + capa.jpg | survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18101548979459260 |
+| 2026-12-06 | 12h | story do Reel | reel.mp4 | survival_mode_blue_deer.mp3 + narração Piper | 18651693301027637 |
