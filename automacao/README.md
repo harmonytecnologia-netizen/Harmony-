@@ -11,6 +11,22 @@ Manual que a rotina diária segue. Tudo aqui foi definido com o João.
 - Publicar direto, sem esperar aprovação (pedido do João).
 - Post diário às **12h** (horário de Brasília).
 
+## REGRA VISUAL DO JOÃO (06/12/2026 — PERMANENTE, vale ACIMA de qualquer outra regra de imagem, inclusive as de "obra real" no feed/carrossel)
+O João achou horrível o padrão de 01–06/12 (quadro/print de vídeo de obra com texto por cima; uma das fotos tinha lixo e fios no chão).
+- **PROIBIDO** no feed, carrossel e stories: quadro/print tirado de vídeo, foto de celular da obra com texto por cima, foto com bagunça, entulho, lixo, fio solto, plástico, ferramenta largada, gente cortada ou tela de configuração.
+- **Toda imagem de feed, carrossel e story = imagem ULTRARREALISTA gerada no ChatGPT do João**, no padrão das que ele aprovou (close do cabo de som clipado/organizado no forro, perfil de LED na marcenaria): detalhe técnico bonito e limpo, luz de revista, materiais nobres, profundidade de campo, sem pessoas de rosto, sem texto e sem marca na imagem. Legenda sempre com "Ambiente conceito."
+- Texto na arte: só o título curto em serif + kicker (premium.py / carrossel_3d.py). A imagem é a protagonista; nada de foto amadora "segurando" o texto.
+- Cada imagem é nova (regra de nunca repetir continua). Prompts guardados em `automacao/prompts_chatgpt/AAAA-MM-DD.md`.
+- Antes de publicar, olhar cada arte: se houver qualquer sujeira, defeito de IA (mão, letra, cabo derretido) ou cara de amador, gerar de novo.
+- Vídeo de obra real continua valendo só para REEL, e só se o trecho estiver limpo e bonito (sem entulho, sem bagunça); se não estiver, não usa.
+- **Reels:** o João achou os Reels atuais muito ruins. Reel fraco não vai ao ar — melhor dia sem Reel. Ver "REELS — PADRÃO 06/12" abaixo.
+
+## REELS — PADRÃO 06/12/2026
+- Proibido: foto parada com zoom, vídeo de obra com bagunça, voz sintética, texto pequeno, abertura lenta.
+- Base visual: imagens ultrarrealistas do ChatGPT em sequência de CLOSES de detalhe (cabo clipado, caixa entrando no gesso, LED acendendo, cortina fechando), com cortes rápidos (1–1,5 s), movimento de câmera suave e transição "antes → depois" (aceso/apagado, bagunça → organizado) feita com 2 imagens do mesmo enquadramento gerado no ChatGPT (pedir a 2ª como edição da 1ª).
+- Quando houver gerador de vídeo por imagem (decisão do João), animar as mesmas imagens.
+- 12–18 s, gancho com número/dor no 1º segundo em letra grande, música real da Biblioteca do YouTube, sem repetir faixa.
+
 ## FREQUÊNCIA OBRIGATÓRIA (combinado com o João em 13/11/2026 — vale acima de qualquer outra regra)
 TODOS OS DIAS, sem falhar nenhum dia:
 - **1 post de feed** (imagem 1080x1350) — publica às 12h.
