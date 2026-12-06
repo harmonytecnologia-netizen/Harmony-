@@ -1,7 +1,6 @@
 {
  "data": "2026-12-07",
- "obs": "Produção diária 04/12 (PC ligado). Quadros reais nunca publicados (planob/img_1207: Clube Candeias BC, posto BC, sala de reunião com tela desfocada) + Reel OBRA REAL posto em BC com ÁUDIO REAL (animacoes/obra_posto_bc, posto/20260409_200812 e 200854), sem voz de IA e sem música de biblioteca. 1º Reel da semana 07–13/12.",
- "musica_reel": "12h: áudio real da obra (música ambiente do posto) — sem faixa de biblioteca",
+ "obs": "REFEITO em 06/12 pela regra visual do João (README 'REGRA VISUAL DO JOÃO'): todas as artes com imagens ultrarrealistas do ChatGPT (automacao/planob/img_ia; script planob/dia_0712_ia.py). Feed/stories SOM no forro; carrossel AUTOMAÇÃO cena Boa noite. Reel de obra do posto RETIRADO (João achou os Reels ruins).",
  "09h": [
   {
    "acao": "create_story",
@@ -12,21 +11,11 @@
   {
    "acao": "create_image_post",
    "arquivo": "feed.jpg",
-   "legenda": "Tela, som e luz na mesma sala. 🖥️\n\nSala de reunião que entregamos: tela grande no cabo, som para a videochamada e linhas de LED no projeto. Tudo pensado junto — nada de extensão no chão nem caixinha improvisada em cima da mesa.\n\nNa sua empresa, a sala de reunião está pronta para apresentar? Comenta 👇 Salve para o seu projeto. Fale com a MOVE pelo direct.\n\n#SalaDeReuniao #ProjetoComercial #Iluminacao #LED #Empresas #LitoralSC #MOVE"
+   "legenda": "Cabo clipado, forro sem ruído. 🔊\n\nAntes do gesso fechar é que o som fica bom ou ruim. Na MOVE, o cabo de áudio corre preso no perfil, com clipe a cada trecho, identificado e longe do eletroduto de energia — assim não tem chiado, não tem cabo raspando e a manutenção é fácil.\n\nNa sua obra o forro já fechou? Comenta: SIM ou NÃO 👇\nSalve para mostrar para o seu instalador.\n\nAmbiente conceito.\n\n#Sonorizacao #SomAmbiente #ForroDeGesso #CasaInteligente #AltoPadrao #MOVE"
   },
   {
    "acao": "create_story",
    "arquivo": "story_feed.jpg"
-  },
-  {
-   "acao": "create_video_post",
-   "arquivo": "reel_12h.mp4",
-   "thumb_offset": 12500,
-   "legenda": "Música do posto até a bomba? ⛽🎶\n\nObra real em Balneário Camboriú, com o som real do lugar: música ambiente na conveniência e na pista, no volume certo — dá para ouvir sem atrapalhar quem está atendendo. O segredo é distribuir várias caixas em volume moderado, não uma só no máximo.\n\nAumenta o volume. Salve para o seu negócio.\n\nComenta: música no posto, SIM ou NÃO? 👇\n\n#SomAmbiente #Sonorizacao #Posto #BalnearioCamboriu #ProjetoComercial #MOVE"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "reel_12h.mp4"
   }
  ],
  "15h": [
@@ -45,7 +34,7 @@
     "carrossel_4.jpg",
     "carrossel_5.jpg"
    ],
-   "legenda": "2 níveis, 1 volume certo. 🎵\n\nNo Clube Candeias, em Balneário Camboriú, o som ambiente tinha que funcionar do lounge ao mezanino. 4 cuidados do projeto:\n\n1. Caixa de embutir no forro, no eixo dos trilhos de luz — o som chega, o aparelho não aparece\n2. Volume por zona: mesa conversa, lounge anima\n3. Várias caixas em volume moderado, não uma só no máximo\n4. Cabo e caixa definidos com o forro aberto, antes da inauguração\n\nQual desses o seu espaço já tem? Comenta 👇 Salve e mande a planta pelo direct.\n\n#SomAmbiente #Sonorizacao #ProjetoComercial #BalnearioCamboriu #LitoralSC #MOVE"
+   "legenda": "9 luzes, 1 toque. 🌙\n\nA cena \"Boa noite\" da automação faz o que você faria andando pela casa:\n\n1. Apaga as luzes e deixa só o caminho aceso no rodapé\n2. Fecha as cortinas sozinha\n3. Tudo comandado de um quadro organizado — nada de módulo escondido na parede\n4. E a casa entra em silêncio\n\nVocê ainda apaga luz por luz antes de dormir? Comenta SIM ou NÃO 👇 Salve e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #Iluminacao #AltoPadrao #MOVE"
   },
   {
    "acao": "create_story",

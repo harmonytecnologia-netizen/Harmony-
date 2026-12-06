@@ -1,6 +1,6 @@
 {
  "data": "2026-12-06",
- "obs": "Produção diária 03/12 (PC ligado). Quadros reais de obras (img_1204). Sem Reel (semana 30/11–06/12 com 5 Reels).",
+ "obs": "Produção diária 03/12 (PC ligado). Quadros reais de obras (img_1204). Sem Reel (semana 30/11–06/12 com 5 Reels). | 06/12 15h: 19h carrossel e 21h story REFEITOS com imagens ultrarrealistas do ChatGPT (regra visual do João).",
  "09h": [
   {
    "acao": "create_story",
@@ -34,7 +34,7 @@
     "carrossel_4.jpg",
     "carrossel_5.jpg"
    ],
-   "legenda": "3 decisões que o gesso esconde. 🏗️\n\nDepois que o forro fecha, mudar custa quebra-quebra. Em obras reais nossas, isto foi definido antes:\n\n1. Luz em cenas: lustre e LED em circuitos separados, cada um com o seu módulo\n2. Caixa de som: recorte e fiação com o forro aberto, grelha pintada no teto\n3. Cortina motorizada: ponto de energia no forro e sanca com fundo para o trilho do motor\n\nDecide antes, fecha uma vez só. Qual dos três você ainda não decidiu? Comenta 👇 Salve e mande a planta pelo direct.\n\n#Automacao #CasaInteligente #CortinaMotorizada #Iluminacao #SomAmbiente #AltoPadrao #MOVE"
+   "legenda": "4 detalhes que o gesso esconde. 🎵\n\nSom bom no forro não é sorte, é projeto:\n\n1. Caixa com fundo fechado — o grave não se perde nem vaza para cima\n2. Recorte no gabarito — furo redondo, moldura sem remendo\n3. Cabo na bitola certa — o volume não cai no fim da linha\n4. Tudo decidido com o forro aberto — depois, a caixa some e o som aparece\n\nQual desses a sua casa já tem? Comenta o número 👇 Salve e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#SomAmbiente #Sonorizacao #HomeTheater #CasaInteligente #AltoPadrao #MOVE"
   },
   {
    "acao": "create_story",
