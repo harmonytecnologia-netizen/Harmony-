@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Anton,86,&H00FFFFFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}QUE ISSO?{\r}
+Dialogue: 0,0:00:02.30,0:00:03.60,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}CORRE,{\r} CORRE!
+Dialogue: 0,0:00:03.60,0:00:05.20,L,,0,0,0,,CORRE, {\c&H4FE1FF&\fscx112\fscy112}CORRE!{\r}
+Dialogue: 0,0:00:08.95,0:00:10.30,L,,0,0,0,,NÃO DÁ PRA {\c&H4FE1FF&\fscx112\fscy112}MATAR{\r} O CA...
+Dialogue: 0,0:00:16.80,0:00:17.80,L,,0,0,0,,É O {\c&H4FE1FF&\fscx112\fscy112}JASON!{\r}
+Dialogue: 0,0:00:18.40,0:00:19.60,L,,0,0,0,,É O {\c&H4FE1FF&\fscx112\fscy112}JASON!{\r}
+Dialogue: 0,0:00:29.70,0:00:31.10,L,,0,0,0,,MEU DEUS {\c&H4FE1FF&\fscx112\fscy112}DO CÉU!{\r}
+Dialogue: 0,0:00:32.30,0:00:33.95,L,,0,0,0,,ISSO AQUI FOI O {\c&H4FE1FF&\fscx112\fscy112}ÁPICE{\r}
+Dialogue: 0,0:00:35.10,0:00:36.30,L,,0,0,0,,EU {\c&H4FE1FF&\fscx112\fscy112}NÃO ACREDITO{\r}
+Dialogue: 0,0:00:36.30,0:00:37.50,L,,0,0,0,,QUE EU FIZ {\c&H4FE1FF&\fscx112\fscy112}UM TREM DESSE{\r}
