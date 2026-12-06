@@ -283,3 +283,5 @@
 | 2026-12-06 | 12h | Reel JPC Ensina (capa) | ens011 reel.mp4 'extensões e programas suspeitos' + capa.jpg | survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18101548979459260 |
 | 2026-12-06 | 12h | story do Reel | reel.mp4 | survival_mode_blue_deer.mp3 + narração Piper | 18651693301027637 |
 | 2026-12-06 | 15h43 | corte GTA 6 (rodada 15h) | sem post: navegador do app continua sem salvar downloads (6ª rodada seguida); sem live nova; João avisado | — | — |
+| 2026-12-06 | 19h | carrossel 7 slides | g6c017 car_01..07.jpg 'Gargalo: entenda em 5 slides' | — | 18113536865284873 |
+| 2026-12-06 | 19h | story do carrossel | story_car.jpg | — | 18135889729690447 |

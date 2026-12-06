@@ -1,85 +1,86 @@
 {
- "data": "2026-12-06",
- "perfil": "harmony_computer",
- "conta_windsor": "17841445277894628",
- "09h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_1.jpg",
-   "pauta": "g6s085"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_2.jpg",
-   "pauta": "g6s086"
-  }
- ],
- "12h": [
-  {
-   "acao": "create_image_post",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/feed.jpg",
-   "legenda": "Tem 16 GB num pente só? Cuidado. ⚠️\n\nCom 2 pentes a memória trabalha em dual channel e o processador recebe dados mais rápido. Em jogo de mundo aberto, como deve ser o GTA 6 no PC, isso costuma fazer diferença nas quedas de FPS.\n\nQuantos pentes tem no seu? 👇\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
-   "pauta": "g6f018"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_feed.jpg"
-  },
-  {
-   "acao": "create_video_post",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/reel.mp4",
-   "capa": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/capa.jpg",
-   "legenda": "🎓 JPC ENSINA: Teu navegador tá estranho? 👇\n\n1️⃣ Navegador > Menu > Extensões\n2️⃣ Remove o que você não instalou\n3️⃣ Configurações > Aplicativos > Aplicativos instalados\n4️⃣ Desinstala o estranho e roda o Defender\n\n💾 Salva pra fazer depois e manda pro amigo que tem PC lento\n\nJá achou extensão estranha aí? 👇\n\nPrecisa de ajuda? Manda TÉCNICO ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#pcgamer #dicasdepc #windows11 #manutencaodepc #pclento #hardware #setupgamer #gamerbrasil #seguranca #navegador #virus",
-   "musica": "survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper",
-   "pauta": "ens011",
-   "tipo_reel": "JPC Ensina",
-   "tema": "extensões e programas suspeitos"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/reel.mp4",
-   "tipo": "video"
-  }
- ],
- "15h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_3.jpg",
-   "pauta": "g6s087"
-  }
- ],
- "19h": [
-  {
-   "acao": "create_carousel_post",
-   "arquivos": [
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_01.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_02.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_03.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_04.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_05.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_06.jpg",
-    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_07.jpg"
-   ],
-   "legenda": "Gargalo: entenda em 5 slides 👉 arrasta pro lado!\n\n💾 Salva pra consultar depois e manda pro amigo.\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
-   "pauta": "g6c017"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_car.jpg"
-  }
- ],
- "21h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_4.jpg",
-   "pauta": "g6s088"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_5.jpg",
-   "pauta": "g6s089"
-  }
- ],
- "publicado_09h": true,
- "publicado_12h": true
+  "data": "2026-12-06",
+  "perfil": "harmony_computer",
+  "conta_windsor": "17841445277894628",
+  "09h": [
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_1.jpg",
+      "pauta": "g6s085"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_2.jpg",
+      "pauta": "g6s086"
+    }
+  ],
+  "12h": [
+    {
+      "acao": "create_image_post",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/feed.jpg",
+      "legenda": "Tem 16 GB num pente só? Cuidado. ⚠️\n\nCom 2 pentes a memória trabalha em dual channel e o processador recebe dados mais rápido. Em jogo de mundo aberto, como deve ser o GTA 6 no PC, isso costuma fazer diferença nas quedas de FPS.\n\nQuantos pentes tem no seu? 👇\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
+      "pauta": "g6f018"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_feed.jpg"
+    },
+    {
+      "acao": "create_video_post",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/reel.mp4",
+      "capa": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/capa.jpg",
+      "legenda": "🎓 JPC ENSINA: Teu navegador tá estranho? 👇\n\n1️⃣ Navegador > Menu > Extensões\n2️⃣ Remove o que você não instalou\n3️⃣ Configurações > Aplicativos > Aplicativos instalados\n4️⃣ Desinstala o estranho e roda o Defender\n\n💾 Salva pra fazer depois e manda pro amigo que tem PC lento\n\nJá achou extensão estranha aí? 👇\n\nPrecisa de ajuda? Manda TÉCNICO ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#pcgamer #dicasdepc #windows11 #manutencaodepc #pclento #hardware #setupgamer #gamerbrasil #seguranca #navegador #virus",
+      "musica": "survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper",
+      "pauta": "ens011",
+      "tipo_reel": "JPC Ensina",
+      "tema": "extensões e programas suspeitos"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/reel.mp4",
+      "tipo": "video"
+    }
+  ],
+  "15h": [
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_3.jpg",
+      "pauta": "g6s087"
+    }
+  ],
+  "19h": [
+    {
+      "acao": "create_carousel_post",
+      "arquivos": [
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_01.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_02.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_03.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_04.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_05.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_06.jpg",
+        "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/car_07.jpg"
+      ],
+      "legenda": "Gargalo: entenda em 5 slides 👉 arrasta pro lado!\n\n💾 Salva pra consultar depois e manda pro amigo.\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
+      "pauta": "g6c017"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_car.jpg"
+    }
+  ],
+  "21h": [
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_4.jpg",
+      "pauta": "g6s088"
+    },
+    {
+      "acao": "create_story",
+      "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-12-06/story_5.jpg",
+      "pauta": "g6s089"
+    }
+  ],
+  "publicado_09h": true,
+  "publicado_12h": true,
+  "publicado_19h": true
 }
