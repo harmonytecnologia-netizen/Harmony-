@@ -270,3 +270,6 @@
 | 2026-12-05 | 18h15 | corte GTA 6 (rodada 20h) | sem post: navegador do app continua sem salvar downloads (4ª rodada seguida); sem live nova; João avisado | — | — |
 | 2026-12-05 | 19h | carrossel (7 slides) | g6c016 car_01..07.jpg 'Como ligar o XMP/EXPO (passo a passo)' | — | 18177228115458087 |
 | 2026-12-05 | 19h | story do carrossel | story_car.jpg (1ª tentativa deu erro "mídia não encontrada", conferido que não saiu, 2ª OK) | — | 17982006537152310 |
+| 2026-12-05 | 15h (rodada 21h) | story próprio | g6s082 story_3.jpg | — | 18650753548008043 |
+| 2026-12-05 | 21h | story próprio | g6s083 story_4.jpg | — | 18346189717285877 |
+| 2026-12-05 | 21h | story próprio | g6s084 story_5.jpg | — | 18103469930197687 |
