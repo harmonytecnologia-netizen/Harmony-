@@ -274,3 +274,4 @@
 | 2026-12-05 | 21h | story próprio | g6s083 story_4.jpg | — | 18346189717285877 |
 | 2026-12-05 | 21h | story próprio | g6s084 story_5.jpg | — | 18103469930197687 |
 | 2026-12-05 | 21h24 | corte GTA 6 (rodada 20h) | sem post: navegador do app continua sem salvar downloads (5ª rodada seguida); sem live nova; João avisado | — | — |
+| 2026-12-05 | 21h55 | conferência diária | Windsor OK (Trial, cache): 1 feed (imagem) 12h + 1 carrossel 19h + Reel JPC Ensina ens010 (sábado, Reel não obrigatório; saiu mesmo assim); 8 stories (5 próprios: 2 das 09h, 15h g6s082 saiu atrasado às 21h, 2 das 21h; + story do feed, do Reel e do carrossel; stories pós-12h ainda fora do cache do Windsor, confirmados pelos media ids). Meta OK. Fila 06–08/12 completa (09h, 12h, 15h, 19h, 21h), 51 links raw 200 | — | — |
