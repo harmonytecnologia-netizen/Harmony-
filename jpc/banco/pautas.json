@@ -3011,6 +3011,106 @@
    "id": "g6s134",
    "tipo": "noticia",
    "texto": "GTA 6 segue só no PS5 e Xbox Series. PC: sem data e sem requisito oficial."
+  },
+  {
+   "id": "g6s135",
+   "tipo": "dica",
+   "texto": "PC reiniciando no jogo? Confere a temperatura: Gerenciador de Tarefas > Desempenho > GPU."
+  },
+  {
+   "id": "g6s136",
+   "tipo": "pergunta",
+   "texto": "Qual foi o bug mais engraçado que você já viu no GTA 6? 👇"
+  },
+  {
+   "id": "g6s137",
+   "tipo": "ab",
+   "texto": "Teclado mecânico|Teclado de membrana"
+  },
+  {
+   "id": "g6s138",
+   "tipo": "curiosidade",
+   "texto": "Poeira no cooler funciona como cobertor: a peça esquenta e perde desempenho."
+  },
+  {
+   "id": "g6s139",
+   "tipo": "agenda",
+   "texto": "PC fazendo barulho de avião? Manda TÉCNICO no Direct."
+  },
+  {
+   "id": "g6s140",
+   "tipo": "noticia",
+   "texto": "GTA 6 já recebeu atualização com mais de 100 correções nos consoles. No PC: ainda sem data oficial."
+  },
+  {
+   "id": "g6s141",
+   "tipo": "dica",
+   "texto": "Notebook ou PC: nunca jogue com pano, cama ou parede tapando a saída de ar."
+  },
+  {
+   "id": "g6s142",
+   "tipo": "ab",
+   "texto": "Headset|Caixa de som"
+  },
+  {
+   "id": "g6s143",
+   "tipo": "pergunta",
+   "texto": "Quantos anos tem o seu PC? Chuta 👇"
+  },
+  {
+   "id": "g6s144",
+   "tipo": "curiosidade",
+   "texto": "Fonte boa protege as outras peças. Fonte genérica é economia que sai caro."
+  },
+  {
+   "id": "g6s145",
+   "tipo": "dica",
+   "texto": "Arquivo estranho que chegou no Direct ou no Discord? Não abre. Verifica com o Windows Security antes."
+  },
+  {
+   "id": "g6s146",
+   "tipo": "ab",
+   "texto": "Mouse com fio|Mouse sem fio"
+  },
+  {
+   "id": "g6s147",
+   "tipo": "agenda",
+   "texto": "Quer deixar o PC pronto pra quando o GTA 6 chegar ao PC? Manda GTA6 no Direct."
+  },
+  {
+   "id": "g6s148",
+   "tipo": "pergunta",
+   "texto": "Você limpa o PC de quanto em quanto tempo?"
+  },
+  {
+   "id": "g6s149",
+   "tipo": "curiosidade",
+   "texto": "Windows e jogos no SSD = PC liga e abre jogo bem mais rápido que no HD."
+  },
+  {
+   "id": "g6s150",
+   "tipo": "dica",
+   "texto": "Muito programa abrindo com o Windows? Gerenciador de Tarefas > Aplicativos de inicialização."
+  },
+  {
+   "id": "g6s151",
+   "tipo": "ab",
+   "texto": "Jogar de noite|Jogar de manhã"
+  },
+  {
+   "id": "g6s152",
+   "tipo": "pergunta",
+   "texto": "Qual peça você trocaria primeiro no seu PC hoje? 👇"
+  },
+  {
+   "id": "g6s153",
+   "tipo": "agenda",
+   "texto": "Upgrade de RAM, SSD ou placa de vídeo? Manda ORÇAMENTO no Direct."
+  },
+  {
+   "id": "g6s154",
+   "tipo": "noticia",
+   "texto": "GTA 6 segue só no PS5 e Xbox Series X|S. PC: sem requisito oficial até agora."
   }
  ],
  "reels": [

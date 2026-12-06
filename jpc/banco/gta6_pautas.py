@@ -333,3 +333,27 @@ g6_car+=[
  {"capa":"Upgrade por etapas: a ordem","slides":[("1º SSD","Windows e jogos no SSD NVMe."),("2º Memória","16 GB+ em dual channel (2 pentes)."),("3º Placa de vídeo","A que mais pesa no FPS."),("4º Fonte","Se a placa nova pedir mais energia."),("Dúvida?","Manda ORÇAMENTO no Direct que a gente monta a ordem do seu.")]},
  {"capa":"GTA 6 no PC: o que já se sabe","slides":[("Plataformas","Saiu em 19/11/2026 só no PS5 e Xbox Series X|S."),("PC","Sem versão, data ou requisito oficial anunciado."),("Histórico","GTA 5 chegou ao PC uns 19 meses depois do console."),("Cuidado","'Versão PC' pra baixar hoje = golpe ou vírus."),("Enquanto isso","Base pronta: SSD, 16–32 GB, placa com folga "+E+".")]},
 ]
+
+# 06/12/2026: +20 stories (banco estava com 6 dias)
+g6_stories+=[
+ ("dica","PC reiniciando no jogo? Confere a temperatura: Gerenciador de Tarefas > Desempenho > GPU."),
+ ("pergunta","Qual foi o bug mais engraçado que você já viu no GTA 6? 👇"),
+ ("ab","Teclado mecânico|Teclado de membrana"),
+ ("curiosidade","Poeira no cooler funciona como cobertor: a peça esquenta e perde desempenho."),
+ ("agenda","PC fazendo barulho de avião? Manda TÉCNICO no Direct."),
+ ("noticia","GTA 6 já recebeu atualização com mais de 100 correções nos consoles. No PC: ainda sem data oficial."),
+ ("dica","Notebook ou PC: nunca jogue com pano, cama ou parede tapando a saída de ar."),
+ ("ab","Headset|Caixa de som"),
+ ("pergunta","Quantos anos tem o seu PC? Chuta 👇"),
+ ("curiosidade","Fonte boa protege as outras peças. Fonte genérica é economia que sai caro."),
+ ("dica","Arquivo estranho que chegou no Direct ou no Discord? Não abre. Verifica com o Windows Security antes."),
+ ("ab","Mouse com fio|Mouse sem fio"),
+ ("agenda","Quer deixar o PC pronto pra quando o GTA 6 chegar ao PC? Manda GTA6 no Direct."),
+ ("pergunta","Você limpa o PC de quanto em quanto tempo?"),
+ ("curiosidade","Windows e jogos no SSD = PC liga e abre jogo bem mais rápido que no HD."),
+ ("dica","Muito programa abrindo com o Windows? Gerenciador de Tarefas > Aplicativos de inicialização."),
+ ("ab","Jogar de noite|Jogar de manhã"),
+ ("pergunta","Qual peça você trocaria primeiro no seu PC hoje? 👇"),
+ ("agenda","Upgrade de RAM, SSD ou placa de vídeo? Manda ORÇAMENTO no Direct."),
+ ("noticia","GTA 6 segue só no PS5 e Xbox Series X|S. PC: sem requisito oficial até agora."),
+]
