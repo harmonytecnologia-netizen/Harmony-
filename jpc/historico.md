@@ -286,3 +286,6 @@
 | 2026-12-06 | 19h | carrossel 7 slides | g6c017 car_01..07.jpg 'Gargalo: entenda em 5 slides' | — | 18113536865284873 |
 | 2026-12-06 | 19h | story do carrossel | story_car.jpg | — | 18135889729690447 |
 | 2026-12-06 | 20h58 | Reel corte GTA 6 | Paulinho: Lucia cercada, Jason chega de carro pro resgate, "isso aqui foi o ápice" (ivjSsjiHbZA 3:33:02–3:33:55, 3 pedaços) | capa 2026-12-06_20h_paulinho_jason_resgate.jpg; ego_chall_blue_deer.mp3 | 18293750752289919 (story 18064869836546246) |
+| 2026-12-06 | 15h (atrasado, rodada 21h) | story próprio | g6s087 story_3.jpg | — | 17934208371428434 |
+| 2026-12-06 | 21h | story próprio | g6s088 story_4.jpg | — | 18145973668615051 |
+| 2026-12-06 | 21h | story próprio | g6s089 story_5.jpg | — | 18078226823483666 |
