@@ -298,3 +298,5 @@
 | 2026-12-07 | 12h | Reel JPC Ensina | ens012 'Sensor de Armazenamento' reel.mp4 + capa.jpg | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18125067958939846 |
 | 2026-12-07 | 12h | story do Reel | reel.mp4 | — | 18026032502954813 |
 | 2026-12-07 | 17h12 | Reel corte GTA 6 | Paulinho: OVNI abduzindo no mato, ele atira e o OVNI some, "salvei a vida dela" (ivjSsjiHbZA 2:31:11–2:31:55, 4 pedaços) | capa 2026-12-07_15h_paulinho_ovni.jpg; survival_mode_blue_deer.mp3 | 17917825182561511 (story 17921694867496765) |
+| 2026-12-07 | 19h | carrossel 7 slides | g6c018 car_01..07.jpg 'PC esquentando? 5 causas' | — | 18104318474551855 |
+| 2026-12-07 | 19h | story do carrossel | story_car.jpg | — | 18020337149991291 |
