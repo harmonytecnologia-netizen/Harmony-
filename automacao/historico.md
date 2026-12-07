@@ -267,3 +267,5 @@
 - 2026-12-06 19:12 (Brasília) · 19h · carrossel "4 detalhes que o gesso esconde." (5 slides IA ultrarrealista, carrossel_1–5.jpg; som no forro) · media id 18113054494919724
 - 2026-12-06 19:12 (Brasília) · 19h · story do carrossel · story_carrossel.jpg · media id 17996936441851761
 - 2026-12-06 19:12 (Brasília) — SEM Reel às 19h: plano de 06/12 sem Reel; emergência avaliada e NÃO aplicável (mesma conclusão das 12h: nenhum MOVE Explica pronto inédito nos últimos 30 dias sem voz sintética; e João pediu em 06/12 15h para parar com os Reels atuais, "muito ruins"). João avisado.
+- 2026-12-06 21:05 (Brasília) · 21h · story enquete "Domingo à noite: filme ou série?" (IA ultrarrealista, sala de cinema) · story_21h_1.jpg · media id 17935933353166105
+- 2026-12-06 21:05 (Brasília) — 15h NÃO publicado: story_15h_1.jpg ("Na sua porta: chave ou digital?") é print de vídeo de obra com texto (dedo no quadro) — proibido pela REGRA VISUAL de 06/12. Dia fechou com 4 stories (09h, 12h, 19h, 21h).
