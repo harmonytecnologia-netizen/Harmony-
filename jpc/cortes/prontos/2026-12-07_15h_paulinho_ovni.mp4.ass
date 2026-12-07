@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Anton,86,&H00FFFFFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.15,0:00:08.65,L,,0,0,0,,TÃO {\c&H4FE1FF&\fscx112\fscy112}ABDUZINDO!{\r}
+Dialogue: 0,0:00:10.00,0:00:11.45,L,,0,0,0,,E SE EU DER UM {\c&H4FE1FF&\fscx112\fscy112}TIRO NELA?{\r}
+Dialogue: 0,0:00:20.70,0:00:22.90,L,,0,0,0,,{\c&HEED322&}O OVNI SUMIU!{\r}
+Dialogue: 0,0:00:23.35,0:00:25.00,L,,0,0,0,,ATÉ ME {\c&H4FE1FF&\fscx112\fscy112}ARREPIEI{\r}, CARA!
+Dialogue: 0,0:00:28.35,0:00:30.00,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SALVEI{\r} A VIDA DELA!
