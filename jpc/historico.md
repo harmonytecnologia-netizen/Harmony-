@@ -293,3 +293,7 @@
 | 2026-12-07 | 07h30 | produção diária | Fila 07–10/12 completa. 07–09/12 já tinham Reel 12h JPC Ensina com capa (hoje ens012). 10/12 criado: feed g6f027 'Fonte genérica? Perigo' (g6f021 'PC esquentando' pulado: repetia carrossel 07/12 e Reel 09/12), carrossel g6c021 'Checklist do PC pro GTA 6 chegar ao PC', stories g6s105–109, Reel ens015 'taxa de atualização do monitor' (5 passos, 30,5 s, capa 'SEU MONITOR TÁ EM 60 HZ?'; survival_mode_blue_deer.mp3; passos reescritos pela pesquisa do Windows 'Exibir informações avançadas da tela' > 'Escolha uma taxa de atualização', conferido em ASUS/Microsoft). 09/12: feed trocado de g6f020 'Gargalo' (repetia carrossel 06/12) para g6f023 'Mods no PC'. GTA 6: sem versão PC/requisito oficial (só rumor de 2027, conferido). Obs.: piper-tts não vinha instalado (pip install piper-tts) | — | — |
 | 2026-12-07 | 09h | story próprio | g6s090 story_1.jpg | — | 18222433603355421 |
 | 2026-12-07 | 09h | story próprio | g6s091 story_2.jpg | — | 18100006859480691 |
+| 2026-12-07 | 12h | feed (imagem) | g6f022 feed.jpg 'Notebook gamer ou PC de mesa' | — | 18120943931587476 |
+| 2026-12-07 | 12h | story do feed | story_feed.jpg | — | 18078683054784777 |
+| 2026-12-07 | 12h | Reel JPC Ensina | ens012 'Sensor de Armazenamento' reel.mp4 + capa.jpg | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18125067958939846 |
+| 2026-12-07 | 12h | story do Reel | reel.mp4 | — | 18026032502954813 |
