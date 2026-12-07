@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-10",
+ "obs": "Produção diária 07/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d10_*, r10_*; prompts_chatgpt/2026-12-07_lote.json; script planob/dia_1012_ia.py). Feed/09h/15h SEGURANÇA (fechadura, portão); carrossel AUTOMAÇÃO cena Cheguei; 12h REEL padrão 06/12 cena Cinema (animacoes/reel_cena_cinema/montar.py: closes ChatGPT, cortes 0,9–1,9 s, antes→depois da MESMA sala, sem voz, música Taking Flight — Blue Deer Studio a partir de 8 s, 13,8 s, −14,2 LUFS). 1º Reel da semana 07–13/12.",
+ "musica_reel": "12h: Taking Flight — Blue Deer Studio (YouTube Audio Library, Cinematic; nunca foi ao ar)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "A porta abre sem chave. 🔐\n\nFechadura digital bem instalada é mais que conforto: senha, digital ou app, acesso temporário para diarista e obra, e o histórico de quem entrou e a que horas — tudo no celular.\n\nNa sua casa: chave ou digital? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#FechaduraDigital #SegurancaResidencial #CasaInteligente #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 4300,
+   "legenda": "Sua sala vira cinema em 1 toque? 🎬\n\nNa cena \"Cinema\" da automação, um botão faz tudo: a luz geral desce para 10%, só o LED dos degraus fica aceso (ninguém tropeça), o blackout fecha sozinho e a tela desce do forro. Isso é pensado no projeto, antes do gesso.\n\nSalve para conferir na sua obra.\nComenta: pipoca ou vinho? 🍿🍷\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #AutomacaoResidencial #CasaInteligente #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "1 toque, a casa acorda. 🏡\n\nA cena \"Cheguei\" da automação transforma a chegada:\n\n1. Luz: sanca, pendentes e abajur acendem juntos, na intensidade certa\n2. Música: a playlist começa baixinho no som embutido do forro\n3. Clima: o ar já está na temperatura (ou ligado no caminho, pelo app)\n\nQual dessas você mais quer na sua casa? Comenta 👇 Salve e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #SmartHome #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
