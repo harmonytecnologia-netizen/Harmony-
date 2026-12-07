@@ -51,5 +51,11 @@
  "publicado_12h": true,
  "publicado_19h": true,
  "publicado_21h": true,
- "pulado_15h": "story_15h_1.jpg (print de vídeo de porta com texto) viola a REGRA VISUAL do João de 06/12 — não publicado"
+ "pulado_15h": "story_15h_1.jpg (print de vídeo de porta com texto) viola a REGRA VISUAL do João de 06/12 — não publicado",
+ "extra_22h": {
+  "acao": "create_story",
+  "arquivo": "story_22h_extra.jpg",
+  "media_id": "18129113101709599",
+  "obs": "3º story próprio (15h pulado pela regra visual); imagem IA d08_st15"
+ }
 }
