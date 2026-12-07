@@ -1,7 +1,6 @@
 {
  "data": "2026-12-08",
- "obs": "ATENÇÃO 06/12: artes ainda com quadros de vídeo (proibido pela REGRA VISUAL DO JOÃO de 06/12). Refazer com imagens do ChatGPT antes de publicar (script planob/dia_0812_ia.py; faltam d08_feed e d08_st09 em planob/img_ia + carrossel/21h novos, porque o carrossel Boa noite foi para 07/12). Reel de Bombinhas RETIRADO. Produção diária 05/12 (PC ligado). Quadros reais nunca publicados (planob/img_1208: Florianópolis, home theater Bombinhas, painel/tela na parede com marca desfocada, interruptor no porcelanato, Clube Candeias, game center Itapema) + Reel OBRA REAL home theater em Bombinhas (animacoes/obra_mariscal_cinema; cliente mariscal VID_20250731_162050, VID_20250731_162134 só mãos, VID_20250801_160226 sem pessoa), sem voz de IA. 2º Reel da semana 07–13/12. | 06/12 22h: imagem d08_st15 (teclado de cenas) USADA no story extra de 06/12 — o 15h de 08/12 precisa de imagem NOVA do ChatGPT.",
- "musica_reel": "12h: Taking Flight — Blue Deer Studio (YouTube Audio Library, Cinematic; nunca foi ao ar) + áudio real da obra baixinho",
+ "obs": "REFEITO em 07/12 pela REGRA VISUAL DO JOÃO (06/12): todas as artes com imagens ultrarrealistas do ChatGPT (automacao/planob/img_ia d08_*; prompts em prompts_chatgpt/2026-12-07_lote.json; script planob/dia_0812_ia.py). Feed/09h LED na marcenaria; 15h e carrossel SEGURANÇA (câmera); 21h som no jantar. Sem Reel (Reel de obra de Bombinhas retirado em 06/12; nenhum Reel forte pronto).",
  "09h": [
   {
    "acao": "create_story",
@@ -12,7 +11,7 @@
   {
    "acao": "create_image_post",
    "arquivo": "feed.jpg",
-   "legenda": "Cinema na sala, testado caixa a caixa. 🎬\n\nObra real em Bombinhas: painel acústico ripado, rack sob medida e o receiver configurado na hora — a tela pergunta \"está ouvindo a caixa surround direita?\" e a gente confere uma por uma antes de entregar.\n\nNa sua sala, cada caixa toca do lado certo? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\n#HomeTheater #CinemaEmCasa #Sonorizacao #Bombinhas #LitoralSC #MOVE"
+   "legenda": "LED sem pontinho aparente. ✨\n\nO segredo da linha de luz contínua na marcenaria é o perfil de alumínio embutido com difusor: a fita fica escondida e você só vê a luz — sem pontinhos refletindo na bancada.\n\nNa sua cozinha, o LED aparece ou some? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Iluminacao #LED #Marcenaria #CasaInteligente #AltoPadrao #LitoralSC #MOVE"
   },
   {
    "acao": "create_story",
@@ -35,7 +34,7 @@
     "carrossel_4.jpg",
     "carrossel_5.jpg"
    ],
-   "legenda": "4 cuidados antes de pendurar a tela. 📺\n\nTela grande, painel de controle ou videoporteiro: o que deixa bonito é o que acontece ANTES do furo. Em obra real:\n\n1. Caixa e cabo atrás da tela antes do reboco — nada de fio descendo à mostra\n2. Cabo de rede chegando por dentro: imagem e controle sem depender do Wi-Fi\n3. Altura na linha do olho e nível conferido antes de fixar\n4. Recorte com gabarito no porcelanato, para o acabamento fechar sem lasca\n\nQual desses a sua obra já previu? Comenta 👇 Salve e mande a planta pelo direct.\n\n#AutomacaoResidencial #CasaInteligente #Obra #Reforma #LitoralSC #MOVE"
+   "legenda": "3 erros que deixam a câmera cega. 📹\n\nCâmera boa não basta: o que garante a imagem na hora que importa é a instalação.\n\n1. Câmera no Wi-Fi: o sinal oscila e a gravação falha — o certo é cabo de rede por dentro da parede, levando imagem e energia\n2. Sem nobreak: caiu a luz, câmera e gravador apagam juntos\n3. Entrada escura: sem luz, a imagem perde o detalhe — luz com sensor de presença resolve\n\nQual desses a sua casa já tem? Comenta 👇 Salve para conferir e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#SegurancaResidencial #CameraDeSeguranca #CasaInteligente #BalnearioCamboriu #Itapema #MOVE"
   },
   {
    "acao": "create_story",

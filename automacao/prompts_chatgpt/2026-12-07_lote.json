@@ -1,0 +1,32 @@
+{
+ "base": "Crie uma imagem fotográfica ULTRARREALISTA, formato vertical 2:3, como foto de revista de arquitetura de alto padrão (Architectural Digest), câmera full frame, lente 50mm macro/35mm, profundidade de campo rasa, luz quente e baixa com recorte suave, contraste cinematográfico, materiais nobres com textura real. Tudo limpo, impecável, sem sujeira, sem entulho, sem fios soltos, sem ferramentas largadas. Sem pessoas de rosto, sem textos, sem letras, sem logotipos e sem marcas visíveis. CENA: ",
+ "img": {
+  "d08_feed": "close macro de um perfil de alumínio embutido na marcenaria de madeira nogueira, com difusor leitoso emitindo uma linha de luz quente perfeitamente uniforme e contínua (sem pontinhos de LED aparentes), reflexo suave numa bancada de pedra polida, fundo escuro.",
+  "d08_st09": "cozinha de alto padrão pela manhã, marcenaria em madeira nogueira com perfil de LED embutido sob o armário aéreo, luz contínua sem pontinhos, bancada de quartzito, café sendo servido numa xícara sem pessoa visível.",
+  "d08_st15": "fachada de casa contemporânea de alto padrão ao anoitecer, sob o beiral de madeira uma minicâmera de segurança branca discreta tipo domo, porta pivotante de madeira, jardim com iluminação baixa quente.",
+  "d08_c1": "câmera de segurança branca tipo bullet discreta presa na quina de uma fachada de concreto aparente à noite, uma luz fraca e o entorno escuro, clima de vigilância elegante, sem pessoas.",
+  "d08_c2": "close da base de uma câmera de segurança branca na parede externa, com o cabo de rede entrando por dentro da parede por uma caixinha de vedação discreta, acabamento perfeito, nenhum fio aparente, luz quente lateral.",
+  "d08_c3": "rack técnico pequeno dentro de um armário de marcenaria clara aberto: nobreak preto na base, gravador de câmeras e switch acima, cabos de rede azuis penteados e identificados, LEDs verdes de status acesos, tudo impecável, sem marcas.",
+  "d08_c4": "entrada de casa de alto padrão à noite com caminho de pedra iluminado por balizadores de LED quentes e uma arandela acesa ao lado da porta de madeira, acendidos por sensor de presença, nada de pessoas.",
+  "d08_c5": "casa contemporânea de alto padrão à noite vista do jardim, iluminação de fachada quente e uniforme, piscina iluminada refletindo, sensação de segurança e tranquilidade, sem pessoas.",
+  "d08_st21": "sala de jantar de alto padrão à noite, mesa de madeira maciça posta para quatro com velas, pendente de vidro âmbar aceso, forro de gesso com duas caixas de som redondas de embutir quase invisíveis.",
+  "d09_feed": "varanda gourmet de apartamento de alto padrão com vista para o mar ao entardecer; no forro de madeira, um access point de Wi-Fi branco redondo e discreto, plano, centralizado; mesa de madeira com notebook fechado e taça, luz dourada.",
+  "d09_st09": "close de um patch panel num rack de rede doméstico de alto padrão, cabos de rede azuis curtos perfeitamente penteados com abraçadeiras de velcro e etiquetas brancas sem texto legível, LEDs verdes acesos, profundidade de campo rasa.",
+  "d09_st15": "home office de alto padrão com mesa de madeira escura, notebook aberto com tela sem imagem reconhecível, poltrona de couro, estante com livros, janela com vista desfocada de cidade litorânea, tarde.",
+  "d09_c1": "sala de home theater de alto padrão em penumbra, tela grande acesa com brilho suave sem imagem reconhecível, sofá de couro, caixa de som surround de parede elegante instalada acima da altura da cabeça de quem está sentado, ao lado do sofá.",
+  "d09_c2": "close lateral de uma caixa de som surround de parede preta fosca, fixada num painel de madeira ripada acima da altura do encosto do sofá, levemente inclinada para baixo em direção ao sofá, luz de recorte quente.",
+  "d09_c3": "vista de trás de um sofá de couro de home theater em penumbra, as duas caixas surround nas paredes laterais um pouco atrás e acima do sofá, tela grande ao fundo, simetria perfeita.",
+  "d09_c4": "subwoofer cúbico preto elegante no chão ao lado de um rack de madeira de home theater, painel acústico de tecido atrás, luz quente baixa rasante, sem marcas.",
+  "d09_c5": "home theater de luxo à noite, visão geral a partir da entrada: tela grande, caixas frontais embutidas no painel, surround nas laterais, poltronas reclináveis, LED âmbar de degrau, atmosfera de cinema.",
+  "d09_st21": "terraço de cobertura de alto padrão à noite com sofá externo, caixas de som de jardim discretas em formato de pedra entre plantas, luzes da cidade litorânea desfocadas ao fundo.",
+  "d10_feed": "close de uma fechadura digital preta fosca embutida numa porta pivotante de madeira nogueira alta, teclado numérico retroiluminado em branco suave sem números legíveis, luz quente rasante, hall de entrada de alto padrão desfocado.",
+  "d10_st09": "hall de entrada de apartamento de alto padrão pela manhã, porta de madeira com fechadura digital discreta, aparador de mármore com vaso de flores, luz natural suave.",
+  "d10_st15": "portão deslizante de madeira e metal de uma casa de alto padrão ao entardecer, com iluminação de LED no muro e o portão parcialmente aberto, rua arborizada, sem pessoas e sem carros com placa.",
+  "d10_c1": "sala de cinema residencial de alto padrão com as luzes gerais acesas, poltronas de couro, tela grande apagada, ambiente claro antes da sessão começar.",
+  "d10_c2": "a MESMA sala de cinema residencial de alto padrão, agora em penumbra: luzes gerais apagadas, só LED âmbar de degrau e sanca em 10%, tela acesa com brilho azul suave sem imagem reconhecível.",
+  "d10_c3": "close de uma cortina blackout de veludo grafite motorizada fechando num trilho embutido na sanca de gesso, luz quente vazando pela fresta que diminui.",
+  "d10_c4": "close de um teclado de cenas de vidro preto embutido na parede de painel de madeira ao lado da porta do cinema, um botão aceso em branco suave, sem textos legíveis.",
+  "d10_c5": "detalhe de uma poltrona reclinável de couro caramelo com porta-copos e balde de pipoca de vidro, luz da tela refletindo no couro, cinema em penumbra.",
+  "d10_st21": "close de uma taça de vinho tinto sobre um braço de poltrona de couro em sala de cinema escura, luz azul da tela refletindo no vidro, fundo desfocado."
+ }
+}
