@@ -4060,32 +4060,37 @@
    "fala_gancho": "Pagou monitor de 144 hertz e ele tá rodando a 60? Confere agora.",
    "passos": [
     [
-     "Abre as Configurações",
-     "Win + I",
-     "Aperta Windows e I."
+     "Abre a pesquisa",
+     "Win + S",
+     "Aperta Windows e S pra abrir a pesquisa."
     ],
     [
-     "Sistema > Tela",
-     "Configurações > Sistema > Tela",
-     "Vai em Sistema e Tela."
+     "Digita isso",
+     "informações avançadas da tela",
+     "Digita: informações avançadas da tela."
     ],
     [
-     "Vídeo avançado",
-     "Tela > Vídeo avançado",
-     "Desce e clica em Vídeo avançado."
+     "Abre a opção",
+     "Exibir informações avançadas da tela",
+     "Abre Exibir informações avançadas da tela."
     ],
     [
      "Escolhe o maior número",
-     "Escolher uma taxa de atualização > 144 Hz",
-     "Em taxa de atualização, escolhe o maior número. E o cabo tem que estar na placa de vídeo."
+     "Escolha uma taxa de atualização > 144 Hz",
+     "Em Escolha uma taxa de atualização, pega o maior número."
+    ],
+    [
+     "Cabo na placa de vídeo",
+     "Cabo na placa, não na placa-mãe",
+     "E o cabo do monitor tem que estar na placa de vídeo, não na placa-mãe."
     ]
    ],
    "resumo": [
-    "Win + I",
-    "Sistema > Tela",
-    "Vídeo avançado",
-    "Escolher uma taxa de atualização > o maior valor",
-    "Cabo na placa de vídeo"
+    "Win + S (pesquisa do Windows)",
+    "Digita: informações avançadas da tela",
+    "Abre: Exibir informações avançadas da tela",
+    "Escolha uma taxa de atualização > o maior valor",
+    "Cabo do monitor na placa de vídeo, não na placa-mãe"
    ],
    "pergunta": "O seu tava em 60? 😬👇",
    "tags": "#monitorgamer #144hz #fps",
