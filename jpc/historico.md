@@ -297,3 +297,4 @@
 | 2026-12-07 | 12h | story do feed | story_feed.jpg | — | 18078683054784777 |
 | 2026-12-07 | 12h | Reel JPC Ensina | ens012 'Sensor de Armazenamento' reel.mp4 + capa.jpg | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18125067958939846 |
 | 2026-12-07 | 12h | story do Reel | reel.mp4 | — | 18026032502954813 |
+| 2026-12-07 | 17h12 | Reel corte GTA 6 | Paulinho: OVNI abduzindo no mato, ele atira e o OVNI some, "salvei a vida dela" (ivjSsjiHbZA 2:31:11–2:31:55, 4 pedaços) | capa 2026-12-07_15h_paulinho_ovni.jpg; survival_mode_blue_deer.mp3 | 17917825182561511 (story 17921694867496765) |
