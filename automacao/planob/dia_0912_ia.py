@@ -3,14 +3,14 @@ Feed/09h/15h: REDE (Wi-Fi, rack). Carrossel: SOM (surround no home theater). 21h
 import os
 from arte import img, feed, story, check, REPO
 from carrossel_3d import slide, story3d
-def f(n): return img('automacao/planob/img_ia/' + n + '.jpg')
+def f(n, crop=None): return img('automacao/planob/img_ia/' + n + '.jpg', crop)
 def st(ph, k, t, b, out): check(t, 'story'); story(ph, k, t, b, out)
 O = REPO + '/fila/2026-12-09/'; os.makedirs(O, exist_ok=True)
 st(f('d09_st09'), 'QUARTA · BASTIDOR', ['Rede organizada', 'é rede rápida.'], 'Cada cabo identificado no rack.', O + 'story_09h_1.jpg')
 t = ['Wi-Fi que chega', 'na varanda.']; check(t, 'feed')
-feed(f('d09_feed'), 'REDE · ACCESS POINT', t, 'Ponto no forro: sinal em toda a área.', O + 'feed.jpg')
+feed(f('d09_feed', (0, 0, 1, 0.8)), 'REDE · ACCESS POINT', t, 'Ponto no forro: sinal em toda a área.', O + 'feed.jpg')
 story(f('d09_feed'), 'NO FEED AGORA', t, 'Ponto no forro: sinal em toda a área.', O + 'story_feed.jpg')
-st(f('d09_st15'), 'ENQUETE · RESPONDE NO DIRECT', ['Sua chamada de vídeo', 'trava em casa?'], 'Responde no direct: trava · não trava', O + 'story_15h_1.jpg')
+st(f('d09_st15', (0, 0.05, 0.58, 1)), 'ENQUETE · RESPONDE NO DIRECT', ['Sua chamada de vídeo', 'trava em casa?'], 'Responde no direct: trava · não trava', O + 'story_15h_1.jpg')
 N = 5
 slide(f('d09_c1'), None, 'HOME THEATER', ['Surround: 60 cm', 'acima do ouvido.'], 'Arrasta: 3 regras de posição|que mudam o filme', O + 'carrossel_1.jpg', 1, N)
 story3d(f('d09_c1'), 'NOVO CARROSSEL NO FEED', ['Surround: 60 cm', 'acima do ouvido.'], 'Posição certa muda o filme.', O + 'story_carrossel.jpg')

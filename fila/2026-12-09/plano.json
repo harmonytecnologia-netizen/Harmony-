@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-09",
+ "obs": "Produção diária 07/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d09_*; prompts_chatgpt/2026-12-07_lote.json; script planob/dia_0912_ia.py). Feed/09h/15h REDE; carrossel SOM (surround); 21h som no terraço. Sem Reel (nenhum Reel forte pronto no padrão de 06/12).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Wi-Fi que chega na varanda. 📶\n\nO roteador da operadora fica lá dentro, atrás da TV — e o sinal morre antes da área gourmet. A solução elegante é um access point no forro: discreto, cabeado e ligado na mesma rede, sem trocar de nome nem cair quando você caminha pela casa.\n\nNa sua casa, o Wi-Fi chega na varanda? Comenta 👇 Salve para o projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#RedeWiFi #CasaInteligente #AutomacaoResidencial #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Surround: 60 cm acima do ouvido. 🎬\n\nO erro mais comum no home theater é a caixa surround na altura da cabeça — o som \"aponta\" e você percebe de onde ele vem. Em projeto:\n\n1. Altura: de 60 cm a 1 m acima do ouvido de quem está sentado\n2. Posição: nas laterais, levemente atrás do sofá — o som envolve\n3. Subwoofer: canto ou ao lado do rack; o ajuste final é na medição\n\nA sua sala segue essas 3? Comenta 👇 Salve para conferir e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #Sonorizacao #SomAmbiente #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
