@@ -1,0 +1,21 @@
+{
+ "base": "Crie uma imagem fotográfica ULTRARREALISTA, formato vertical 2:3, como foto de revista de arquitetura de alto padrão (Architectural Digest), câmera full frame, lente 50mm macro/35mm, profundidade de campo rasa, luz quente e baixa com recorte suave, contraste cinematográfico, materiais nobres com textura real. Tudo limpo, impecável, sem sujeira, sem entulho, sem fios soltos, sem ferramentas largadas. Sem pessoas de rosto, sem textos, sem letras, sem logotipos e sem marcas visíveis. CENA: ",
+ "img": {
+  "d11_st09": "área gourmet de cobertura de alto padrão no fim de tarde de sexta, bancada de pedra com tábua de frios e duas taças de vinho, pendentes âmbar acesos, forro de madeira com caixas de som redondas de embutir discretas, vista do mar desfocada ao fundo.",
+  "d11_feed": "living de apartamento de alto padrão de frente para o mar ao pôr do sol, cortina de linho bege motorizada fechando pela metade num trilho embutido no forro de gesso (sanca), luz dourada atravessando o tecido, sofá de linho e piso de madeira, sem pessoas.",
+  "d11_st15": "suíte master de alto padrão pela manhã, cortina blackout cinza motorizada abrindo e deixando entrar a luz do sol, cama com roupa de cama branca impecável, cabeceira de madeira, sem pessoas.",
+  "d11_st21": "sala de estar de alto padrão à noite, aparador de madeira nogueira com um toca-discos de vinil e alguns discos encostados, luz âmbar baixa, poltrona de couro, forro de gesso com caixa de som de embutir quase invisível, sem pessoas.",
+  "d11_c1": "vista ampla de um apartamento de alto padrão integrado à noite: living, cozinha gourmet e varanda, cada ambiente com uma luz quente diferente, forro de gesso com pequenas caixas de som redondas de embutir discretas, sensação de casa viva e sofisticada, sem pessoas.",
+  "d11_c2": "área gourmet de alto padrão à noite com churrasqueira de inox embutida em parede de pedra, bancada de madeira, forro de madeira com caixa de som de embutir redonda discreta acima da bancada, luz quente, sem pessoas.",
+  "d11_c3": "suíte de alto padrão à noite com iluminação baixa e quente, cama com cabeceira estofada, forro de gesso com uma caixa de som de embutir quadrada de borda fina, livro aberto no criado-mudo, clima calmo, sem pessoas.",
+  "d11_c4": "área da piscina de casa de alto padrão ao anoitecer, deck de madeira, espreguiçadeiras, caixa de som externa de jardim em formato de pedra discreta entre plantas tropicais, iluminação de jardim quente, sem pessoas.",
+  "d11_c5": "close de um teclado de parede de vidro preto elegante, retangular, com botões touch iluminados em branco suave (sem texto legível, só ícones abstratos de pontos), instalado numa parede de madeira nogueira, profundidade de campo rasa, sala desfocada ao fundo.",
+  "r11_antes": "sala de estar de alto padrão com sofá de linho, painel de TV em madeira nogueira, e duas caixas de som torre pretas enormes no chão dos lados da TV, mais duas caixas pretas em suportes atrás do sofá, chamando muita atenção e pesando na decoração, luz de fim de tarde, enquadramento frontal amplo, sem pessoas.",
+  "r11_grade": "close macro de uma caixa de som redonda de embutir com grade branca microperfurada sem moldura (trimless), perfeitamente rente ao forro de gesso branco liso, quase invisível, luz rasante quente revelando a textura, profundidade de campo rasa.",
+  "r11_cone": "close de uma caixa de som de embutir sem a grade, encaixada num recorte perfeito no forro de gesso: cone preto e tweeter central visíveis, acabamento limpo, luz quente lateral, fundo de forro branco desfocado.",
+  "r11_final": "mesma linguagem de alto padrão: sala de estar à noite com luz âmbar baixa, taça de vinho tinto sobre a mesa de centro de mármore, sensação de música preenchendo o ambiente, forro de gesso liso sem nenhuma caixa aparente, sem pessoas."
+ },
+ "edit_de_r11_antes": {
+  "r11_depois": "Agora edite esta MESMA imagem, mantendo exatamente o mesmo enquadramento, a mesma sala, sofá, painel e luz: remova TODAS as caixas de som do chão e dos suportes (o chão fica livre e limpo) e coloque no forro de gesso 4 pequenas caixas de som redondas de embutir brancas, rentes ao forro, quase invisíveis. Ambiente mais limpo e elegante."
+ }
+}

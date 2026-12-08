@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-11",
+ "obs": "Produção diária 08/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d11_*, r11_*; prompts_chatgpt/2026-12-08_lote.json; script planob/dia_1112_ia.py). 09h SOM gourmet; feed/15h AUTOMAÇÃO cortina; carrossel SOM por zonas; 12h REEL padrão 06/12 SOM \"Onde estão as caixas?\" (animacoes/reel_onde_caixas/montar.py: closes ChatGPT, antes→depois da MESMA sala gerado como edição, sem voz, música Cutscene Crush — Blue Deer Studio com o drop na virada (MUS_START=8.4), 13 s, −14,1 LUFS). 2º Reel da semana 07–13/12.",
+ "musica_reel": "12h: Cutscene Crush — Blue Deer Studio (YouTube Audio Library, Cinematic; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "A cortina fecha com o sol. 🌅\n\nCortina motorizada programada no horário do pôr do sol: protege o piso e o sofá do sol forte, segura o calor e deixa a sala pronta para a noite — sem ninguém apertar nada. O trilho fica embutido na sanca, pensado antes do gesso.\n\nNa sua casa: no horário ou no botão? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#CortinaMotorizada #AutomacaoResidencial #CasaInteligente #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 500,
+   "legenda": "Onde estão as caixas de som? 🔊\n\nNa mesma sala: antes, 4 caixas no chão e nos pedestais. Depois, alto-falantes embutidos no forro, com grade sem moldura que pode ser pintada da cor do teto. O chão fica livre e só a música aparece. O segredo é decidir isso antes do gesso: posição, recorte e cabo certo.\n\nSalve para conferir na sua obra.\nComenta: torre ou embutida?\n\nAmbiente conceito.\n\n#SomAmbiente #CaixaDeEmbutir #HomeTheater #CasaInteligente #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "4 ambientes, 1 música só? 🎶\n\nCom som por zonas, cada parte da casa toca o que quer, no volume que quer:\n\n1. Gourmet: o som mais animado onde a festa acontece\n2. Suíte: outra música, baixinho, sem atrapalhar ninguém\n3. Piscina: caixa externa própria para sol e chuva\n4. Controle: cada zona no seu teclado de parede ou no app\n\nQual ambiente você ligaria primeiro? Comenta 👇 Salve e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#SomAmbiente #Multiroom #AutomacaoResidencial #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
