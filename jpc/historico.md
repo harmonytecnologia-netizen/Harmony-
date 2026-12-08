@@ -301,3 +301,5 @@
 | 2026-12-07 | 19h | carrossel 7 slides | g6c018 car_01..07.jpg 'PC esquentando? 5 causas' | — | 18104318474551855 |
 | 2026-12-07 | 19h | story do carrossel | story_car.jpg | — | 18020337149991291 |
 | 2026-12-08 | 07h30 | produção diária | Fila 08–11/12 completa. 08–10/12 já tinham Reel 12h JPC Ensina com capa (hoje ens013 'instalar SSD NVMe'). 11/12 criado: feed g6f033 'Windows atualizado' (g6f025 processador/gargalo pulado: repetia carrossel 06/12), carrossel g6c022 'GTA 6: as atualizações até agora' (patch 30/11 com 100+ correções conferido), stories g6s110–114, Reel ens016 'proteção em tempo real e crack' (4 passos, 30,8 s, capa 'CRACK É CILADA'; spontaneous_rodina.mp3; caminho Segurança do Windows > Proteção contra vírus e ameaças > Gerenciar configurações > Proteção em tempo real conferido no suporte Microsoft). +7 carrosséis no banco. GTA 6: sem versão PC/requisito oficial (só rumor de 2027; patch de 07/12 não confirmado), conferido | — | — |
+| 2026-12-08 | 09h | story próprio | g6s095 story_1.jpg | — | 17919131010556036 |
+| 2026-12-08 | 09h | story próprio | g6s096 story_2.jpg | — | 18120546116132432 |
