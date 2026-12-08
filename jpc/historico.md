@@ -310,3 +310,4 @@
 | 2026-12-08 | 16h01 | Reel corte GTA 6 | Paulinho: bate o SUV, tira o turista do esportivo e foge, placa 'seta não é obrigatória em Leonida', "qualidade sinistra" (ivjSsjiHbZA 2:02:52–2:03:42, 4 pedaços) | capa 2026-12-08_15h_paulinho_carrao_turista.jpg; bad_news_steve_kane.mp3 | 18107192876031749 (story 18122216081014232) |
 | 2026-12-08 | 19h | carrossel 7 slides | g6c024 car_01..07.jpg 'Antes de comprar peça: 5 perguntas' | — | 18098379479679276 |
 | 2026-12-08 | 19h | story do carrossel | story_car.jpg | — | 18103558040542472 |
+| 2026-12-08 | 20h45 | Reel corte GTA 6 | Paulinho: 2º easter egg, troféu 'A verdade está lá fora', luz engole o carro e ele acorda de dia no mato, "acho que bugou, era pra ser abduzido" (ivjSsjiHbZA 2:33:15–2:34:05, 7 pedaços) | capa 2026-12-08_20h_paulinho_abduzido.jpg; survival_mode_blue_deer.mp3 | 18103162559420861 (story 18157326499536210) |
