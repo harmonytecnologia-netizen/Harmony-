@@ -1758,6 +1758,188 @@
      "b": "Base pronta: SSD, 16–32 GB, placa com folga (estimativa JPC, sem requisito oficial)."
     }
    ]
+  },
+  {
+   "id": "g6c030",
+   "capa": "Teclado gamer: o que importa",
+   "slides": [
+    {
+     "t": "Mecânico ou membrana",
+     "b": "Mecânico dura mais e tem resposta mais firme; membrana é mais barato e silencioso."
+    },
+    {
+     "t": "Switch",
+     "b": "Vermelho é leve e silencioso; azul faz clique alto; marrom fica no meio."
+    },
+    {
+     "t": "Padrão ABNT2",
+     "b": "Tem Ç e acentos no lugar certo pra quem escreve em português."
+    },
+    {
+     "t": "Tamanho",
+     "b": "Sem o numérico (TKL) sobra espaço pro mouse."
+    },
+    {
+     "t": "Anti-ghosting",
+     "b": "Várias teclas ao mesmo tempo sem falhar no jogo."
+    }
+   ]
+  },
+  {
+   "id": "g6c031",
+   "capa": "Headset: o que olhar antes de comprar",
+   "slides": [
+    {
+     "t": "Conforto",
+     "b": "Almofada macia e arco que não aperta: você vai jogar horas."
+    },
+    {
+     "t": "Microfone",
+     "b": "Pra jogar em grupo, microfone limpo faz diferença."
+    },
+    {
+     "t": "Som",
+     "b": "Estéreo bom já resolve; 7.1 virtual é bônus, não milagre."
+    },
+    {
+     "t": "Fio ou sem fio",
+     "b": "Sem fio dá liberdade, mas precisa carregar."
+    },
+    {
+     "t": "Cuidado",
+     "b": "Volume alto por horas cansa o ouvido. Joga no médio."
+    }
+   ]
+  },
+  {
+   "id": "g6c032",
+   "capa": "Cabo ou Wi-Fi pra jogar?",
+   "slides": [
+    {
+     "t": "Cabo de rede",
+     "b": "Ping mais estável. Se dá pra passar cabo, passa."
+    },
+    {
+     "t": "Wi-Fi 5 GHz",
+     "b": "Mais rápido e com menos interferência perto do roteador."
+    },
+    {
+     "t": "Distância",
+     "b": "Parede e distância derrubam o sinal. Roteador perto ajuda."
+    },
+    {
+     "t": "Download pesado",
+     "b": "Pausa download e atualização enquanto joga online."
+    },
+    {
+     "t": "Teste",
+     "b": "Compara o ping no cabo e no Wi-Fi e vê a diferença."
+    }
+   ]
+  },
+  {
+   "id": "g6c033",
+   "capa": "Golpes de PC na internet: fuja",
+   "slides": [
+    {
+     "t": "Preço bom demais",
+     "b": "Se tá muito abaixo do mercado, desconfia."
+    },
+    {
+     "t": "'GTA 6 PC download'",
+     "b": "Não existe versão de PC. É golpe ou vírus."
+    },
+    {
+     "t": "Loja sem histórico",
+     "b": "Procura avaliação real e CNPJ antes de pagar."
+    },
+    {
+     "t": "Peça usada sem teste",
+     "b": "Pede vídeo ligado e funcionando antes de comprar."
+    },
+    {
+     "t": "Dúvida?",
+     "b": "Manda o link no Direct que a gente dá uma olhada."
+    }
+   ]
+  },
+  {
+   "id": "g6c034",
+   "capa": "Montando o 1º PC? 5 erros comuns",
+   "slides": [
+    {
+     "t": "Espelho traseiro",
+     "b": "Coloca o espelho da placa-mãe no gabinete ANTES da placa."
+    },
+    {
+     "t": "Cabo de 8 pinos",
+     "b": "Esqueceu o cabo do processador? O PC não liga."
+    },
+    {
+     "t": "Memória no slot errado",
+     "b": "2 pentes: confere no manual os slots do dual channel."
+    },
+    {
+     "t": "Monitor na placa-mãe",
+     "b": "Com placa de vídeo, o cabo vai NELA."
+    },
+    {
+     "t": "Película do cooler",
+     "b": "Tira o plástico de baixo do cooler antes de encaixar."
+    }
+   ]
+  },
+  {
+   "id": "g6c035",
+   "capa": "Cabos organizados: não é só beleza",
+   "slides": [
+    {
+     "t": "Ar circulando",
+     "b": "Cabo embolado atrapalha o vento das ventoinhas."
+    },
+    {
+     "t": "Menos poeira",
+     "b": "Fluxo de ar certo junta menos sujeira."
+    },
+    {
+     "t": "Manutenção fácil",
+     "b": "Achar e trocar peça fica muito mais rápido."
+    },
+    {
+     "t": "Dica",
+     "b": "Abraçadeira e passa-cabo atrás da placa-mãe."
+    },
+    {
+     "t": "Quer o seu caprichado?",
+     "b": "A JPC monta e organiza. Manda ORÇAMENTO no Direct."
+    }
+   ]
+  },
+  {
+   "id": "g6c036",
+   "capa": "PC novo: 5 coisas pra fazer no 1º dia",
+   "slides": [
+    {
+     "t": "Windows Update",
+     "b": "Instala todas as atualizações."
+    },
+    {
+     "t": "Driver de vídeo",
+     "b": "Baixa no site oficial da NVIDIA, AMD ou Intel."
+    },
+    {
+     "t": "XMP/EXPO",
+     "b": "Confere se a memória tá na velocidade certa (Gerenciador de Tarefas > Desempenho > Memória)."
+    },
+    {
+     "t": "Monitor",
+     "b": "Taxa de atualização no máximo (144 Hz se tiver)."
+    },
+    {
+     "t": "Backup",
+     "b": "Já deixa uma nuvem ou HD externo pros arquivos importantes."
+    }
+   ]
   }
  ],
  "stories": [
