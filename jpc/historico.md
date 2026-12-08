@@ -307,3 +307,4 @@
 | 2026-12-08 | 12h | story do feed | story_feed.jpg | — | 17904306189655160 |
 | 2026-12-08 | 12h | Reel JPC Ensina | ens013 'instalar SSD NVMe' reel.mp4 + capa.jpg | ego_chall_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18121600085042325 |
 | 2026-12-08 | 12h | story do Reel | reel.mp4 | — | 18041560409900543 |
+| 2026-12-08 | 16h15 | Reel corte GTA 6 | Paulinho: bate o SUV, tira o turista do esportivo e foge, placa 'seta não é obrigatória em Leonida', "qualidade sinistra" (ivjSsjiHbZA 2:02:52–2:03:42, 4 pedaços) | capa 2026-12-08_15h_paulinho_carrao_turista.jpg; bad_news_steve_kane.mp3 | 18107192876031749 (story 18122216081014232) |
