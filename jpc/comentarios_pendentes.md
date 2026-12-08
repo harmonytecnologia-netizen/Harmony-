@@ -14,3 +14,4 @@ comment_id | usuário | data | status | resposta planejada
 # 25/11/2026: nenhum comentário novo. reply_to_comment ainda falha: a conta está conectada no Windsor com Facebook Login; responder comentário exige reconectar com Instagram Login (link do get_connector_connect_info do Windsor, entrar com a conta harmony_computer). Os 5 acima seguem pendentes. João avisado.
 # 25/11/2026 (nova rodada): nenhum comentário novo; os 5 acima seguem pendentes. reply_to_comment ainda falha (Instagram Login necessário). João já foi avisado hoje.
 # 26/11/2026: nenhum comentário novo; os 5 acima seguem pendentes. reply_to_comment ainda falha (conta conectada com Facebook Login; precisa reconectar o Instagram no Windsor com Instagram Login). João avisado.
+# 08/12/2026: leitura de comentários bloqueada no Windsor — plano Free permite 1 conta e há 4 conectadas (instagram 3, tiktok 1). Precisa assinar o plano Basic ou desconectar 3 contas. Nenhum comentário lido/respondido. João avisado.
