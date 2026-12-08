@@ -288,3 +288,6 @@
 - 2026-12-08 12:06 (Brasília) | 12h | feed (imagem IA) | LED na marcenaria — "LED sem pontinho aparente." (feed.jpg) | sem música | media id 18178698541393760
 - 2026-12-08 12:06 (Brasília) | 12h | story do feed | story_feed.jpg | sem música | media id 18476354848141101
 - 2026-12-08 12:06 (Brasília) — EMERGÊNCIA Reel 12h: plano de 08/12 sem Reel. Emergência avaliada e NÃO aplicável (mesma conclusão de 06–07/12): todos os MOVE Explica prontos (animacoes/explica_*, anuncios/) saíram nos últimos 30 dias ou só têm versão com voz sintética (proibida no README); João pediu em 06/12 para parar os Reels atuais. Reels do padrão novo estão na fila de 10/12 e 11/12 (não antecipados). João avisado.
+- 2026-12-08 19:12 (Brasília) | 19h | carrossel (5 slides, IA ultrarrealista) | SEGURANÇA — "3 erros que deixam a câmera cega." (carrossel_1–5.jpg) | media id 18125589590515323
+- 2026-12-08 19:12 (Brasília) | 19h | story do carrossel | story_carrossel.jpg | media id 18009714210007795
+- 2026-12-08 19:12 (Brasília) — SEM Reel às 19h: plano de 08/12 sem Reel. Emergência avaliada e NÃO aplicável (mesma conclusão de 06–08/12 12h): nenhum MOVE Explica pronto inédito nos últimos 30 dias sem voz sintética; João pediu em 06/12 para parar os Reels atuais. Reels do padrão novo seguem reservados na fila de 10/12 e 11/12 12h. João avisado.
