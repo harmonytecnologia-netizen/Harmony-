@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: B,Anton,150,&H00D84FFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,2,0,1,9,3,5,60,60,0,1
+Style: L,Anton,86,&H00FFFFFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.78,0:00:02.30,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SE{\r} LIGA, AQUI
+Dialogue: 0,0:00:02.30,0:00:02.90,L,,0,0,0,,SE {\c&H4FE1FF&\fscx112\fscy112}LIGA,{\r} AQUI
+Dialogue: 0,0:00:02.90,0:00:03.26,L,,0,0,0,,SE LIGA, {\c&H4FE1FF&\fscx112\fscy112}AQUI{\r}
+Dialogue: 0,0:00:03.26,0:00:03.56,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}TEMOS{\r} OUTRO EASTER
+Dialogue: 0,0:00:03.56,0:00:03.94,L,,0,0,0,,TEMOS {\c&H4FE1FF&\fscx112\fscy112}OUTRO{\r} EASTER
+Dialogue: 0,0:00:03.94,0:00:04.26,L,,0,0,0,,TEMOS OUTRO {\c&H4FE1FF&\fscx112\fscy112}EASTER{\r}
+Dialogue: 0,0:00:04.26,0:00:04.52,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}EGG,{\r} VOCÊS QUEREM
+Dialogue: 0,0:00:04.52,0:00:04.68,L,,0,0,0,,EGG, {\c&H4FE1FF&\fscx112\fscy112}VOCÊS{\r} QUEREM
+Dialogue: 0,0:00:04.68,0:00:04.84,L,,0,0,0,,EGG, VOCÊS {\c&H4FE1FF&\fscx112\fscy112}QUEREM{\r}
+Dialogue: 0,0:00:04.84,0:00:05.56,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}VER?{\r} Ó, GANHAMOS
+Dialogue: 0,0:00:05.56,0:00:06.16,L,,0,0,0,,VER? {\c&H4FE1FF&\fscx112\fscy112}Ó,{\r} GANHAMOS
+Dialogue: 0,0:00:06.16,0:00:06.40,L,,0,0,0,,VER? Ó, {\c&H4FE1FF&\fscx112\fscy112}GANHAMOS{\r}
+Dialogue: 0,0:00:06.40,0:00:06.48,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}UM{\r} TROFÉU! MUITO
+Dialogue: 0,0:00:06.48,0:00:07.80,L,,0,0,0,,UM {\c&H4FE1FF&\fscx112\fscy112}TROFÉU!{\r} MUITO
+Dialogue: 0,0:00:07.80,0:00:08.24,L,,0,0,0,,UM TROFÉU! {\c&H4FE1FF&\fscx112\fscy112}MUITO{\r}
+Dialogue: 0,0:00:08.24,0:00:08.58,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}MASSA{\r} AINDA ESSAS
+Dialogue: 0,0:00:08.58,0:00:08.78,L,,0,0,0,,MASSA {\c&H4FE1FF&\fscx112\fscy112}AINDA{\r} ESSAS
+Dialogue: 0,0:00:08.78,0:00:08.96,L,,0,0,0,,MASSA AINDA {\c&H4FE1FF&\fscx112\fscy112}ESSAS{\r}
+Dialogue: 0,0:00:08.96,0:00:09.38,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}COISAS,{\r} CARA. UX,
+Dialogue: 0,0:00:09.38,0:00:10.30,L,,0,0,0,,COISAS, {\c&H4FE1FF&\fscx112\fscy112}CARA.{\r}
+Dialogue: 0,0:00:20.40,0:00:21.30,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}UÉ?!{\r}
+Dialogue: 0,0:00:21.32,0:00:21.42,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ELES{\r} ME PEGARAM?
+Dialogue: 0,0:00:21.42,0:00:21.58,L,,0,0,0,,ELES {\c&H4FE1FF&\fscx112\fscy112}ME{\r} PEGARAM?
+Dialogue: 0,0:00:21.58,0:00:22.20,L,,0,0,0,,ELES ME {\c&H4FE1FF&\fscx112\fscy112}PEGARAM?{\r}
+Dialogue: 0,0:00:23.64,0:00:24.08,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DE{\r} DENTRO DO
+Dialogue: 0,0:00:24.08,0:00:24.26,L,,0,0,0,,DE {\c&H4FE1FF&\fscx112\fscy112}DENTRO{\r} DO
+Dialogue: 0,0:00:24.26,0:00:24.42,L,,0,0,0,,DE DENTRO {\c&H4FE1FF&\fscx112\fscy112}DO{\r}
+Dialogue: 0,0:00:24.42,0:00:25.40,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}CARRO?{\r} ACHO QUE
+Dialogue: 0,0:00:25.40,0:00:25.80,L,,0,0,0,,CARRO? {\c&H4FE1FF&\fscx112\fscy112}ACHO{\r} QUE
+Dialogue: 0,0:00:25.80,0:00:25.92,L,,0,0,0,,CARRO? ACHO {\c&H4FE1FF&\fscx112\fscy112}QUE{\r}
+Dialogue: 0,0:00:25.92,0:00:27.16,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}BUGOU.{\r} EU ACHO
+Dialogue: 0,0:00:27.16,0:00:27.32,L,,0,0,0,,BUGOU. {\c&H4FE1FF&\fscx112\fscy112}EU{\r} ACHO
+Dialogue: 0,0:00:27.32,0:00:27.42,L,,0,0,0,,BUGOU. EU {\c&H4FE1FF&\fscx112\fscy112}ACHO{\r}
+Dialogue: 0,0:00:27.42,0:00:27.52,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}QUE{\r} BUGOU. EU
+Dialogue: 0,0:00:27.52,0:00:28.46,L,,0,0,0,,QUE {\c&H4FE1FF&\fscx112\fscy112}BUGOU.{\r} EU
+Dialogue: 0,0:00:28.46,0:00:28.66,L,,0,0,0,,QUE BUGOU. {\c&H4FE1FF&\fscx112\fscy112}EU{\r}
+Dialogue: 0,0:00:28.66,0:00:28.86,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ACHO{\r} QUE... EU
+Dialogue: 0,0:00:28.86,0:00:29.20,L,,0,0,0,,ACHO {\c&H4FE1FF&\fscx112\fscy112}QUE...{\r} EU
+Dialogue: 0,0:00:29.20,0:00:29.88,L,,0,0,0,,ACHO QUE... {\c&H4FE1FF&\fscx112\fscy112}EU{\r}
+Dialogue: 0,0:00:29.88,0:00:30.04,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ACHO{\r} QUE BUGOU,
+Dialogue: 0,0:00:30.04,0:00:30.14,L,,0,0,0,,ACHO {\c&H4FE1FF&\fscx112\fscy112}QUE{\r} BUGOU,
+Dialogue: 0,0:00:30.14,0:00:30.44,L,,0,0,0,,ACHO QUE {\c&H4FE1FF&\fscx112\fscy112}BUGOU,{\r}
+Dialogue: 0,0:00:30.46,0:00:30.52,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}EU{\r} ACHO QUE
+Dialogue: 0,0:00:30.52,0:00:30.72,L,,0,0,0,,EU {\c&H4FE1FF&\fscx112\fscy112}ACHO{\r} QUE
+Dialogue: 0,0:00:30.72,0:00:30.82,L,,0,0,0,,EU ACHO {\c&H4FE1FF&\fscx112\fscy112}QUE{\r}
+Dialogue: 0,0:00:30.82,0:00:30.96,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ERA{\r} PRA SER
+Dialogue: 0,0:00:30.96,0:00:31.10,L,,0,0,0,,ERA {\c&H4FE1FF&\fscx112\fscy112}PRA{\r} SER
+Dialogue: 0,0:00:31.10,0:00:31.28,L,,0,0,0,,ERA PRA {\c&H4FE1FF&\fscx112\fscy112}SER{\r}
+Dialogue: 0,0:00:31.28,0:00:31.84,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ABDUZIDO{\r} TAMBÉM.
+Dialogue: 0,0:00:31.84,0:00:32.06,L,,0,0,0,,ABDUZIDO {\c&H4FE1FF&\fscx112\fscy112}TAMBÉM.{\r}
+Dialogue: 1,0:00:12.70,0:00:14.80,B,,0,0,0,,{\fad(80,150)}ABDUZIDO?!
+Dialogue: 1,0:00:10.60,0:00:12.60,L,,0,0,0,,{\c&H4FE1FF&}A VERDADE ESTÁ LÁ FORA...
