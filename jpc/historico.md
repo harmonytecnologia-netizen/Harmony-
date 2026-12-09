@@ -318,3 +318,7 @@
 | 2026-12-09 | 07h20 | produção diária | Fila 09–12/12 completa. 09–11/12 já tinham Reel 12h JPC Ensina com capa (hoje ens014 'PC esquentando e reiniciando'). 12/12 criado: feed g6f028 'HD no PC em 2026?' (g6f025 processador pulado: repetia carrossel 06/12; g6f026 build vazada pulado: Reel de crack em 11/12), carrossel g6c029 'GTA 6 no PC: o que já se sabe' (slide Cuidado atualizado: Take-Two derrubou 'ports' piratas de PC no GitHub em dez/2026; conferido que NÃO há versão PC/requisito oficial, só relato de 1º tri/2027), stories g6s115–119, Reel ens017 'pasta %temp%' (5 passos, 30,3 s, capa 'APAGA ISSO DO SEU PC'; ego_chall_blue_deer.mp3; Win+R > %temp% > Ctrl+A/Delete > 'fazer isso para todos' + Ignorar > Lixeira, conferido). Obs.: piper-tts precisou de pip install de novo | — | — |
 | 2026-12-09 | 09h11 | story próprio | g6s100 story_1.jpg | — | 18134015455866878 |
 | 2026-12-09 | 09h11 | story próprio | g6s101 story_2.jpg | — | 18079887938478000 |
+| 2026-12-09 | 12h (12h14) | post de feed | g6f023 feed.jpg 'mods no GTA 6 / cuidado com versão PC falsa' | — | 18227637673340508 |
+| 2026-12-09 | 12h | story do feed | story_feed.jpg | — | 18657097210003687 |
+| 2026-12-09 | 12h | Reel JPC Ensina | ens014 'PC esquentando e reiniciando' reel.mp4 + capa.jpg | bad_news_steve_kane.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18129161314958923 |
+| 2026-12-09 | 12h | story do Reel | reel.mp4 | — | 18136886612499113 |
