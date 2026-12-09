@@ -331,7 +331,7 @@ g6_feed+=[
 g6_car+=[
  {"capa":"PC travando no jogo? 5 testes","slides":[("1","Ctrl+Shift+Esc: veja se CPU, memória ou disco estão em 100%."),("2","Fecha o que roda em segundo plano (navegador, launcher)."),("3","Atualiza o driver da placa de vídeo pelo site oficial."),("4","Confere temperatura e poeira (PC desligado da tomada)."),("5","Não resolveu? Manda TÉCNICO no Direct.")]},
  {"capa":"Upgrade por etapas: a ordem","slides":[("1º SSD","Windows e jogos no SSD NVMe."),("2º Memória","16 GB+ em dual channel (2 pentes)."),("3º Placa de vídeo","A que mais pesa no FPS."),("4º Fonte","Se a placa nova pedir mais energia."),("Dúvida?","Manda ORÇAMENTO no Direct que a gente monta a ordem do seu.")]},
- {"capa":"GTA 6 no PC: o que já se sabe","slides":[("Plataformas","Saiu em 19/11/2026 só no PS5 e Xbox Series X|S."),("PC","Sem versão, data ou requisito oficial anunciado."),("Histórico","GTA 5 chegou ao PC uns 19 meses depois do console."),("Cuidado","'Versão PC' pra baixar hoje = golpe ou vírus."),("Enquanto isso","Base pronta: SSD, 16–32 GB, placa com folga "+E+".")]},
+ {"capa":"GTA 6 no PC: o que já se sabe","slides":[("Plataformas","Saiu em 19/11/2026 só no PS5 e Xbox Series X|S."),("PC","Sem versão, data ou requisito oficial anunciado."),("Histórico","GTA 5 chegou ao PC uns 19 meses depois do console."),("Cuidado","'Versão PC' pra baixar = golpe ou vírus. Em dez/2026 a Take-Two derrubou 'ports' piratas no GitHub."),("Enquanto isso","Base pronta: SSD, 16–32 GB, placa com folga "+E+".")]},
 ]
 
 # 06/12/2026: +20 stories (banco estava com 6 dias)
