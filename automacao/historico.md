@@ -291,3 +291,4 @@
 - 2026-12-08 19:12 (Brasília) | 19h | carrossel (5 slides, IA ultrarrealista) | SEGURANÇA — "3 erros que deixam a câmera cega." (carrossel_1–5.jpg) | media id 18125589590515323
 - 2026-12-08 19:12 (Brasília) | 19h | story do carrossel | story_carrossel.jpg | media id 18009714210007795
 - 2026-12-08 19:12 (Brasília) — SEM Reel às 19h: plano de 08/12 sem Reel. Emergência avaliada e NÃO aplicável (mesma conclusão de 06–08/12 12h): nenhum MOVE Explica pronto inédito nos últimos 30 dias sem voz sintética; João pediu em 06/12 para parar os Reels atuais. Reels do padrão novo seguem reservados na fila de 10/12 e 11/12 12h. João avisado.
+- 2026-12-08 21:05 (rodada 21h) — story 15h (segurança/câmera) media 18456532786131161; story 21h (som no jantar) media 18088090106362676
