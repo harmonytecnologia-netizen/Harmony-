@@ -314,3 +314,4 @@
 | 2026-12-08 | 21h10 (chave 15h) | story próprio | g6s097 story_3.jpg | — | 18111370664633635 |
 | 2026-12-08 | 21h10 | story próprio | g6s098 story_4.jpg | — | 17910118905347506 |
 | 2026-12-08 | 21h10 | story próprio | g6s099 story_5.jpg | — | 17970325422219738 |
+| 2026-12-08 | 21h55 | conferência diária | Pelo historico.md (media ids das rodadas de hoje, terça): 1 feed 12h + 1 carrossel 19h + Reel JPC Ensina ens013 + 2 Reels corte GTA 6 (16h01 e 20h45); 11 stories (5 próprios: 2 das 09h, 15h g6s097 atrasado às 21h10, 2 das 21h; + story do feed, Reel, carrossel e 2 cortes). Meta OK. NÃO deu para conferir no Windsor: leituras continuam pausadas (plano Free com 4 contas conectadas, limite 1); João avisado de novo. Fila 09–11/12 completa (09h, 12h, 15h, 19h, 21h), 51 links raw 200 | — | — |
