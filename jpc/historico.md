@@ -322,3 +322,5 @@
 | 2026-12-09 | 12h | story do feed | story_feed.jpg | — | 18657097210003687 |
 | 2026-12-09 | 12h | Reel JPC Ensina | ens014 'PC esquentando e reiniciando' reel.mp4 + capa.jpg | bad_news_steve_kane.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18129161314958923 |
 | 2026-12-09 | 12h | story do Reel | reel.mp4 | — | 18136886612499113 |
+| 2026-12-09 | 19h (19h12) | carrossel | g6c020 car_01–07.jpg 'Config gráfica: o que baixar primeiro' | — | 17981855553131055 |
+| 2026-12-09 | 19h | story do carrossel | story_car.jpg | — | 18147357298636485 |
