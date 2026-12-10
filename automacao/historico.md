@@ -311,3 +311,6 @@
 - 2026-12-10 12h — story do feed (imagem) — story_feed.jpg — media id 18133397530698762
 - 2026-12-10 12h — Reel AUTOMAÇÃO cena Cinema "Sua sala vira cinema em 1 toque?" — reel_12h.mp4 — música Taking Flight — Blue Deer Studio — media id 18074705879507854
 - 2026-12-10 12h — story do Reel (vídeo) — reel_12h.mp4 — música Taking Flight — Blue Deer Studio — media id 18083904044418784
+- 2026-12-10 19:12 (Brasília) | 19h | carrossel (5 slides, IA ultrarrealista) | AUTOMAÇÃO cena "Cheguei" — "1 toque, a casa acorda." (carrossel_1–5.jpg) | media id 18147838786523851
+- 2026-12-10 19:12 (Brasília) | 19h | story do carrossel | story_carrossel.jpg | media id 18121724044789780
+- 2026-12-10 19:12 (Brasília) — EMERGÊNCIA Reel 19h: plano de 10/12 sem Reel às 19h (o Reel do dia, cena Cinema, saiu às 12h). Emergência avaliada e NÃO aplicável: todos os MOVE Explica 3D prontos (animacoes/explica_*, anuncios/) saíram entre 13/11 e 06/12 — dentro dos últimos 30 dias — e o README pausa MOVE Explica 3D sem voz até haver gravação do João. Próximo Reel na fila: 11/12 12h ("Onde estão as caixas de som?"). João avisado.
