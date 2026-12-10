@@ -382,6 +382,62 @@
    "sub": "Tem placa de vídeo? O cabo do monitor vai NA PLACA, não na placa-mãe.",
    "legenda": "Erro clássico: placa de vídeo nova e o cabo do monitor ligado na placa-mãe. 🤦\n\nSe tem placa de vídeo, o cabo vai nas saídas dela (as de baixo, na traseira). Senão você joga no vídeo integrado ou fica sem imagem.\n\nJá viu alguém fazer isso? 👇",
    "id": "g6f034"
+  },
+  {
+   "titulo": "Versão de PC? Ainda não",
+   "destaque": "Ainda não",
+   "sub": "GTA 6 segue só no PS5 e Xbox Series X|S. 'Download pra PC' que aparece por aí é golpe ou vírus.",
+   "legenda": "Viu 'GTA 6 PC download' por aí? Foge. 🚫\n\nO GTA 6 saiu só pro PS5 e Xbox Series X|S. Não tem versão de PC anunciada nem requisito oficial. Arquivo de 'port' ou 'build' pra PC é pirataria e risco de vírus.\n\nVocê já recebeu link desses? 👇",
+   "id": "g6f035"
+  },
+  {
+   "titulo": "Memória: 2 pentes > 1",
+   "destaque": "2 pentes",
+   "sub": "Dois pentes iguais em dual channel rendem mais que um pente só do mesmo tamanho total.",
+   "legenda": "16 GB em 1 pente ou 2x8 GB? 🤔\n\nDois pentes iguais nos slots certos ligam o dual channel: a memória conversa com o processador por dois caminhos. Em jogo, isso pesa.\n\nO seu tá com quantos pentes? 👇",
+   "id": "g6f036"
+  },
+  {
+   "titulo": "Monitor 1080p ou 1440p?",
+   "destaque": "1440p",
+   "sub": "Mais resolução = imagem mais nítida, mas pede placa de vídeo mais forte.",
+   "legenda": "1080p ou 1440p pra jogar? 🖥️\n\n1080p é mais leve e roda alto FPS em placa intermediária. 1440p fica bem mais nítido, mas exige placa mais forte. O ideal é casar monitor e placa.\n\nQual o seu? 👇",
+   "id": "g6f037"
+  },
+  {
+   "titulo": "Placa nova, fonte velha?",
+   "destaque": "fonte velha",
+   "sub": "Placa de vídeo nova pode pedir mais energia e conector diferente. Confere antes de comprar.",
+   "legenda": "Vai trocar a placa de vídeo? Olha a fonte antes. ⚡\n\nPlaca nova pode pedir mais watts e outro conector. Fonte no limite desliga o PC em jogo pesado.\n\nQuer saber se a sua aguenta? Manda ORÇAMENTO no Direct 👇",
+   "id": "g6f038"
+  },
+  {
+   "titulo": "Notebook esquentando",
+   "destaque": "esquentando",
+   "sub": "Notebook gamer em cima da cama ou do colo sufoca. Base firme e saída de ar livre.",
+   "legenda": "Notebook gamer jogando na cama? 🛏️🔥\n\nO ar entra por baixo. Cama, travesseiro e colo tampam tudo e o notebook esquenta e perde desempenho. Usa mesa ou suporte com saída livre.\n\nOnde você joga? 👇",
+   "id": "g6f039"
+  },
+  {
+   "titulo": "Leonida em 4 lugares",
+   "destaque": "Leonida",
+   "sub": "Vice City, Keys, Grassrivers, Port Gellhorn... mundo aberto gigante = disco e memória trabalhando.",
+   "legenda": "Leonida é gigante: Vice City, Leonida Keys, Grassrivers, Port Gellhorn e mais. 🌴\n\nNo PC, mundo aberto desse tamanho vai pedir SSD rápido e memória folgada (estimativa JPC, sem requisito oficial).\n\nQual região você mais curtiu? 👇",
+   "id": "g6f040"
+  },
+  {
+   "titulo": "Controle no PC",
+   "destaque": "Controle",
+   "sub": "Controle de console funciona no PC por cabo ou Bluetooth. Jogo de mundo aberto fica ótimo.",
+   "legenda": "Jogar de controle no PC pode? Pode! 🎮\n\nControle de Xbox e PlayStation funcionam no PC por cabo USB ou Bluetooth. Pra mundo aberto, muita gente prefere.\n\nTime controle ou teclado e mouse? 👇",
+   "id": "g6f041"
+  },
+  {
+   "titulo": "Barulho no PC = aviso",
+   "destaque": "aviso",
+   "sub": "Ventoinha gritando, clique no HD ou zumbido: o PC tá avisando algo. Não ignora.",
+   "legenda": "Seu PC começou a fazer barulho novo? 🔊\n\nVentoinha alta pode ser poeira ou calor. Clique no HD pode ser disco falhando (faz backup!). Não ignora o aviso.\n\nNão sabe o que é? Manda TÉCNICO no Direct 👇",
+   "id": "g6f042"
   }
  ],
  "carrosseis": [
@@ -3293,6 +3349,106 @@
    "id": "g6s154",
    "tipo": "noticia",
    "texto": "GTA 6 segue só no PS5 e Xbox Series X|S. PC: sem requisito oficial até agora."
+  },
+  {
+   "id": "g6s155",
+   "tipo": "dica",
+   "texto": "Recebeu 'GTA 6 PC download'? É golpe. Não tem versão de PC oficial."
+  },
+  {
+   "id": "g6s156",
+   "tipo": "pergunta",
+   "texto": "Qual missão do GTA 6 você mais curtiu até agora? 👇"
+  },
+  {
+   "id": "g6s157",
+   "tipo": "ab",
+   "texto": "1080p|1440p"
+  },
+  {
+   "id": "g6s158",
+   "tipo": "curiosidade",
+   "texto": "A setinha na lateral da ventoinha mostra pra onde vai o ar."
+  },
+  {
+   "id": "g6s159",
+   "tipo": "agenda",
+   "texto": "PC apitando e sem imagem? Manda TÉCNICO no Direct."
+  },
+  {
+   "id": "g6s160",
+   "tipo": "noticia",
+   "texto": "GTA 6 no PC: segue sem data nem requisito oficial. A JPC avisa quando sair."
+  },
+  {
+   "id": "g6s161",
+   "tipo": "dica",
+   "texto": "Jogo grande que você não abre mais? Desinstala e libera o SSD."
+  },
+  {
+   "id": "g6s162",
+   "tipo": "ab",
+   "texto": "Controle|Teclado e mouse"
+  },
+  {
+   "id": "g6s163",
+   "tipo": "pergunta",
+   "texto": "Jason ou Lucia: com quem você prefere jogar? 👇"
+  },
+  {
+   "id": "g6s164",
+   "tipo": "curiosidade",
+   "texto": "Dois pentes iguais (dual channel) rendem mais que um pente só."
+  },
+  {
+   "id": "g6s165",
+   "tipo": "dica",
+   "texto": "Notebook gamer: nunca jogue na cama. A entrada de ar fica por baixo."
+  },
+  {
+   "id": "g6s166",
+   "tipo": "ab",
+   "texto": "Vice City de dia|Vice City de noite"
+  },
+  {
+   "id": "g6s167",
+   "tipo": "agenda",
+   "texto": "Quer o PC pronto pro GTA 6 chegar ao PC? Manda GTA6 no Direct."
+  },
+  {
+   "id": "g6s168",
+   "tipo": "pergunta",
+   "texto": "Seu PC tem quantas ventoinhas? 👇"
+  },
+  {
+   "id": "g6s169",
+   "tipo": "curiosidade",
+   "texto": "Fonte no limite pode desligar o PC bem na hora do jogo pesado."
+  },
+  {
+   "id": "g6s170",
+   "tipo": "dica",
+   "texto": "Antes de trocar peça, faz backup dos seus arquivos."
+  },
+  {
+   "id": "g6s171",
+   "tipo": "ab",
+   "texto": "Gabinete com vidro|Gabinete fechado"
+  },
+  {
+   "id": "g6s172",
+   "tipo": "pergunta",
+   "texto": "Qual foi o maior caos que você já fez em Leonida? 👇"
+  },
+  {
+   "id": "g6s173",
+   "tipo": "agenda",
+   "texto": "Upgrade de SSD, memória ou placa? Manda ORÇAMENTO no Direct."
+  },
+  {
+   "id": "g6s174",
+   "tipo": "noticia",
+   "texto": "GTA 6 continua só no PS5 e Xbox Series X|S. Nada de PC anunciado."
   }
  ],
  "reels": [
@@ -4678,6 +4834,284 @@
    "fundo_capa": "pexels_mouse_mesa.jpg",
    "videos": "pexels",
    "id": "ens024"
+  },
+  {
+   "grupo": 2,
+   "tema": "proteção baseada em reputação (SmartScreen)",
+   "gancho": "Baixou arquivo estranho?",
+   "destaque": "estranho",
+   "capa": "LIGA ESSE ESCUDO",
+   "capa_dest": "ESCUDO",
+   "fala_gancho": "Vive baixando coisa da internet? Liga esse escudo do Windows agora.",
+   "passos": [
+    [
+     "Abre a Segurança do Windows",
+     "Iniciar > pesquisar: Segurança do Windows",
+     "Abre o Iniciar e pesquisa Segurança do Windows."
+    ],
+    [
+     "Controle de aplicativos",
+     "Controle de aplicativos e do navegador",
+     "Entra em Controle de aplicativos e do navegador."
+    ],
+    [
+     "Proteção baseada em reputação",
+     "Configurações de proteção baseada em reputação",
+     "Clica em Configurações de proteção baseada em reputação."
+    ],
+    [
+     "Deixa tudo ativado",
+     "Verificar aplicativos e arquivos: Ativado",
+     "Deixa as opções ativadas. Assim o Windows avisa antes de abrir arquivo perigoso."
+    ],
+    [
+     "Apareceu o aviso? Não executa",
+     "",
+     "Se aparecer o aviso azul, não clica em executar mesmo assim. Apaga o arquivo."
+    ]
+   ],
+   "resumo": [
+    "Iniciar > Segurança do Windows",
+    "Controle de aplicativos e do navegador",
+    "Configurações de proteção baseada em reputação",
+    "Deixa as opções ativadas",
+    "Aviso azul? Não executa, apaga o arquivo"
+   ],
+   "pergunta": "Já caiu em arquivo falso? 👇",
+   "tags": "#seguranca #antivirus #smartscreen",
+   "fundo_capa": "pexels_setup_roxo.jpg",
+   "videos": "pexels",
+   "id": "ens025"
+  },
+  {
+   "grupo": 3,
+   "tema": "desinstalar jogos e apps que não usa",
+   "gancho": "SSD lotado de jogo parado?",
+   "destaque": "lotado",
+   "capa": "JOGO PARADO OCUPA ESPAÇO",
+   "capa_dest": "ESPAÇO",
+   "fala_gancho": "Seu SSD tá lotado de jogo que você nem abre mais? Libera espaço assim.",
+   "passos": [
+    [
+     "Abre as Configurações",
+     "Win + I",
+     "Aperta Windows e I."
+    ],
+    [
+     "Aplicativos instalados",
+     "Configurações > Aplicativos > Aplicativos instalados",
+     "Vai em Aplicativos e depois Aplicativos instalados."
+    ],
+    [
+     "Ordena por tamanho",
+     "Classificar por: Tamanho",
+     "Muda a ordem para Tamanho. Os maiores aparecem primeiro."
+    ],
+    [
+     "Três pontinhos > Desinstalar",
+     "... > Desinstalar",
+     "No que você não usa, clica nos três pontinhos e Desinstalar."
+    ],
+    [
+     "Jogo de launcher? Pelo launcher",
+     "Steam, Epic: Desinstalar no app",
+     "Jogo da Steam ou Epic, desinstala pelo próprio launcher."
+    ]
+   ],
+   "resumo": [
+    "Win + I",
+    "Aplicativos > Aplicativos instalados",
+    "Classificar por Tamanho",
+    "Três pontinhos > Desinstalar no que não usa",
+    "Jogo de launcher: desinstala pelo launcher"
+   ],
+   "pergunta": "Quantos jogos parados tem aí? 👇",
+   "tags": "#ssd #armazenamento #limpeza",
+   "fundo_capa": "pexels_gamer_telas.jpg",
+   "videos": "pexels",
+   "id": "ens026"
+  },
+  {
+   "grupo": 5,
+   "tema": "PC apitando (bipes) e não liga",
+   "gancho": "PC apitando e sem imagem?",
+   "destaque": "apitando",
+   "capa": "PC APITANDO? CALMA",
+   "capa_dest": "APITANDO",
+   "fala_gancho": "Seu PC liga, apita e não dá imagem? Calma, o bipe é um código.",
+   "passos": [
+    [
+     "Conta os bipes",
+     "Curto, longo, quantos",
+     "Presta atenção: quantos bipes, curtos ou longos."
+    ],
+    [
+     "Olha o manual da placa-mãe",
+     "Manual > códigos de bipe ou LEDs",
+     "Procura no manual da placa-mãe o que esse código significa."
+    ],
+    [
+     "Muito comum: memória",
+     "Desliga da tomada > reencaixa até o clique",
+     "O mais comum é memória. Desliga da tomada, toca no metal e reencaixa o pente até o clique."
+    ],
+    [
+     "Cabo de vídeo na placa",
+     "",
+     "Confere se o cabo do monitor está na placa de vídeo."
+    ]
+   ],
+   "resumo": [
+    "Conta os bipes (curtos/longos)",
+    "Manual da placa-mãe: o que o código significa",
+    "Desliga da TOMADA e reencaixa a memória até o clique",
+    "Cabo do monitor na placa de vídeo"
+   ],
+   "pergunta": "O seu já apitou assim? 👇",
+   "tags": "#bipe #pcnaoliga #placamae",
+   "fundo_capa": "real_20260526_105029.jpg",
+   "videos": "reais",
+   "tecnico": true,
+   "id": "ens027"
+  },
+  {
+   "grupo": 4,
+   "tema": "direção das ventoinhas (fluxo de ar)",
+   "gancho": "Ventoinha virada errada?",
+   "destaque": "errada",
+   "capa": "VENTOINHA AO CONTRÁRIO?",
+   "capa_dest": "CONTRÁRIO",
+   "fala_gancho": "Seu PC esquenta mesmo com várias ventoinhas? Pode estar virada errada.",
+   "passos": [
+    [
+     "Desliga e tira da tomada",
+     "Toca no metal do gabinete",
+     "Desliga, tira da tomada e toca no metal do gabinete."
+    ],
+    [
+     "Acha a setinha",
+     "Lateral da ventoinha: setas",
+     "Na lateral da ventoinha tem uma setinha mostrando pra onde vai o ar."
+    ],
+    [
+     "Frente puxa ar pra dentro",
+     "Frente/baixo = entrada",
+     "As da frente e de baixo puxam ar frio pra dentro."
+    ],
+    [
+     "Trás e cima jogam pra fora",
+     "Trás/cima = saída",
+     "As de trás e de cima jogam o ar quente pra fora."
+    ],
+    [
+     "Virada errada? Inverte",
+     "4 parafusos",
+     "Tá ao contrário? Tira os parafusos e vira. Fecha e testa."
+    ]
+   ],
+   "resumo": [
+    "Desliga e TIRA DA TOMADA",
+    "Acha a setinha na lateral da ventoinha",
+    "Frente e baixo: ar pra dentro",
+    "Trás e cima: ar pra fora",
+    "Virada errada? Inverte e testa"
+   ],
+   "pergunta": "Quantas ventoinhas tem no seu? 👇",
+   "tags": "#ventoinha #fluxodear #pcquente",
+   "fundo_capa": "real_20260526_105038.jpg",
+   "videos": "reais",
+   "id": "ens028"
+  },
+  {
+   "grupo": 1,
+   "tema": "jogo na placa de vídeo certa (Gráficos)",
+   "gancho": "Jogo rodando na placa errada?",
+   "destaque": "errada",
+   "capa": "JOGO NA PLACA ERRADA?",
+   "capa_dest": "PLACA",
+   "fala_gancho": "Notebook ou PC com duas placas? O jogo pode estar rodando na placa mais fraca.",
+   "passos": [
+    [
+     "Abre as Configurações",
+     "Win + I",
+     "Aperta Windows e I."
+    ],
+    [
+     "Vai em Gráficos",
+     "Sistema > Tela > Gráficos",
+     "Vai em Sistema, Tela e depois Gráficos."
+    ],
+    [
+     "Escolhe o jogo",
+     "Lista de aplicativos > clica no jogo",
+     "Procura o jogo na lista e clica nele. Se não tiver, adiciona."
+    ],
+    [
+     "Alto desempenho",
+     "Opções > Alto desempenho",
+     "Clica em Opções e escolhe Alto desempenho. Salva."
+    ],
+    [
+     "Reabre o jogo",
+     "",
+     "Fecha e abre o jogo de novo pra valer."
+    ]
+   ],
+   "resumo": [
+    "Win + I",
+    "Sistema > Tela > Gráficos",
+    "Clica no jogo (ou adiciona)",
+    "Opções > Alto desempenho > Salvar",
+    "Reabre o jogo"
+   ],
+   "pergunta": "Joga no notebook ou no PC? 👇",
+   "tags": "#notebookgamer #placadevideo #fps",
+   "fundo_capa": "pexels_homem_jogando.jpg",
+   "videos": "pexels",
+   "id": "ens029"
+  },
+  {
+   "grupo": 5,
+   "tema": "PC não liga (nada acontece)",
+   "gancho": "Aperta o botão e nada?",
+   "destaque": "nada",
+   "capa": "PC NÃO LIGA? TESTA ISSO",
+   "capa_dest": "NÃO LIGA",
+   "fala_gancho": "Aperta o botão e o PC não dá sinal nenhum? Testa isso antes de se desesperar.",
+   "passos": [
+    [
+     "Testa a tomada",
+     "Outro aparelho na mesma tomada",
+     "Liga outro aparelho na mesma tomada pra ver se tem energia."
+    ],
+    [
+     "Filtro de linha ligado?",
+     "Botão do filtro/estabilizador",
+     "Confere se o filtro de linha ou estabilizador está ligado."
+    ],
+    [
+     "Chave atrás da fonte",
+     "Posição I = ligado",
+     "Atrás do PC, a chavinha da fonte tem que estar no I."
+    ],
+    [
+     "Cabo de força firme",
+     "Nunca abra a fonte",
+     "Empurra o cabo de força nas duas pontas. E nunca abra a fonte."
+    ]
+   ],
+   "resumo": [
+    "Testa a tomada com outro aparelho",
+    "Filtro de linha/estabilizador ligado",
+    "Chave atrás da fonte no I",
+    "Cabo de força firme nas duas pontas (nunca abra a fonte)"
+   ],
+   "pergunta": "Já passou esse susto? 👇",
+   "tags": "#pcnaoliga #fonte #manutencao",
+   "fundo_capa": "real_20260526_105051.jpg",
+   "videos": "reais",
+   "tecnico": true,
+   "id": "ens030"
   }
  ]
 }

@@ -368,3 +368,38 @@ g6_car+=[
  {"capa":"Cabos organizados: não é só beleza","slides":[("Ar circulando","Cabo embolado atrapalha o vento das ventoinhas."),("Menos poeira","Fluxo de ar certo junta menos sujeira."),("Manutenção fácil","Achar e trocar peça fica muito mais rápido."),("Dica","Abraçadeira e passa-cabo atrás da placa-mãe."),("Quer o seu caprichado?","A JPC monta e organiza. Manda ORÇAMENTO no Direct.")]},
  {"capa":"PC novo: 5 coisas pra fazer no 1º dia","slides":[("Windows Update","Instala todas as atualizações."),("Driver de vídeo","Baixa no site oficial da NVIDIA, AMD ou Intel."),("XMP/EXPO","Confere se a memória tá na velocidade certa (Gerenciador de Tarefas > Desempenho > Memória)."),("Monitor","Taxa de atualização no máximo (144 Hz se tiver)."),("Backup","Já deixa uma nuvem ou HD externo pros arquivos importantes.")]},
 ]
+
+# 10/12/2026: +8 feed e +20 stories (feed e stories estavam com 6 dias). Conferido em 10/12: GTA 6 segue só PS5/Xbox Series X|S;
+# sem versão/data/requisito oficial de PC (Take-Two derrubou ports piratas no GitHub; imprensa só cita rumor de 1º tri/2027).
+g6_feed+=[
+ {"titulo":"Versão de PC? Ainda não","destaque":"Ainda não","sub":"GTA 6 segue só no PS5 e Xbox Series X|S. 'Download pra PC' que aparece por aí é golpe ou vírus.","legenda":"Viu 'GTA 6 PC download' por aí? Foge. 🚫\n\nO GTA 6 saiu só pro PS5 e Xbox Series X|S. Não tem versão de PC anunciada nem requisito oficial. Arquivo de 'port' ou 'build' pra PC é pirataria e risco de vírus.\n\nVocê já recebeu link desses? 👇"},
+ {"titulo":"Memória: 2 pentes > 1","destaque":"2 pentes","sub":"Dois pentes iguais em dual channel rendem mais que um pente só do mesmo tamanho total.","legenda":"16 GB em 1 pente ou 2x8 GB? 🤔\n\nDois pentes iguais nos slots certos ligam o dual channel: a memória conversa com o processador por dois caminhos. Em jogo, isso pesa.\n\nO seu tá com quantos pentes? 👇"},
+ {"titulo":"Monitor 1080p ou 1440p?","destaque":"1440p","sub":"Mais resolução = imagem mais nítida, mas pede placa de vídeo mais forte.","legenda":"1080p ou 1440p pra jogar? 🖥️\n\n1080p é mais leve e roda alto FPS em placa intermediária. 1440p fica bem mais nítido, mas exige placa mais forte. O ideal é casar monitor e placa.\n\nQual o seu? 👇"},
+ {"titulo":"Placa nova, fonte velha?","destaque":"fonte velha","sub":"Placa de vídeo nova pode pedir mais energia e conector diferente. Confere antes de comprar.","legenda":"Vai trocar a placa de vídeo? Olha a fonte antes. ⚡\n\nPlaca nova pode pedir mais watts e outro conector. Fonte no limite desliga o PC em jogo pesado.\n\nQuer saber se a sua aguenta? Manda ORÇAMENTO no Direct 👇"},
+ {"titulo":"Notebook esquentando","destaque":"esquentando","sub":"Notebook gamer em cima da cama ou do colo sufoca. Base firme e saída de ar livre.","legenda":"Notebook gamer jogando na cama? 🛏️🔥\n\nO ar entra por baixo. Cama, travesseiro e colo tampam tudo e o notebook esquenta e perde desempenho. Usa mesa ou suporte com saída livre.\n\nOnde você joga? 👇"},
+ {"titulo":"Leonida em 4 lugares","destaque":"Leonida","sub":"Vice City, Keys, Grassrivers, Port Gellhorn... mundo aberto gigante = disco e memória trabalhando.","legenda":"Leonida é gigante: Vice City, Leonida Keys, Grassrivers, Port Gellhorn e mais. 🌴\n\nNo PC, mundo aberto desse tamanho vai pedir SSD rápido e memória folgada (estimativa JPC, sem requisito oficial).\n\nQual região você mais curtiu? 👇"},
+ {"titulo":"Controle no PC","destaque":"Controle","sub":"Controle de console funciona no PC por cabo ou Bluetooth. Jogo de mundo aberto fica ótimo.","legenda":"Jogar de controle no PC pode? Pode! 🎮\n\nControle de Xbox e PlayStation funcionam no PC por cabo USB ou Bluetooth. Pra mundo aberto, muita gente prefere.\n\nTime controle ou teclado e mouse? 👇"},
+ {"titulo":"Barulho no PC = aviso","destaque":"aviso","sub":"Ventoinha gritando, clique no HD ou zumbido: o PC tá avisando algo. Não ignora.","legenda":"Seu PC começou a fazer barulho novo? 🔊\n\nVentoinha alta pode ser poeira ou calor. Clique no HD pode ser disco falhando (faz backup!). Não ignora o aviso.\n\nNão sabe o que é? Manda TÉCNICO no Direct 👇"},
+]
+g6_stories+=[
+ ("dica","Recebeu 'GTA 6 PC download'? É golpe. Não tem versão de PC oficial."),
+ ("pergunta","Qual missão do GTA 6 você mais curtiu até agora? 👇"),
+ ("ab","1080p|1440p"),
+ ("curiosidade","A setinha na lateral da ventoinha mostra pra onde vai o ar."),
+ ("agenda","PC apitando e sem imagem? Manda TÉCNICO no Direct."),
+ ("noticia","GTA 6 no PC: segue sem data nem requisito oficial. A JPC avisa quando sair."),
+ ("dica","Jogo grande que você não abre mais? Desinstala e libera o SSD."),
+ ("ab","Controle|Teclado e mouse"),
+ ("pergunta","Jason ou Lucia: com quem você prefere jogar? 👇"),
+ ("curiosidade","Dois pentes iguais (dual channel) rendem mais que um pente só."),
+ ("dica","Notebook gamer: nunca jogue na cama. A entrada de ar fica por baixo."),
+ ("ab","Vice City de dia|Vice City de noite"),
+ ("agenda","Quer o PC pronto pro GTA 6 chegar ao PC? Manda GTA6 no Direct."),
+ ("pergunta","Seu PC tem quantas ventoinhas? 👇"),
+ ("curiosidade","Fonte no limite pode desligar o PC bem na hora do jogo pesado."),
+ ("dica","Antes de trocar peça, faz backup dos seus arquivos."),
+ ("ab","Gabinete com vidro|Gabinete fechado"),
+ ("pergunta","Qual foi o maior caos que você já fez em Leonida? 👇"),
+ ("agenda","Upgrade de SSD, memória ou placa? Manda ORÇAMENTO no Direct."),
+ ("noticia","GTA 6 continua só no PS5 e Xbox Series X|S. Nada de PC anunciado."),
+]
