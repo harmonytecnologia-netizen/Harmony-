@@ -1,0 +1,90 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Anton,86,&H00FFFFFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.56,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}VAMOS{\r} VER O
+Dialogue: 0,0:00:00.56,0:00:00.72,L,,0,0,0,,VAMOS {\c&H4FE1FF&\fscx112\fscy112}VER{\r} O
+Dialogue: 0,0:00:00.72,0:00:00.98,L,,0,0,0,,VAMOS VER {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:00.98,0:00:01.44,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ALIEN,{\r} O ALIEN
+Dialogue: 0,0:00:01.44,0:00:01.60,L,,0,0,0,,ALIEN, {\c&H4FE1FF&\fscx112\fscy112}O{\r} ALIEN
+Dialogue: 0,0:00:01.60,0:00:01.90,L,,0,0,0,,ALIEN, O {\c&H4FE1FF&\fscx112\fscy112}ALIEN{\r}
+Dialogue: 0,0:00:01.90,0:00:02.58,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}APARECE{\r} DEPOIS DAS
+Dialogue: 0,0:00:02.58,0:00:02.96,L,,0,0,0,,APARECE {\c&H4FE1FF&\fscx112\fscy112}DEPOIS{\r} DAS
+Dialogue: 0,0:00:02.96,0:00:03.24,L,,0,0,0,,APARECE DEPOIS {\c&H4FE1FF&\fscx112\fscy112}DAS{\r}
+Dialogue: 0,0:00:03.24,0:00:03.46,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DUAS{\r} DA MANHÃ,
+Dialogue: 0,0:00:03.46,0:00:03.66,L,,0,0,0,,DUAS {\c&H4FE1FF&\fscx112\fscy112}DA{\r} MANHÃ,
+Dialogue: 0,0:00:03.66,0:00:03.86,L,,0,0,0,,DUAS DA {\c&H4FE1FF&\fscx112\fscy112}MANHÃ,{\r}
+Dialogue: 0,0:00:03.88,0:00:03.96,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}QUE{\r} HORA QUE
+Dialogue: 0,0:00:03.96,0:00:04.06,L,,0,0,0,,QUE {\c&H4FE1FF&\fscx112\fscy112}HORA{\r} QUE
+Dialogue: 0,0:00:04.06,0:00:04.28,L,,0,0,0,,QUE HORA {\c&H4FE1FF&\fscx112\fscy112}QUE{\r}
+Dialogue: 0,0:00:04.28,0:00:04.94,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}AGORA?{\r} 23H50 DA
+Dialogue: 0,0:00:04.94,0:00:05.38,L,,0,0,0,,AGORA? {\c&H4FE1FF&\fscx112\fscy112}23H50{\r} DA
+Dialogue: 0,0:00:05.38,0:00:05.50,L,,0,0,0,,AGORA? 23H50 {\c&H4FE1FF&\fscx112\fscy112}DA{\r}
+Dialogue: 0,0:00:05.50,0:00:06.96,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NOITE,{\r} O TEMPO
+Dialogue: 0,0:00:06.96,0:00:07.16,L,,0,0,0,,NOITE, {\c&H4FE1FF&\fscx112\fscy112}O{\r} TEMPO
+Dialogue: 0,0:00:07.16,0:00:07.34,L,,0,0,0,,NOITE, O {\c&H4FE1FF&\fscx112\fscy112}TEMPO{\r}
+Dialogue: 0,0:00:07.34,0:00:07.62,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SOBE{\r} RÁPIDO, SOBE
+Dialogue: 0,0:00:07.62,0:00:08.44,L,,0,0,0,,SOBE {\c&H4FE1FF&\fscx112\fscy112}RÁPIDO,{\r} SOBE
+Dialogue: 0,0:00:08.44,0:00:08.74,L,,0,0,0,,SOBE RÁPIDO, {\c&H4FE1FF&\fscx112\fscy112}SOBE{\r}
+Dialogue: 0,0:00:08.74,0:00:10.24,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}RÁPIDO,{\r} DÁ PARA
+Dialogue: 0,0:00:10.30,0:00:10.36,L,,0,0,0,,RÁPIDO, {\c&H4FE1FF&\fscx112\fscy112}DÁ{\r} PARA
+Dialogue: 0,0:00:10.36,0:00:10.52,L,,0,0,0,,RÁPIDO, DÁ {\c&H4FE1FF&\fscx112\fscy112}PARA{\r}
+Dialogue: 0,0:00:10.52,0:00:10.68,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NÓS{\r} VER O
+Dialogue: 0,0:00:10.68,0:00:10.84,L,,0,0,0,,NÓS {\c&H4FE1FF&\fscx112\fscy112}VER{\r} O
+Dialogue: 0,0:00:10.84,0:00:11.04,L,,0,0,0,,NÓS VER {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:11.04,0:00:11.54,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ALIEN,{\r} O ALIEN
+Dialogue: 0,0:00:11.54,0:00:11.80,L,,0,0,0,,ALIEN, {\c&H4FE1FF&\fscx112\fscy112}O{\r} ALIEN
+Dialogue: 0,0:00:11.80,0:00:12.10,L,,0,0,0,,ALIEN, O {\c&H4FE1FF&\fscx112\fscy112}ALIEN{\r}
+Dialogue: 0,0:00:12.10,0:00:12.48,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ESTÁ{\r} NESSA LOCALIZAÇÃO
+Dialogue: 0,0:00:12.48,0:00:12.82,L,,0,0,0,,ESTÁ {\c&H4FE1FF&\fscx112\fscy112}NESSA{\r} LOCALIZAÇÃO
+Dialogue: 0,0:00:12.82,0:00:13.70,L,,0,0,0,,ESTÁ NESSA {\c&H4FE1FF&\fscx112\fscy112}LOCALIZAÇÃO{\r}
+Dialogue: 0,0:00:13.70,0:00:14.12,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}AQUI{\r} GENTE, OLHA
+Dialogue: 0,0:00:14.12,0:00:15.16,L,,0,0,0,,AQUI {\c&H4FE1FF&\fscx112\fscy112}GENTE,{\r} OLHA
+Dialogue: 0,0:00:15.16,0:00:15.30,L,,0,0,0,,AQUI GENTE, {\c&H4FE1FF&\fscx112\fscy112}OLHA{\r}
+Dialogue: 0,0:00:15.30,0:00:15.60,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SÓ{\r} QUE COISA
+Dialogue: 0,0:00:15.60,0:00:15.72,L,,0,0,0,,SÓ {\c&H4FE1FF&\fscx112\fscy112}QUE{\r} COISA
+Dialogue: 0,0:00:15.72,0:00:15.88,L,,0,0,0,,SÓ QUE {\c&H4FE1FF&\fscx112\fscy112}COISA{\r}
+Dialogue: 0,0:00:15.88,0:00:16.54,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}INTERESSANTE,{\r} ONTEM NA
+Dialogue: 0,0:00:16.54,0:00:16.98,L,,0,0,0,,INTERESSANTE, {\c&H4FE1FF&\fscx112\fscy112}ONTEM{\r} NA
+Dialogue: 0,0:00:16.98,0:00:17.18,L,,0,0,0,,INTERESSANTE, ONTEM {\c&H4FE1FF&\fscx112\fscy112}NA{\r}
+Dialogue: 0,0:00:17.18,0:00:17.46,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}LIVE{\r} EU ESCUTEI
+Dialogue: 0,0:00:17.46,0:00:17.68,L,,0,0,0,,LIVE {\c&H4FE1FF&\fscx112\fscy112}EU{\r} ESCUTEI
+Dialogue: 0,0:00:17.68,0:00:18.02,L,,0,0,0,,LIVE EU {\c&H4FE1FF&\fscx112\fscy112}ESCUTEI{\r}
+Dialogue: 0,0:00:18.02,0:00:18.10,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}UM{\r} LUGAR VIBRANDO
+Dialogue: 0,0:00:18.10,0:00:18.38,L,,0,0,0,,UM {\c&H4FE1FF&\fscx112\fscy112}LUGAR{\r} VIBRANDO
+Dialogue: 0,0:00:18.38,0:00:19.00,L,,0,0,0,,UM LUGAR {\c&H4FE1FF&\fscx112\fscy112}VIBRANDO{\r}
+Dialogue: 0,0:00:19.00,0:00:19.60,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}E{\r} FIZ UMA
+Dialogue: 0,0:00:19.60,0:00:19.86,L,,0,0,0,,E {\c&H4FE1FF&\fscx112\fscy112}FIZ{\r} UMA
+Dialogue: 0,0:00:19.86,0:00:20.50,L,,0,0,0,,E FIZ {\c&H4FE1FF&\fscx112\fscy112}UMA{\r}
+Dialogue: 0,0:00:20.50,0:00:20.86,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}MARCAÇÃO{\r} COM O
+Dialogue: 0,0:00:20.86,0:00:20.98,L,,0,0,0,,MARCAÇÃO {\c&H4FE1FF&\fscx112\fscy112}COM{\r} O
+Dialogue: 0,0:00:20.98,0:00:21.06,L,,0,0,0,,MARCAÇÃO COM {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:21.06,0:00:21.64,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}MARCADOR{\r} E OLHA
+Dialogue: 0,0:00:21.64,0:00:22.32,L,,0,0,0,,MARCADOR {\c&H4FE1FF&\fscx112\fscy112}E{\r} OLHA
+Dialogue: 0,0:00:22.32,0:00:22.52,L,,0,0,0,,MARCADOR E {\c&H4FE1FF&\fscx112\fscy112}OLHA{\r}
+Dialogue: 0,0:00:22.52,0:00:22.86,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ONDE{\r} É A
+Dialogue: 0,0:00:22.86,0:00:23.28,L,,0,0,0,,ONDE {\c&H4FE1FF&\fscx112\fscy112}É{\r} A
+Dialogue: 0,0:00:23.28,0:00:23.56,L,,0,0,0,,ONDE É {\c&H4FE1FF&\fscx112\fscy112}A{\r}
+Dialogue: 0,0:00:23.56,0:00:24.22,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}LOCALIZAÇÃO{\r} DA ONDE
+Dialogue: 0,0:00:24.22,0:00:24.36,L,,0,0,0,,LOCALIZAÇÃO {\c&H4FE1FF&\fscx112\fscy112}DA{\r} ONDE
+Dialogue: 0,0:00:24.36,0:00:24.56,L,,0,0,0,,LOCALIZAÇÃO DA {\c&H4FE1FF&\fscx112\fscy112}ONDE{\r}
+Dialogue: 0,0:00:24.56,0:00:24.72,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}VAI{\r} APARECER O
+Dialogue: 0,0:00:24.72,0:00:25.16,L,,0,0,0,,VAI {\c&H4FE1FF&\fscx112\fscy112}APARECER{\r} O
+Dialogue: 0,0:00:25.16,0:00:25.52,L,,0,0,0,,VAI APARECER {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:25.52,0:00:27.02,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ALIEN,{\r} OLHA SÓ
+Dialogue: 0,0:00:27.28,0:00:27.36,L,,0,0,0,,ALIEN, {\c&H4FE1FF&\fscx112\fscy112}OLHA{\r} SÓ
+Dialogue: 0,0:00:27.36,0:00:27.62,L,,0,0,0,,ALIEN, OLHA {\c&H4FE1FF&\fscx112\fscy112}SÓ{\r}
+Dialogue: 0,0:00:27.62,0:00:27.78,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}QUE{\r} COINCIDÊNCIA GENTE,
+Dialogue: 0,0:00:27.78,0:00:28.28,L,,0,0,0,,QUE {\c&H4FE1FF&\fscx112\fscy112}COINCIDÊNCIA{\r} GENTE,
+Dialogue: 0,0:00:28.28,0:00:28.50,L,,0,0,0,,QUE COINCIDÊNCIA {\c&H4FE1FF&\fscx112\fscy112}GENTE,{\r}
+Dialogue: 0,0:00:29.88,0:00:30.44,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}COINCIDÊNCIA{\r} NÃO NÉ,
+Dialogue: 0,0:00:30.44,0:00:30.66,L,,0,0,0,,COINCIDÊNCIA {\c&H4FE1FF&\fscx112\fscy112}NÃO{\r} NÉ,
+Dialogue: 0,0:00:30.66,0:00:31.28,L,,0,0,0,,COINCIDÊNCIA NÃO {\c&H4FE1FF&\fscx112\fscy112}NÉ,{\r}
+Dialogue: 0,0:00:31.52,0:00:32.08,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}LIGAÇÃO{\r}
