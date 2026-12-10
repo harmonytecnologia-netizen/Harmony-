@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Anton,86,&H00FFFFFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:01.27,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}VAMOS{\r} QUEBRAR A FITA?
+Dialogue: 0,0:00:01.27,0:00:01.47,L,,0,0,0,,VAMOS {\c&H4FE1FF&\fscx112\fscy112}QUEBRAR A{\r} FITA?
+Dialogue: 0,0:00:01.47,0:00:02.03,L,,0,0,0,,VAMOS QUEBRAR A {\c&H4FE1FF&\fscx112\fscy112}FITA?{\r}
+Dialogue: 0,0:00:02.41,0:00:02.95,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}Ó,{\r} LEGAL ISSO!
+Dialogue: 0,0:00:02.95,0:00:03.00,L,,0,0,0,,Ó, {\c&H4FE1FF&\fscx112\fscy112}LEGAL{\r} ISSO!
+Dialogue: 0,0:00:02.97,0:00:03.33,L,,0,0,0,,Ó, LEGAL {\c&H4FE1FF&\fscx112\fscy112}ISSO!{\r}
+Dialogue: 0,0:00:03.99,0:00:04.49,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}BARRA{\r} DE PROTEÍNA.
+Dialogue: 0,0:00:04.49,0:00:04.59,L,,0,0,0,,BARRA {\c&H4FE1FF&\fscx112\fscy112}DE{\r} PROTEÍNA.
+Dialogue: 0,0:00:04.59,0:00:05.23,L,,0,0,0,,BARRA DE {\c&H4FE1FF&\fscx112\fscy112}PROTEÍNA.{\r}
+Dialogue: 0,0:00:05.97,0:00:06.53,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}E{\r} METEU O
+Dialogue: 0,0:00:06.53,0:00:06.87,L,,0,0,0,,E {\c&H4FE1FF&\fscx112\fscy112}METEU{\r} O
+Dialogue: 0,0:00:06.87,0:00:06.97,L,,0,0,0,,E METEU {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:06.97,0:00:08.35,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SHAPE.{\r} NO MEIO
+Dialogue: 0,0:00:08.35,0:00:08.91,L,,0,0,0,,SHAPE. {\c&H4FE1FF&\fscx112\fscy112}NO{\r} MEIO
+Dialogue: 0,0:00:08.91,0:00:09.15,L,,0,0,0,,SHAPE. NO {\c&H4FE1FF&\fscx112\fscy112}MEIO{\r}
+Dialogue: 0,0:00:09.15,0:00:09.27,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DO{\r} ROUBO, ROUBOU
+Dialogue: 0,0:00:09.27,0:00:10.63,L,,0,0,0,,DO {\c&H4FE1FF&\fscx112\fscy112}ROUBO,{\r} ROUBOU
+Dialogue: 0,0:00:10.63,0:00:11.05,L,,0,0,0,,DO ROUBO, {\c&H4FE1FF&\fscx112\fscy112}ROUBOU{\r}
+Dialogue: 0,0:00:11.05,0:00:11.17,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}UMA{\r} BARRA DE
+Dialogue: 0,0:00:11.17,0:00:11.53,L,,0,0,0,,UMA {\c&H4FE1FF&\fscx112\fscy112}BARRA{\r} DE
+Dialogue: 0,0:00:11.53,0:00:11.61,L,,0,0,0,,UMA BARRA {\c&H4FE1FF&\fscx112\fscy112}DE{\r}
+Dialogue: 0,0:00:11.61,0:00:13.07,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}PROTEÍNA.{\r} COMI UMA
+Dialogue: 0,0:00:13.07,0:00:13.43,L,,0,0,0,,PROTEÍNA. {\c&H4FE1FF&\fscx112\fscy112}COMI{\r} UMA
+Dialogue: 0,0:00:13.43,0:00:13.51,L,,0,0,0,,PROTEÍNA. COMI {\c&H4FE1FF&\fscx112\fscy112}UMA{\r}
+Dialogue: 0,0:00:13.51,0:00:13.83,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}BARRA{\r} DE PROTEÍNA,
+Dialogue: 0,0:00:13.83,0:00:13.89,L,,0,0,0,,BARRA {\c&H4FE1FF&\fscx112\fscy112}DE{\r} PROTEÍNA,
+Dialogue: 0,0:00:13.89,0:00:14.33,L,,0,0,0,,BARRA DE {\c&H4FE1FF&\fscx112\fscy112}PROTEÍNA,{\r}
+Dialogue: 0,0:00:14.43,0:00:14.55,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NINGUÉM{\r} É DE
+Dialogue: 0,0:00:14.55,0:00:14.75,L,,0,0,0,,NINGUÉM {\c&H4FE1FF&\fscx112\fscy112}É{\r} DE
+Dialogue: 0,0:00:14.75,0:00:14.80,L,,0,0,0,,NINGUÉM É {\c&H4FE1FF&\fscx112\fscy112}DE{\r}
+Dialogue: 0,0:00:14.75,0:00:16.03,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}FERRO.{\r} NOSSA, TEM
+Dialogue: 0,0:00:16.03,0:00:16.63,L,,0,0,0,,FERRO. {\c&H4FE1FF&\fscx112\fscy112}NOSSA,{\r} TEM
+Dialogue: 0,0:00:16.63,0:00:16.68,L,,0,0,0,,FERRO. NOSSA, {\c&H4FE1FF&\fscx112\fscy112}TEM{\r}
+Dialogue: 0,0:00:16.67,0:00:16.95,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DINHEIRO{\r} AQUI, HEIN?
+Dialogue: 0,0:00:16.95,0:00:17.45,L,,0,0,0,,DINHEIRO {\c&H4FE1FF&\fscx112\fscy112}AQUI,{\r} HEIN?
+Dialogue: 0,0:00:17.45,0:00:17.50,L,,0,0,0,,DINHEIRO AQUI, {\c&H4FE1FF&\fscx112\fscy112}HEIN?{\r}
+Dialogue: 0,0:00:19.17,0:00:19.65,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}Ó,{\r} TIAZINHA TÁ
+Dialogue: 0,0:00:19.65,0:00:20.11,L,,0,0,0,,Ó, {\c&H4FE1FF&\fscx112\fscy112}TIAZINHA{\r} TÁ
+Dialogue: 0,0:00:20.11,0:00:20.27,L,,0,0,0,,Ó, TIAZINHA {\c&H4FE1FF&\fscx112\fscy112}TÁ{\r}
+Dialogue: 0,0:00:20.27,0:00:20.81,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}AMASSANDO{\r} AQUI, TÁ
+Dialogue: 0,0:00:20.81,0:00:21.11,L,,0,0,0,,AMASSANDO {\c&H4FE1FF&\fscx112\fscy112}AQUI,{\r} TÁ
+Dialogue: 0,0:00:21.11,0:00:21.17,L,,0,0,0,,AMASSANDO AQUI, {\c&H4FE1FF&\fscx112\fscy112}TÁ{\r}
+Dialogue: 0,0:00:21.17,0:00:21.47,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}GANHANDO{\r} BEM NESSA
+Dialogue: 0,0:00:21.47,0:00:21.67,L,,0,0,0,,GANHANDO {\c&H4FE1FF&\fscx112\fscy112}BEM{\r} NESSA
+Dialogue: 0,0:00:21.67,0:00:21.85,L,,0,0,0,,GANHANDO BEM {\c&H4FE1FF&\fscx112\fscy112}NESSA{\r}
+Dialogue: 0,0:00:21.85,0:00:22.73,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}LOJINHA.{\r} FECHA A
+Dialogue: 0,0:00:22.73,0:00:23.01,L,,0,0,0,,LOJINHA. {\c&H4FE1FF&\fscx112\fscy112}FECHA{\r} A
+Dialogue: 0,0:00:23.01,0:00:23.17,L,,0,0,0,,LOJINHA. FECHA {\c&H4FE1FF&\fscx112\fscy112}A{\r}
+Dialogue: 0,0:00:23.17,0:00:23.41,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}PORTA{\r} AÍ PRA
+Dialogue: 0,0:00:23.41,0:00:23.53,L,,0,0,0,,PORTA {\c&H4FE1FF&\fscx112\fscy112}AÍ{\r} PRA
+Dialogue: 0,0:00:23.53,0:00:23.61,L,,0,0,0,,PORTA AÍ {\c&H4FE1FF&\fscx112\fscy112}PRA{\r}
+Dialogue: 0,0:00:23.61,0:00:23.81,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NINGUÉM{\r} ME VER.
+Dialogue: 0,0:00:23.81,0:00:24.03,L,,0,0,0,,NINGUÉM {\c&H4FE1FF&\fscx112\fscy112}ME{\r} VER.
+Dialogue: 0,0:00:24.03,0:00:24.29,L,,0,0,0,,NINGUÉM ME {\c&H4FE1FF&\fscx112\fscy112}VER.{\r}
