@@ -300,3 +300,4 @@
 - 2026-12-09 19:12 (Brasília) | 19h | carrossel (5 slides, IA ultrarrealista) | SOM — "Surround: 60 cm acima do ouvido." (carrossel_1–5.jpg) | media id 18066590798569124
 - 2026-12-09 19:12 (Brasília) | 19h | story do carrossel | story_carrossel.jpg | media id 18091209263533458
 - 2026-12-09 19:12 (Brasília) — EMERGÊNCIA Reel 19h: plano de 09/12 sem Reel. Emergência avaliada e NÃO aplicável (mesma conclusão de 06–09/12 12h): os MOVE Explica prontos (animacoes/explica_*, anuncios/) saíram nos últimos 30 dias (o mais antigo, impedância 3D, em 13/11) ou só têm versão com voz sintética (proibida no README); João pediu em 06/12 para parar os Reels atuais. Reels do padrão novo seguem na fila de 10/12 e 11/12 12h. João avisado.
+- 2026-12-09 21h05 (rodada 21h) — story 15h (story_15h_1.jpg, REDE/Wi-Fi) media 17884379775553492; story 21h (story_21h_1.jpg, som no terraço) media 18128784226983017.
