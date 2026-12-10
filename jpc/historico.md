@@ -336,3 +336,4 @@
 | 2026-12-10 | 12h (12h12) | story do feed | story_feed.jpg | — | 18000104193115766 |
 | 2026-12-10 | 12h (12h13) | Reel JPC Ensina | ens015 taxa de atualização do monitor (capa capa.jpg) | survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18107358461384822 |
 | 2026-12-10 | 12h (12h13) | story do Reel | reel.mp4 | — | 18134272820490600 |
+| 2026-12-10 | 15h (15h58) | Reel corte GTA 6 | Paulinho: assalto à loja, Lucia para pra comer barra de proteína ("meteu o shape no meio do roubo... ninguém é de ferro"), tiazinha faturando bem (ivjSsjiHbZA 0:07:15–0:07:45, 3 pedaços) | capa 2026-12-10_15h_paulinho_barra_proteina.jpg; ego_chall_blue_deer.mp3 | 17923667790496488 (story 17970109988982945) |
