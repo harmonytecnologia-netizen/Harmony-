@@ -332,3 +332,7 @@
 | 2026-12-10 | 07h | produção diária | Fila 10–13/12 completa. 10–12/12 já tinham Reel 12h JPC Ensina com capa (hoje ens015 'taxa de atualização do monitor'). 13/12 criado: feed g6f025 'Processador conta' (estimativa marcada), carrossel g6c023 'SSD cheio deixa o jogo travando', stories g6s120–124, Reel ens018 'conferir cabos dentro do PC' (5 passos, 32,2 s, capa 'CONFERE OS CABOS'; bad_news_steve_kane.mp3; desliga/tira da tomada/toca no metal). Banco: +6 JPC Ensina (ens025–030: SmartScreen, desinstalar apps, bipes, ventoinhas, Gráficos > Alto desempenho, PC não liga; caminhos conferidos), +8 feed, +20 stories. GTA 6: sem versão PC/requisito oficial (só rumor 1º tri/2027 e takedown de ports piratas), conferido. Obs.: piper-tts precisou de pip install de novo | — | — |
 | 2026-12-10 | 09h11 | story próprio | g6s105 | — | 18137196529761350 |
 | 2026-12-10 | 09h11 | story próprio | g6s106 | — | 18106540298356821 |
+| 2026-12-10 | 12h (12h12) | feed imagem | g6f027 feed.jpg (fonte: a peça que mais importa) | — | 18418988731086741 |
+| 2026-12-10 | 12h (12h12) | story do feed | story_feed.jpg | — | 18000104193115766 |
+| 2026-12-10 | 12h (12h13) | Reel JPC Ensina | ens015 taxa de atualização do monitor (capa capa.jpg) | survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18107358461384822 |
+| 2026-12-10 | 12h (12h13) | story do Reel | reel.mp4 | — | 18134272820490600 |
