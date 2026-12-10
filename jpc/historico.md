@@ -324,3 +324,6 @@
 | 2026-12-09 | 12h | story do Reel | reel.mp4 | — | 18136886612499113 |
 | 2026-12-09 | 19h (19h12) | carrossel | g6c020 car_01–07.jpg 'Config gráfica: o que baixar primeiro' | — | 17981855553131055 |
 | 2026-12-09 | 19h | story do carrossel | story_car.jpg | — | 18147357298636485 |
+| 2026-12-09 | 15h (rodada 21h08) | story próprio | g6s102 story_3.jpg | — | 18123067904602824 |
+| 2026-12-09 | 21h (21h09) | story próprio | g6s103 story_4.jpg | — | 18114317132250856 |
+| 2026-12-09 | 21h (21h09) | story próprio | g6s104 story_5.jpg | — | 18204308383380209 |
