@@ -327,3 +327,4 @@
 | 2026-12-09 | 15h (rodada 21h08) | story próprio | g6s102 story_3.jpg | — | 18123067904602824 |
 | 2026-12-09 | 21h (21h09) | story próprio | g6s103 story_4.jpg | — | 18114317132250856 |
 | 2026-12-09 | 21h (21h09) | story próprio | g6s104 story_5.jpg | — | 18204308383380209 |
+| 2026-12-09 | 21h56 | conferência diária | Pelo historico.md (quarta): 1 feed 12h g6f023 + 1 carrossel 19h g6c020 + Reel JPC Ensina ens014; 8 stories (5 próprios g6s100–104, sendo o das 15h publicado às 21h08; + story do feed, Reel e carrossel). Meta OK. NÃO deu para conferir no Windsor: leituras continuam pausadas (plano Free com 4 contas conectadas, limite 1); João avisado de novo. Fila 10–12/12 completa (09h, 12h, 15h, 19h, 21h), 54 links raw 200 | — | — |
