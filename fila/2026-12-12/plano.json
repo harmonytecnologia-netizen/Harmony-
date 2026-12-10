@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-12",
+ "obs": "Produção diária 10/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d12_*; prompts_chatgpt/2026-12-10_lote.json; script planob/dia_1212_ia.py). 09h SOM café; feed/15h AUTOMAÇÃO luz que acompanha o dia; carrossel SOM subwoofer \"3 erros que matam o grave\"; 21h adega. Sem Reel (regra 4–5 Reels/semana do README; semana 07–13/12 com Reels em 10, 11 e 13/12).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "A luz muda com o dia. ☀️🌙\n\nIluminação automatizada que acompanha o relógio: de manhã, luz branca e suave para acordar a casa; no fim da tarde, ela esquenta sozinha; à noite, fica baixa e âmbar para descansar. Sem ninguém mexer em interruptor — tudo pensado no projeto, com fita de LED na sanca e módulos no quadro.\n\nNa sua casa: luz quente ou branca? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Iluminacao #AutomacaoResidencial #CasaInteligente #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "3 erros que matam o grave. 🔊\n\nSubwoofer bom no lugar errado vira grave embolado (ou some):\n\n1. Canto sem teste: o canto reforça o grave, mas pode deixar tudo \"embolado\". Teste 2 ou 3 posições ouvindo do sofá.\n2. Preso no móvel: sub fechado atrás de porta vibra e abafa. Nicho aberto, com folga de ar.\n3. Sem ajuste: corte perto de 80 Hz e fase conferida no receiver fazem o grave \"colar\" nas caixas.\n\nSalve para conferir na sua sala. Qual desses acontece aí? Comenta 1, 2 ou 3 👇\n\nAmbiente conceito.\n\n#Subwoofer #HomeTheater #CinemaEmCasa #SomAmbiente #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}

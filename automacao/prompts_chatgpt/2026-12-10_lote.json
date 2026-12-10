@@ -1,0 +1,31 @@
+{
+ "base": "Crie uma imagem fotográfica ULTRARREALISTA, formato vertical 2:3, como foto de revista de arquitetura de alto padrão (Architectural Digest), câmera full frame, lente 50mm macro/35mm, profundidade de campo rasa, luz quente e baixa com recorte suave, contraste cinematográfico, materiais nobres com textura real. Tudo limpo, impecável, sem sujeira, sem entulho, sem fios soltos, sem ferramentas largadas. Sem pessoas de rosto, sem textos, sem letras, sem logotipos e sem marcas visíveis. CENA: ",
+ "img": {
+  "d12_st09": "cozinha gourmet de alto padrão num sábado de manhã, ilha de mármore claro com xícara de café e croissant, luz natural suave entrando pela janela, forro de gesso com uma caixa de som redonda de embutir discreta acima da ilha, plantas, sem pessoas.",
+  "d12_feed": "corredor de apartamento de alto padrão com iluminação em sanca de LED que muda de tom: luz branca neutra suave, parede de madeira clara, piso de porcelanato grande, tudo limpo e minimalista, sensação de manhã, sem pessoas.",
+  "d12_st15": "living de alto padrão ao entardecer com iluminação quente âmbar de sanca e pendentes, sofá de linho, mesa de centro de pedra, contraste aconchegante, sem pessoas.",
+  "d12_st21": "adega climatizada de alto padrão em casa, parede de vidro com garrafas de vinho deitadas iluminadas por LED quente, mesa de degustação de madeira com duas taças, luz baixa e sofisticada, sem pessoas.",
+  "d12_c1": "sala de home theater de alto padrão escura, subwoofer preto de gabinete de madeira encostado num canto da sala, ondas de luz âmbar suave no chão, tela grande desfocada ao fundo, atmosfera dramática de cinema, sem pessoas, sem marcas.",
+  "d12_c2": "close de um subwoofer de gabinete preto fosco sozinho no chão de madeira de uma sala de cinema em casa, luz lateral quente desenhando o gabinete, profundidade de campo rasa, sem marcas.",
+  "d12_c3": "móvel de marcenaria nogueira sob uma TV grande, com um nicho aberto e ventilado onde um subwoofer preto está encaixado com espaço livre ao redor, luz quente, sem marcas, sem pessoas.",
+  "d12_c4": "close das costas de um receiver de home theater preto num rack de marcenaria, cabos de áudio organizados com pontas douradas, luz quente lateral, tudo impecável, sem marcas, sem textos legíveis.",
+  "d12_c5": "sala de cinema em casa de alto padrão com poltronas reclináveis de couro, luz baixa de degrau em LED, tela grande acesa com imagem desfocada abstrata, subwoofer discreto na frente, clima de sessão começando, sem pessoas.",
+  "d13_st09": "jardim de casa de alto padrão no domingo de manhã, aspersores de irrigação automática embutidos no gramado borrifando água fina com a luz do sol formando brilho, plantas tropicais bem cuidadas, deck de madeira, sem pessoas.",
+  "d13_feed": "escada de casa de alto padrão à noite com degraus de madeira flutuantes e LED embutido em cada degrau acendendo em sequência, parede de concreto aparente, luz quente baixa, sem pessoas.",
+  "d13_st15": "fachada de casa de alto padrão à noite vista da rua, algumas janelas com luz quente acesa em cômodos diferentes, jardim iluminado, portão fechado, sensação de casa habitada, sem pessoas.",
+  "d13_st21": "sala de estar de alto padrão à noite com lareira moderna a gás acesa em parede de pedra escura, poltronas de couro, manta, taça de vinho, luz baixa e quente, sem pessoas.",
+  "d13_c1": "sala técnica de casa de alto padrão com rack de rede fechado de vidro fumê, cabos de rede organizados em feixes perfeitos e coloridos, LEDs verdes acesos, luz fria suave, tudo impecável, sem marcas.",
+  "d13_c2": "living de alto padrão à noite com TV grande na parede de mármore mostrando uma tela de carregamento circular desfocada, sofá em primeiro plano, controle remoto na mesa, luz baixa, sem pessoas, sem marcas, sem textos.",
+  "d13_c3": "câmera de segurança branca discreta instalada no beiral de uma casa de alto padrão ao anoitecer, close com profundidade de campo rasa, parede de madeira ripada, jardim desfocado ao fundo, sem marcas.",
+  "d13_c4": "forro de gesso branco de um living de alto padrão com um access point de Wi-Fi redondo e branco, discreto, instalado no centro do forro, luz quente indireta de sanca, vista de baixo para cima, sem marcas.",
+  "d13_c5": "close de um rack de rede de alto padrão com patch panel organizado, cabos curtos de cores iguais, nobreak compacto na base com LED verde, luz suave, impecável, sem marcas, sem textos legíveis.",
+  "r13_antes": "porta de entrada pivotante de madeira nogueira de uma casa de alto padrão, vista de frente em close médio, com uma fechadura comum de chave e um molho de chaves pendurado no miolo, hall com piso de pedra, luz quente de fim de tarde, sem pessoas.",
+  "r13_cabe": "close de uma mão sem rosto aparecendo procurando a chave certa num molho cheio de chaves diante de uma porta de madeira, luz quente, profundidade de campo rasa, sem rosto.",
+  "r13_dedo": "close de um dedo tocando o leitor biométrico de uma fechadura digital preta fosca embutida numa porta pivotante de madeira nogueira, pequeno anel de luz verde acendendo no leitor, profundidade de campo rasa, sem rosto, sem marcas, sem textos.",
+  "r13_teclado": "close de teclado numérico touch iluminado em branco de uma fechadura digital preta elegante numa porta de madeira à noite, números acesos suaves, profundidade de campo rasa, sem marcas.",
+  "r13_final": "porta pivotante de madeira nogueira de casa de alto padrão se abrindo para um hall interno iluminado com luz quente, vista de dentro, sensação de chegada acolhedora, sem pessoas."
+ },
+ "edicao": {
+  "r13_depois": "Edite a imagem: mantenha EXATAMENTE o mesmo enquadramento, porta, luz e hall; troque só a fechadura comum e o molho de chaves por uma fechadura digital preta fosca, slim, embutida, com teclado touch e leitor de digital com um pequeno anel de luz verde aceso. Sem textos, sem marcas."
+ }
+}
