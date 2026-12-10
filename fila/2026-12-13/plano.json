@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-13",
+ "obs": "Produção diária 10/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d13_*, r13_*; prompts_chatgpt/2026-12-10_lote.json; script planob/dia_1312_ia.py). 09h irrigação; feed AUTOMAÇÃO LED da escada; 15h SEGURANÇA casa habitada; carrossel REDE \"3 sinais\"; 21h lareira. 12h REEL padrão 06/12 SEGURANÇA fechadura digital (animacoes/reel_fechadura/montar.py: closes ChatGPT, antes→depois da MESMA porta gerado como edição, sem voz, sem efeitos, música Bad Boy — Foxx, Cory Barker, 13 s, −14,1 LUFS). 3º Reel da semana 07–13/12.",
+ "musica_reel": "12h: Bad Boy — Foxx, Cory Barker (YouTube Audio Library, R&B & Soul / Dramatic; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "A luz te acompanha na escada. ✨\n\nLED embutido em cada degrau com sensor de presença: de madrugada, a escada acende sozinha, degrau por degrau, só quando alguém passa — e apaga depois. Segurança para descer no escuro e um efeito lindo na arquitetura. O canal do LED e o cabo são pensados antes do acabamento.\n\nSua escada já tem luz no degrau? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Iluminacao #AutomacaoResidencial #CasaInteligente #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 5200,
+   "legenda": "Quantas chaves você carrega? 🔑\n\nNa mesma porta: antes, fechadura comum e molho de chaves (perdeu, alguém copiou, ficou do lado de fora). Depois, fechadura digital embutida: abre na digital, na senha ou no app, e a diarista ganha uma senha que só funciona no horário dela. Tudo registrado no celular.\n\nSalve para conferir na sua obra.\nComenta: chave ou digital?\n\nAmbiente conceito.\n\n#FechaduraDigital #SegurancaResidencial #CasaInteligente #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "3 sinais de que a rede da sua casa não aguenta. 📶\n\nQuase nunca é a internet — é a rede dentro de casa:\n\n1. O filme trava no meio: TV no Wi-Fi longe do roteador. TV boa merece cabo de rede.\n2. A câmera some do celular: sem sinal firme, ela não grava quando mais precisa.\n3. O Wi-Fi cai na varanda e na suíte: access point no forro, ligado por cabo, cobre a casa toda.\n\nA solução: rack organizado, switch e nobreak no lugar certo.\n\nQual desses acontece aí? Comenta 1, 2 ou 3 👇 Salve e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#RedeCabeada #WiFi #CasaInteligente #AutomacaoResidencial #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
