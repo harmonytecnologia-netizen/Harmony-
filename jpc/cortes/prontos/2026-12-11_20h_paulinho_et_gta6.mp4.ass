@@ -1,0 +1,116 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Anton,86,&H00FFFFFF,&H00FFFFFF,&H000F0407,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.21,0:00:00.75,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}POSSO{\r} FALAR UMA
+Dialogue: 0,0:00:00.75,0:00:00.91,L,,0,0,0,,POSSO {\c&H4FE1FF&\fscx112\fscy112}FALAR{\r} UMA
+Dialogue: 0,0:00:00.91,0:00:01.11,L,,0,0,0,,POSSO FALAR {\c&H4FE1FF&\fscx112\fscy112}UMA{\r}
+Dialogue: 0,0:00:01.11,0:00:01.87,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}LOUCURA{\r} TOTALMENTE DO
+Dialogue: 0,0:00:01.87,0:00:02.63,L,,0,0,0,,LOUCURA {\c&H4FE1FF&\fscx112\fscy112}TOTALMENTE{\r} DO
+Dialogue: 0,0:00:02.63,0:00:03.05,L,,0,0,0,,LOUCURA TOTALMENTE {\c&H4FE1FF&\fscx112\fscy112}DO{\r}
+Dialogue: 0,0:00:03.05,0:00:03.27,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NADA{\r} QUE VEM
+Dialogue: 0,0:00:03.27,0:00:03.41,L,,0,0,0,,NADA {\c&H4FE1FF&\fscx112\fscy112}QUE{\r} VEM
+Dialogue: 0,0:00:03.41,0:00:03.51,L,,0,0,0,,NADA QUE {\c&H4FE1FF&\fscx112\fscy112}VEM{\r}
+Dialogue: 0,0:00:03.51,0:00:03.63,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NA{\r} MINHA CABEÇA?
+Dialogue: 0,0:00:03.63,0:00:03.73,L,,0,0,0,,NA {\c&H4FE1FF&\fscx112\fscy112}MINHA{\r} CABEÇA?
+Dialogue: 0,0:00:03.73,0:00:04.07,L,,0,0,0,,NA MINHA {\c&H4FE1FF&\fscx112\fscy112}CABEÇA?{\r}
+Dialogue: 0,0:00:05.03,0:00:05.63,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SE{\r} EXISTIR VIDA
+Dialogue: 0,0:00:05.63,0:00:06.23,L,,0,0,0,,SE {\c&H4FE1FF&\fscx112\fscy112}EXISTIR{\r} VIDA
+Dialogue: 0,0:00:06.23,0:00:06.69,L,,0,0,0,,SE EXISTIR {\c&H4FE1FF&\fscx112\fscy112}VIDA{\r}
+Dialogue: 0,0:00:06.69,0:00:07.03,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}FORA{\r} DO PLANETA
+Dialogue: 0,0:00:07.03,0:00:07.33,L,,0,0,0,,FORA {\c&H4FE1FF&\fscx112\fscy112}DO{\r} PLANETA
+Dialogue: 0,0:00:07.33,0:00:07.63,L,,0,0,0,,FORA DO {\c&H4FE1FF&\fscx112\fscy112}PLANETA{\r}
+Dialogue: 0,0:00:07.63,0:00:08.11,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}TERRA{\r} EXISTIR EXTRATERRESTRE,
+Dialogue: 0,0:00:08.11,0:00:08.57,L,,0,0,0,,TERRA {\c&H4FE1FF&\fscx112\fscy112}EXISTIR{\r} EXTRATERRESTRE,
+Dialogue: 0,0:00:08.57,0:00:10.07,L,,0,0,0,,TERRA EXISTIR {\c&H4FE1FF&\fscx112\fscy112}EXTRATERRESTRE,{\r}
+Dialogue: 0,0:00:11.13,0:00:11.31,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SE{\r} ELES QUISESSEM,
+Dialogue: 0,0:00:11.31,0:00:11.43,L,,0,0,0,,SE {\c&H4FE1FF&\fscx112\fscy112}ELES{\r} QUISESSEM,
+Dialogue: 0,0:00:11.43,0:00:12.15,L,,0,0,0,,SE ELES {\c&H4FE1FF&\fscx112\fscy112}QUISESSEM,{\r}
+Dialogue: 0,0:00:12.45,0:00:12.53,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DE{\r} ALGUMA FORMA,
+Dialogue: 0,0:00:12.53,0:00:12.69,L,,0,0,0,,DE {\c&H4FE1FF&\fscx112\fscy112}ALGUMA{\r} FORMA,
+Dialogue: 0,0:00:12.69,0:00:12.99,L,,0,0,0,,DE ALGUMA {\c&H4FE1FF&\fscx112\fscy112}FORMA,{\r}
+Dialogue: 0,0:00:13.07,0:00:13.21,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}PASSAR{\r} UM RECADO,
+Dialogue: 0,0:00:13.21,0:00:13.37,L,,0,0,0,,PASSAR {\c&H4FE1FF&\fscx112\fscy112}UM{\r} RECADO,
+Dialogue: 0,0:00:13.37,0:00:13.87,L,,0,0,0,,PASSAR UM {\c&H4FE1FF&\fscx112\fscy112}RECADO,{\r}
+Dialogue: 0,0:00:13.97,0:00:14.17,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ENTRAR{\r} EM CONTATO,
+Dialogue: 0,0:00:14.17,0:00:14.31,L,,0,0,0,,ENTRAR {\c&H4FE1FF&\fscx112\fscy112}EM{\r} CONTATO,
+Dialogue: 0,0:00:14.31,0:00:14.93,L,,0,0,0,,ENTRAR EM {\c&H4FE1FF&\fscx112\fscy112}CONTATO,{\r}
+Dialogue: 0,0:00:15.43,0:00:15.67,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ELES{\r} ENTRARIAM EM
+Dialogue: 0,0:00:15.67,0:00:16.15,L,,0,0,0,,ELES {\c&H4FE1FF&\fscx112\fscy112}ENTRARIAM{\r} EM
+Dialogue: 0,0:00:16.15,0:00:16.25,L,,0,0,0,,ELES ENTRARIAM {\c&H4FE1FF&\fscx112\fscy112}EM{\r}
+Dialogue: 0,0:00:16.25,0:00:16.67,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}CONTATO{\r} COM A
+Dialogue: 0,0:00:16.67,0:00:16.79,L,,0,0,0,,CONTATO {\c&H4FE1FF&\fscx112\fscy112}COM{\r} A
+Dialogue: 0,0:00:16.79,0:00:16.84,L,,0,0,0,,CONTATO COM {\c&H4FE1FF&\fscx112\fscy112}A{\r}
+Dialogue: 0,0:00:16.81,0:00:17.15,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ROCKSTAR{\r} GAMES, O
+Dialogue: 0,0:00:17.15,0:00:18.65,L,,0,0,0,,ROCKSTAR {\c&H4FE1FF&\fscx112\fscy112}GAMES,{\r} O
+Dialogue: 0,0:00:18.95,0:00:19.25,L,,0,0,0,,ROCKSTAR GAMES, {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:19.25,0:00:19.45,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}MAIOR{\r} PRODUTO DE
+Dialogue: 0,0:00:19.45,0:00:19.83,L,,0,0,0,,MAIOR {\c&H4FE1FF&\fscx112\fscy112}PRODUTO{\r} DE
+Dialogue: 0,0:00:19.83,0:00:20.09,L,,0,0,0,,MAIOR PRODUTO {\c&H4FE1FF&\fscx112\fscy112}DE{\r}
+Dialogue: 0,0:00:20.09,0:00:20.71,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ENTRETENIMENTO{\r} DO MUNDO
+Dialogue: 0,0:00:20.71,0:00:21.01,L,,0,0,0,,ENTRETENIMENTO {\c&H4FE1FF&\fscx112\fscy112}DO{\r} MUNDO
+Dialogue: 0,0:00:21.01,0:00:21.25,L,,0,0,0,,ENTRETENIMENTO DO {\c&H4FE1FF&\fscx112\fscy112}MUNDO{\r}
+Dialogue: 0,0:00:21.25,0:00:21.47,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}COM{\r} BILHÕES DE
+Dialogue: 0,0:00:21.47,0:00:21.99,L,,0,0,0,,COM {\c&H4FE1FF&\fscx112\fscy112}BILHÕES{\r} DE
+Dialogue: 0,0:00:21.99,0:00:22.15,L,,0,0,0,,COM BILHÕES {\c&H4FE1FF&\fscx112\fscy112}DE{\r}
+Dialogue: 0,0:00:22.15,0:00:22.45,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}PESSOAS{\r} SABENDO, SE
+Dialogue: 0,0:00:22.45,0:00:23.69,L,,0,0,0,,PESSOAS {\c&H4FE1FF&\fscx112\fscy112}SABENDO,{\r} SE
+Dialogue: 0,0:00:23.69,0:00:23.83,L,,0,0,0,,PESSOAS SABENDO, {\c&H4FE1FF&\fscx112\fscy112}SE{\r}
+Dialogue: 0,0:00:23.83,0:00:23.97,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ELES{\r} QUISESSEM ENTRAR
+Dialogue: 0,0:00:23.97,0:00:24.41,L,,0,0,0,,ELES {\c&H4FE1FF&\fscx112\fscy112}QUISESSEM{\r} ENTRAR
+Dialogue: 0,0:00:24.41,0:00:24.65,L,,0,0,0,,ELES QUISESSEM {\c&H4FE1FF&\fscx112\fscy112}ENTRAR{\r}
+Dialogue: 0,0:00:24.65,0:00:24.75,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}EM{\r} CONTATO, O
+Dialogue: 0,0:00:24.75,0:00:26.09,L,,0,0,0,,EM {\c&H4FE1FF&\fscx112\fscy112}CONTATO,{\r} O
+Dialogue: 0,0:00:26.09,0:00:26.27,L,,0,0,0,,EM CONTATO, {\c&H4FE1FF&\fscx112\fscy112}O{\r}
+Dialogue: 0,0:00:26.27,0:00:26.49,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}MELHOR{\r} MEIO DE
+Dialogue: 0,0:00:26.49,0:00:26.75,L,,0,0,0,,MELHOR {\c&H4FE1FF&\fscx112\fscy112}MEIO{\r} DE
+Dialogue: 0,0:00:26.75,0:00:26.85,L,,0,0,0,,MELHOR MEIO {\c&H4FE1FF&\fscx112\fscy112}DE{\r}
+Dialogue: 0,0:00:26.85,0:00:27.31,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}COMUNICAÇÃO{\r} DO MUNDO
+Dialogue: 0,0:00:27.31,0:00:27.61,L,,0,0,0,,COMUNICAÇÃO {\c&H4FE1FF&\fscx112\fscy112}DO{\r} MUNDO
+Dialogue: 0,0:00:27.61,0:00:27.91,L,,0,0,0,,COMUNICAÇÃO DO {\c&H4FE1FF&\fscx112\fscy112}MUNDO{\r}
+Dialogue: 0,0:00:27.91,0:00:28.21,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}HOJE{\r} EM DIA
+Dialogue: 0,0:00:28.21,0:00:28.31,L,,0,0,0,,HOJE {\c&H4FE1FF&\fscx112\fscy112}EM{\r} DIA
+Dialogue: 0,0:00:28.31,0:00:28.45,L,,0,0,0,,HOJE EM {\c&H4FE1FF&\fscx112\fscy112}DIA{\r}
+Dialogue: 0,0:00:28.45,0:00:28.63,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}SERIA{\r} O GTA
+Dialogue: 0,0:00:28.63,0:00:28.79,L,,0,0,0,,SERIA {\c&H4FE1FF&\fscx112\fscy112}O{\r} GTA
+Dialogue: 0,0:00:28.79,0:00:28.93,L,,0,0,0,,SERIA O {\c&H4FE1FF&\fscx112\fscy112}GTA{\r}
+Dialogue: 0,0:00:28.93,0:00:29.45,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}6,{\r} TEM OUTRA
+Dialogue: 0,0:00:29.45,0:00:29.61,L,,0,0,0,,6, {\c&H4FE1FF&\fscx112\fscy112}TEM{\r} OUTRA
+Dialogue: 0,0:00:29.61,0:00:29.81,L,,0,0,0,,6, TEM {\c&H4FE1FF&\fscx112\fscy112}OUTRA{\r}
+Dialogue: 0,0:00:29.81,0:00:30.43,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}COISA?{\r} SISTEMA SOLAR,
+Dialogue: 0,0:00:30.43,0:00:30.83,L,,0,0,0,,COISA? {\c&H4FE1FF&\fscx112\fscy112}SISTEMA{\r} SOLAR,
+Dialogue: 0,0:00:30.83,0:00:31.29,L,,0,0,0,,COISA? SISTEMA {\c&H4FE1FF&\fscx112\fscy112}SOLAR,{\r}
+Dialogue: 0,0:00:32.79,0:00:33.55,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}AQUI{\r} A GENTE
+Dialogue: 0,0:00:33.55,0:00:33.63,L,,0,0,0,,AQUI {\c&H4FE1FF&\fscx112\fscy112}A{\r} GENTE
+Dialogue: 0,0:00:33.63,0:00:33.75,L,,0,0,0,,AQUI A {\c&H4FE1FF&\fscx112\fscy112}GENTE{\r}
+Dialogue: 0,0:00:33.75,0:00:33.93,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}TEM{\r} O SOL,
+Dialogue: 0,0:00:33.93,0:00:34.01,L,,0,0,0,,TEM {\c&H4FE1FF&\fscx112\fscy112}O{\r} SOL,
+Dialogue: 0,0:00:34.01,0:00:34.39,L,,0,0,0,,TEM O {\c&H4FE1FF&\fscx112\fscy112}SOL,{\r}
+Dialogue: 0,0:00:35.05,0:00:36.03,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DÁ{\r} PRA INTERAGIR,
+Dialogue: 0,0:00:36.03,0:00:36.15,L,,0,0,0,,DÁ {\c&H4FE1FF&\fscx112\fscy112}PRA{\r} INTERAGIR,
+Dialogue: 0,0:00:36.15,0:00:36.83,L,,0,0,0,,DÁ PRA {\c&H4FE1FF&\fscx112\fscy112}INTERAGIR,{\r}
+Dialogue: 0,0:00:39.64,0:00:40.18,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}NÃO{\r} VOU ARRISCAR
+Dialogue: 0,0:00:40.18,0:00:40.32,L,,0,0,0,,NÃO {\c&H4FE1FF&\fscx112\fscy112}VOU{\r} ARRISCAR
+Dialogue: 0,0:00:40.32,0:00:40.64,L,,0,0,0,,NÃO VOU {\c&H4FE1FF&\fscx112\fscy112}ARRISCAR{\r}
+Dialogue: 0,0:00:40.64,0:00:40.84,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}FALAR{\r} O NOME
+Dialogue: 0,0:00:40.84,0:00:40.98,L,,0,0,0,,FALAR {\c&H4FE1FF&\fscx112\fscy112}O{\r} NOME
+Dialogue: 0,0:00:40.98,0:00:41.08,L,,0,0,0,,FALAR O {\c&H4FE1FF&\fscx112\fscy112}NOME{\r}
+Dialogue: 0,0:00:41.08,0:00:41.24,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}DOS{\r} PLANETAS NÃO
+Dialogue: 0,0:00:41.24,0:00:41.68,L,,0,0,0,,DOS {\c&H4FE1FF&\fscx112\fscy112}PLANETAS{\r} NÃO
+Dialogue: 0,0:00:41.68,0:00:41.76,L,,0,0,0,,DOS PLANETAS {\c&H4FE1FF&\fscx112\fscy112}NÃO{\r}
+Dialogue: 0,0:00:41.76,0:00:41.88,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}QUE{\r} EU VOU
+Dialogue: 0,0:00:41.88,0:00:41.93,L,,0,0,0,,QUE {\c&H4FE1FF&\fscx112\fscy112}EU{\r} VOU
+Dialogue: 0,0:00:41.92,0:00:42.00,L,,0,0,0,,QUE EU {\c&H4FE1FF&\fscx112\fscy112}VOU{\r}
+Dialogue: 0,0:00:42.00,0:00:42.82,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}ERRAR.{\r} OLHA, ELES
+Dialogue: 0,0:00:42.82,0:00:43.32,L,,0,0,0,,ERRAR. {\c&H4FE1FF&\fscx112\fscy112}OLHA,{\r} ELES
+Dialogue: 0,0:00:43.32,0:00:43.50,L,,0,0,0,,ERRAR. OLHA, {\c&H4FE1FF&\fscx112\fscy112}ELES{\r}
+Dialogue: 0,0:00:43.50,0:00:44.32,L,,0,0,0,,{\c&H4FE1FF&\fscx112\fscy112}OBSERVAM{\r} A TERRA!
+Dialogue: 0,0:00:44.32,0:00:44.37,L,,0,0,0,,OBSERVAM {\c&H4FE1FF&\fscx112\fscy112}A{\r} TERRA!
+Dialogue: 0,0:00:44.32,0:00:44.72,L,,0,0,0,,OBSERVAM A {\c&H4FE1FF&\fscx112\fscy112}TERRA!{\r}
