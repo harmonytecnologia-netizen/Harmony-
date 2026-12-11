@@ -351,3 +351,5 @@
 | 2026-12-11 | 12h (12h14) | Reel JPC Ensina | ens016 proteção em tempo real e crack (capa capa.jpg) | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18187107439449304 |
 | 2026-12-11 | 12h (12h14) | story do Reel | reel.mp4 | — | 18085907819345288 |
 | 2026-12-11 | 15h (16h10) | Reel corte GTA 6 | Paulinho: polícia aborda o cara, revista a picape, 'achei', joga no chão; Lucia assiste e ouve 'Assuntos da polícia. Segue reto' (ivjSsjiHbZA 0:02:47–0:03:33, contínuo; legendas do jogo com palavrão borradas) | capa 2026-12-11_15h_paulinho_policia_abordagem.jpg; bad_news_steve_kane.mp3 | 18113122558943805 (story 18109079888199989) |
+| 2026-12-11 | 19h (19h10) | carrossel 7 slides | g6c022 'GTA 6: as atualizações até agora' | — | 18067260476637696 |
+| 2026-12-11 | 19h (19h10) | story do carrossel | story_car.jpg | — | 17933284362181718 |
