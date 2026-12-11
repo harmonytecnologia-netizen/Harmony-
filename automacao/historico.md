@@ -314,3 +314,5 @@
 - 2026-12-10 19:12 (Brasília) | 19h | carrossel (5 slides, IA ultrarrealista) | AUTOMAÇÃO cena "Cheguei" — "1 toque, a casa acorda." (carrossel_1–5.jpg) | media id 18147838786523851
 - 2026-12-10 19:12 (Brasília) | 19h | story do carrossel | story_carrossel.jpg | media id 18121724044789780
 - 2026-12-10 19:12 (Brasília) — EMERGÊNCIA Reel 19h: plano de 10/12 sem Reel às 19h (o Reel do dia, cena Cinema, saiu às 12h). Emergência avaliada e NÃO aplicável: todos os MOVE Explica 3D prontos (animacoes/explica_*, anuncios/) saíram entre 13/11 e 06/12 — dentro dos últimos 30 dias — e o README pausa MOVE Explica 3D sem voz até haver gravação do João. Próximo Reel na fila: 11/12 12h ("Onde estão as caixas de som?"). João avisado.
+- 2026-12-10 21:06 (Brasília) | 15h | story (SEGURANÇA) | story_15h_1.jpg | media id 17972878719200736
+- 2026-12-10 21:06 (Brasília) | 21h | story | story_21h_1.jpg | media id 18449850778183315
