@@ -16,3 +16,4 @@ comment_id | usuário | data | status | resposta planejada
 # 26/11/2026: nenhum comentário novo; os 5 acima seguem pendentes. reply_to_comment ainda falha (conta conectada com Facebook Login; precisa reconectar o Instagram no Windsor com Instagram Login). João avisado.
 # 08/12/2026: leitura de comentários bloqueada no Windsor — plano Free permite 1 conta e há 4 conectadas (instagram 3, tiktok 1). Precisa assinar o plano Basic ou desconectar 3 contas. Nenhum comentário lido/respondido. João avisado.
 # 09/12/2026: leitura de comentários continua bloqueada no Windsor — plano Free (1 conta) com 4 contas conectadas (instagram 3, tiktok 1). Assinar Basic ou desconectar 3 contas. Nenhum comentário lido/respondido. João avisado.
+# 11/12/2026: leitura de comentários continua bloqueada no Windsor — plano Free (1 conta) com 4 contas conectadas (instagram 3, tiktok 1). Assinar Basic ou desconectar 3 contas. Nenhum comentário lido/respondido. João avisado.
