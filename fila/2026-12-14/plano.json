@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-14",
+ "obs": "Produção diária 11/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d14_*, r14_*; prompts_chatgpt/2026-12-11_lote.json; script planob/dia_1412_ia.py). 09h REDE home office; feed SOM/CINEMA tela motorizada no forro; 15h enquete projetor × TV; carrossel AUTOMAÇÃO ar-condicionado pelo app; 21h enquete série ou música. 12h REEL padrão 06/12 REDE \"Seu Wi-Fi mora em cima do rack?\" (animacoes/reel_onde_wifi/montar.py: closes ChatGPT, antes→depois da MESMA sala gerado como edição, sem voz, sem efeitos, música Digital Sunlight — half.cool com o drop na virada (MUS_START=52.6), 13 s, −13,5 LUFS). 1º Reel da semana 14–20/12.",
+ "musica_reel": "12h: Digital Sunlight (feat. Annie Elise) — half.cool (YouTube Audio Library, Dance & Electronic; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "A tela desce do forro. 🎬\n\nNo cinema de casa, a tela de projeção motorizada fica escondida dentro do gesso: aperta \"Cinema\" e ela desce sozinha, a luz baixa e o filme começa. Acabou a sessão, ela some e a sala volta a ser sala. O nicho do motor e o cabo são pensados antes do forro.\n\nNo seu cinema: projetor ou TV? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #TelaMotorizada #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 4600,
+   "legenda": "Seu Wi-Fi mora em cima do rack? 📶\n\nNa mesma sala: antes, roteador com antenas no móvel da TV e repetidor na tomada — feio e com sinal fraco nos quartos. Depois, access point embutido no forro, ligado por cabo a um rack organizado: o sinal vem de cima e chega firme até a varanda. Isso se decide antes do gesso.\n\nSalve para conferir na sua obra.\nComenta: roteador ou forro?\n\nAmbiente conceito.\n\n#WiFi #RedeDomestica #CasaInteligente #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "O quarto já está fresco quando você deita. ❄️\n\n3 jeitos de o ar-condicionado pensar sozinho:\n\n1. Liga no caminho: um toque no app e você chega com a casa na temperatura.\n2. Porta aberta, ar desliga: sensor na porta da varanda evita gastar energia à toa.\n3. Modo madrugada: sobe 1 ou 2 graus sozinho e desliga no horário programado.\n\nTudo pensado no projeto, antes do gesso. Salve para conferir na sua obra. Qual desses você usaria primeiro? Comenta 1, 2 ou 3 👇\n\nAmbiente conceito.\n\n#ArCondicionado #AutomacaoResidencial #CasaInteligente #AltoPadrao #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
