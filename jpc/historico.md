@@ -353,3 +353,4 @@
 | 2026-12-11 | 15h (16h10) | Reel corte GTA 6 | Paulinho: polícia aborda o cara, revista a picape, 'achei', joga no chão; Lucia assiste e ouve 'Assuntos da polícia. Segue reto' (ivjSsjiHbZA 0:02:47–0:03:33, contínuo; legendas do jogo com palavrão borradas) | capa 2026-12-11_15h_paulinho_policia_abordagem.jpg; bad_news_steve_kane.mp3 | 18113122558943805 (story 18109079888199989) |
 | 2026-12-11 | 19h (19h10) | carrossel 7 slides | g6c022 'GTA 6: as atualizações até agora' | — | 18067260476637696 |
 | 2026-12-11 | 19h (19h10) | story do carrossel | story_car.jpg | — | 17933284362181718 |
+| 2026-12-11 | 20h (20h55) | Reel corte GTA 6 | Paulinho: sonho do Jason (portal/sistema solar) e a teoria 'se existisse ET, falaria com a gente pelo GTA 6' (ivjSsjiHbZA 4:02:54–4:04:04, 3 pedaços) | capa 2026-12-11_20h_paulinho_et_gta6.jpg; ego_chall_blue_deer.mp3 | 18126230573068416 (story 18118037273076812) |
