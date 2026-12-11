@@ -346,3 +346,7 @@
 | 2026-12-11 | 07h30 | produção diária | Fila 11–14/12 completa. 11–13/12 já tinham Reel 12h JPC Ensina com capa (hoje ens016 'proteção em tempo real e crack'). 14/12 criado: feed g6f036 'Memória: 2 pentes > 1' (g6f026 'GTA 6 vazado' pulado de novo: repetiria o Reel de crack de hoje; volta ao banco), carrossel g6c025 'Mundo aberto: o que pesa no PC (estimativa)', stories g6s125–129, Reel ens019 'jogo travando' (4 passos, 26,2 s, capa 'JOGO TRAVANDO? TESTA'; survival_mode_blue_deer.mp3; Ctrl+Shift+Esc > Processos, driver do site oficial, Steam Propriedades > Arquivos instalados > Verificar integridade, Gerenciador de Tarefas > Desempenho). GTA 6: sem versão PC/requisito oficial (só relatos de 1º tri/2027), conferido | — | — |
 | 2026-12-11 | 09h (09h11) | story próprio | g6s110 | — | 18152302867683528 |
 | 2026-12-11 | 09h (09h11) | story próprio | g6s111 | — | 18429550279155522 |
+| 2026-12-11 | 12h (12h14) | feed imagem | g6f033 feed.jpg 'atualização do Windows que você vive adiando' | — | 18003700163817423 |
+| 2026-12-11 | 12h (12h14) | story do feed | story_feed.jpg | — | 18203597353386070 |
+| 2026-12-11 | 12h (12h14) | Reel JPC Ensina | ens016 proteção em tempo real e crack (capa capa.jpg) | spontaneous_rodina.mp3 (Biblioteca de áudio do YouTube) + narração Piper | 18187107439449304 |
+| 2026-12-11 | 12h (12h14) | story do Reel | reel.mp4 | — | 18085907819345288 |
