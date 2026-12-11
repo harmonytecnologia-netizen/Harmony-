@@ -339,3 +339,6 @@
 | 2026-12-10 | 15h (15h58) | Reel corte GTA 6 | Paulinho: assalto à loja, Lucia para pra comer barra de proteína ("meteu o shape no meio do roubo... ninguém é de ferro"), tiazinha faturando bem (ivjSsjiHbZA 0:07:15–0:07:45, 3 pedaços) | capa 2026-12-10_15h_paulinho_barra_proteina.jpg; ego_chall_blue_deer.mp3 | 17923667790496488 (story 17970109988982945) |
 | 2026-12-10 | 19h | carrossel (7 slides) | g6c021 Checklist do PC pro GTA 6 chegar ao PC | — | 18103866431387389 |
 | 2026-12-10 | 19h | story do carrossel | story_car.jpg | — | 18662449012014185 |
+| 2026-12-10 | 15h (21h09) | story próprio | g6s107 | — | 18419297218085065 |
+| 2026-12-10 | 21h (21h09) | story próprio | g6s108 | — | 17965980557997667 |
+| 2026-12-10 | 21h (21h09) | story próprio | g6s109 | — | 18123974302760685 |
