@@ -327,3 +327,4 @@
 - 2026-12-11 19:12 (Brasília) | 19h | carrossel (5 slides, IA ultrarrealista) | SOM por zonas — "4 ambientes, 1 música só?" (carrossel_1–5.jpg) | media id 18122178644468219
 - 2026-12-11 19:12 (Brasília) | 19h | story do carrossel | story_carrossel.jpg | media id 17973420705205421
 - 2026-12-11 19:12 (Brasília) — EMERGÊNCIA Reel 19h: plano de 11/12 sem Reel às 19h (o Reel do dia, "Onde estão as caixas de som?", saiu às 12h). Emergência avaliada e NÃO aplicável: todos os MOVE Explica 3D prontos (animacoes/explica_*, anuncios/) saíram entre 13/11 e 06/12 — dentro dos últimos 30 dias — e o README pausa MOVE Explica 3D sem voz até haver gravação do João. João avisado.
+- 2026-12-11 21:05 (rotina 21h) — 15h: story imagem AUTOMAÇÃO cortina (story_15h_1.jpg) — media id 18038827376883567; 21h: story imagem (story_21h_1.jpg) — media id 18350730718258217.
