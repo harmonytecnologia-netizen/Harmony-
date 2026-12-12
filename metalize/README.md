@@ -56,7 +56,7 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 ## PADRÃO APROVADO de Reel explicativo (João, 12/12/2026)
 - Fotos ultrarrealistas geradas no ChatGPT do João (mesma cena e mesmo enquadramento em todas as etapas; Mato Grosso: terra vermelha, cerrado, luz de fim de tarde), com o **caminhão amarelo antigo da Metalize com munck vermelho e faixa METALIZE** sempre que houver caminhão. Nada de 3D de blocos (João reprovou).
 - Uma foto por etapa; em cada uma, **ponto amarelo pulsando em cima da peça** + linha subindo até o texto; **texto digitado letra por letra com som de teclado**, SEM caixa atrás (só sombra); título amarelo no alto à esquerda, explicação em branco embaixo; tudo no mesmo lado e no mesmo ritmo.
-- Abertura "METALIZE EXPLICA", fechamento com a foto pronta e cartão final (barracões sob medida, pintura e galvanizado, garantia, visita técnica, "Manda BARRACÃO no direct", WhatsApp). "Imagem ilustrativa" pequeno no canto.
+- Abertura "METALIZE EXPLICA", fechamento com a foto pronta e cartão final (barracões sob medida, pintura e galvanizado, garantia, visita técnica, "Manda BARRACÃO no direct", WhatsApp). SEM "Imagem ilustrativa" na arte (pedido do João 12/12).
 - Música: faixa sem direitos (ex.: Atch – All The Same, Liberty Sounds), começando na parte forte (sem introdução). Script: modelo em metalize/scripts/ (montagem2.py).
 - Primeiro publicado: barracão em 5 etapas (12/12/2026).
 - Stories de pergunta: NÃO usar botões de enquete desenhados (não são clicáveis e o João não vai pôr figurinha). Fazer pergunta + opções como lista simples embaixo + "Comenta aqui embaixo" (comentários de story). Música sempre sem direitos autorais (estilo Atch – All The Same / Liberty Sounds).
