@@ -62,3 +62,9 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 - Stories de pergunta: NÃO usar botões de enquete desenhados (não são clicáveis e o João não vai pôr figurinha). Fazer pergunta + opções como lista simples embaixo + "Comenta aqui embaixo" (comentários de story). Música sempre sem direitos autorais (estilo Atch – All The Same / Liberty Sounds).
 
 - João (12/12/2026): NÃO colocar "Imagem ilustrativa" escrito na arte (story, feed, Reel). Manter só "Imagens ilustrativas." na legenda dos posts do feed/Reels e ativar o rótulo de IA do Instagram quando possível.
+
+## STORIES DO DIA — padrão do João (12/12/2026)
+- Grade diversificada TODO DIA, girando os temas: **barracões** e **calhas** (os principais, todo dia pelo menos 1 de cada), solda com eletrodo, dobra de calha (dobradeira), e os outros serviços (portões, coberturas, escadas, corrimãos, pilares, vigas, lixeiras, cobertura de posto, torre de caixa d'água, bebedouro).
+- Fotos NOVAS e ultrarrealistas do ChatGPT do João para cada story (nunca reaproveitar a imagem do Reel/vídeo), cenário de Mato Grosso, sem rosto. Script: metalize/scripts/stories_dia.py (config JSON: img, titulo, texto, ponto, txt_y, lista, botao). Logo oficial da Metalize sempre no topo. Sem "imagem ilustrativa" na arte.
+- Formato: título amarelo, texto branco com sombra (sem caixa), ponto amarelo na peça quando for dica, botão "Manda BARRACÃO no direct" + WhatsApp nos de venda; pergunta = lista simples + "Comenta aqui embaixo".
+- Cada item do plano.json leva "destaque": Barracões / Calhas / Dicas (solda e aprendiz) / Portões / Coberturas / Escadas / Vigas / Lixeiras / Nossos serviços. Depois de publicado, adicionar o story ao destaque certo pelo Instagram no navegador do PC (perfil > destaque > ... > Editar > Avançar > aba Stories > marcar > Avançar > Concluir). Se o destaque não existir (ex.: Dicas), criar com capa no padrão amarelo.
