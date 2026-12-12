@@ -9,3 +9,4 @@ data | hora | ação | pauta | media id
 2026-11-24 | 20h | story | t01 Seu projeto em metal | 18047017934834496
 2026-12-12 | 11h35 | Reel (pedido do João) | Barracão em 5 etapas (ponto + digitação, música Atch – All The Same) | 17948985309090247
 2026-12-12 | 11h35 | story do Reel | Barracão em 5 etapas | 17917289703591311
+2026-12-12 | 11h50 | story (pergunta) | Seu barracão vai ser pra quê? (respostas no direct) | 17960377362279028
