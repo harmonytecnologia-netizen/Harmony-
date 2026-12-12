@@ -22,24 +22,28 @@
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_15h_1.jpg",
-   "pauta": "c14 MIG ou TIG?"
+   "pauta": "solda: eletrodo seco (foto ChatGPT)",
+   "destaque": "Dicas"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_15h_2.jpg",
-   "pauta": "a14 Eletrodo seco"
+   "pauta": "calha: caimento (foto ChatGPT)",
+   "destaque": "Calhas"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_15h_3.jpg",
-   "pauta": "p07 Pergolado aberto ou coberto?"
+   "pauta": "calha: dobrada sob medida (foto ChatGPT)",
+   "destaque": "Calhas"
   }
  ],
  "20h": [
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_20h_1.jpg",
-   "pauta": "t03 Medimos no local"
+   "pauta": "barracão: CTA máquina guardada (foto ChatGPT)",
+   "destaque": "Barracões"
   }
  ]
 }
