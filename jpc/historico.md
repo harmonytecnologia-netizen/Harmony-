@@ -354,3 +354,6 @@
 | 2026-12-11 | 19h (19h10) | carrossel 7 slides | g6c022 'GTA 6: as atualizações até agora' | — | 18067260476637696 |
 | 2026-12-11 | 19h (19h10) | story do carrossel | story_car.jpg | — | 17933284362181718 |
 | 2026-12-11 | 20h (20h55) | Reel corte GTA 6 | Paulinho: sonho do Jason (portal/sistema solar) e a teoria 'se existisse ET, falaria com a gente pelo GTA 6' (ivjSsjiHbZA 4:02:54–4:04:04, 3 pedaços) | capa 2026-12-11_20h_paulinho_et_gta6.jpg; ego_chall_blue_deer.mp3 | 18126230573068416 (story 18118037273076812) |
+| 2026-12-11 | 15h (21h10, atrasado) | story próprio | g6s112 story_3.jpg | — | 17898735333653758 |
+| 2026-12-11 | 21h (21h12) | story próprio | g6s113 story_4.jpg | — | 18236674693324048 |
+| 2026-12-11 | 21h (21h13) | story próprio | g6s114 story_5.jpg | — | 18025193222957800 |
