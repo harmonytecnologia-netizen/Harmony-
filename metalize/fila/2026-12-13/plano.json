@@ -1,0 +1,45 @@
+{
+ "data": "2026-12-13",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-13/story_09h_1.jpg",
+   "pauta": "c15 Galvalume"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-13/story_09h_2.jpg",
+   "pauta": "a15 Chapa grossa pede chanfro"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-13/story_09h_3.jpg",
+   "pauta": "d08 Portão silencioso"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-13/story_15h_1.jpg",
+   "pauta": "c16 Aço é ferro com carbono"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-13/story_15h_2.jpg",
+   "pauta": "a16 Galvanizado: ventile"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-13/story_15h_3.jpg",
+   "pauta": "p08 Sua calha já transbordou?"
+  }
+ ],
+ "20h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-13/story_20h_1.jpg",
+   "pauta": "t04 Do desenho à instalação"
+  }
+ ]
+}

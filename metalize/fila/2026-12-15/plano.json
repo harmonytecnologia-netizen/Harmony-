@@ -1,0 +1,45 @@
+{
+ "data": "2026-12-15",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_09h_1.jpg",
+   "pauta": "c19 Ferrugem precisa de água e ar"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_09h_2.jpg",
+   "pauta": "a19 Confira antes de fechar"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_09h_3.jpg",
+   "pauta": "d10 Pilar que aparece"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_15h_1.jpg",
+   "pauta": "c20 Telha sanduíche"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_15h_2.jpg",
+   "pauta": "a20 Tire a rebarba"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_15h_3.jpg",
+   "pauta": "p10 Com qual você começou a soldar?"
+  }
+ ],
+ "20h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_20h_1.jpg",
+   "pauta": "t06 Portões residenciais e comerciais"
+  }
+ ]
+}

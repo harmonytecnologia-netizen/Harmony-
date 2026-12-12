@@ -1,0 +1,64 @@
+{
+ "data": "2026-12-16",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_09h_1.jpg",
+   "pauta": "c21 Alumínio dilata o dobro"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_09h_2.jpg",
+   "pauta": "a21 Bico limpo, arco estável"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_09h_3.jpg",
+   "pauta": "d11 O rufo que protege"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_15h_1.jpg",
+   "pauta": "c22 Têmpera: o choque que endurece"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_15h_2.jpg",
+   "pauta": "a22 Nível e prumo"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_15h_3.jpg",
+   "pauta": "p11 Qual sua maior dúvida em solda?"
+  }
+ ],
+ "20h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/carrossel_1.jpg",
+    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/carrossel_2.jpg",
+    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/carrossel_3.jpg",
+    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/carrossel_4.jpg",
+    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/carrossel_5.jpg",
+    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/carrossel_6.jpg",
+    "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/carrossel_7.jpg"
+   ],
+   "legenda": "Guarda-corpo não é só acabamento: é segurança com desenho.\n\nSalve para conferir na sua obra.\nImagem ilustrativa.\n\n#guardacorpo #serralheria #arquitetura #altopadrao #metalurgia #marcelandia",
+   "pauta": "car02 Guarda-corpo seguro e bonito"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_post.jpg",
+   "pauta": "story do carrossel"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-16/story_20h_1.jpg",
+   "pauta": "t07 Galpões e estruturas metálicas"
+  }
+ ]
+}

@@ -299,7 +299,7 @@
    "id": "t03",
    "tipo": "cta",
    "titulo": "Medimos|no local",
-   "texto": "Agende uma visita técnica e receba o projeto sob medida. WhatsApp (66) 99632-0774.",
+   "texto": "Cada projeto começa com a medida do seu espaço, antes do primeiro corte. WhatsApp (66) 99632-0774.",
    "fundo": "pergolado"
   },
   {
@@ -756,6 +756,300 @@
    "titulo": "Condutor|no lugar certo",
    "texto": "Bem posicionado, o condutor fica discreto no canto da fachada e ainda leva a água para onde deve ir.",
    "fundo": "calha"
+  },
+  {
+   "id": "c27",
+   "tipo": "curiosidade",
+   "titulo": "A Torre Eiffel|cresce no verão",
+   "texto": "Com o calor, o ferro da torre dilata e ela pode ficar até 15 cm mais alta. No frio, volta ao tamanho de antes.",
+   "fundo": "pergolado"
+  },
+  {
+   "id": "c28",
+   "tipo": "curiosidade",
+   "titulo": "O inox nasceu|em 1913",
+   "texto": "Harry Brearley, em Sheffield, na Inglaterra, testava aços para canos de armas e criou uma liga com cromo que não enferrujava.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "c29",
+   "tipo": "curiosidade",
+   "titulo": "Quanto pesa|o aço?",
+   "texto": "Um metro cúbico de aço pesa cerca de 7,85 toneladas. Por isso estrutura bem calculada usa o perfil certo, não o mais pesado.",
+   "fundo": "galpao"
+  },
+  {
+   "id": "c30",
+   "tipo": "curiosidade",
+   "titulo": "O aço derrete|perto de 1.500 °C",
+   "texto": "Dependendo da liga, o aço funde entre cerca de 1.400 e 1.500 °C. O arco da solda passa disso com folga.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "c31",
+   "tipo": "curiosidade",
+   "titulo": "Rufo e|contrarrufo",
+   "texto": "O rufo veda o encontro do telhado com a parede. O contrarrufo fica embutido na alvenaria, por cima dele, para a água não entrar por trás.",
+   "fundo": "cobertura"
+  },
+  {
+   "id": "c32",
+   "tipo": "curiosidade",
+   "titulo": "O que é|metalon?",
+   "texto": "É o nome popular do tubo de aço de seção quadrada ou retangular. Leve, reto e fácil de soldar, está em portões, grades e estruturas.",
+   "fundo": "portao"
+  },
+  {
+   "id": "c33",
+   "tipo": "curiosidade",
+   "titulo": "Calha de|água-furtada",
+   "texto": "É a calha que fica no encontro de duas águas do telhado, onde a chuva se concentra. É um dos pontos que mais exigem cuidado.",
+   "fundo": "calha"
+  },
+  {
+   "id": "c34",
+   "tipo": "curiosidade",
+   "titulo": "Corten precisa|secar",
+   "texto": "A camada protetora do aço corten se forma com ciclos de molhar e secar. Em lugar sempre úmido, ela não se estabiliza.",
+   "fundo": "portao"
+  },
+  {
+   "id": "c35",
+   "tipo": "curiosidade",
+   "titulo": "Por que o metal|parece frio?",
+   "texto": "O metal conduz calor muito rápido e puxa o calor da sua mão. Por isso, na mesma temperatura, parece mais frio que a madeira.",
+   "fundo": "escada"
+  },
+  {
+   "id": "c36",
+   "tipo": "curiosidade",
+   "titulo": "Telha tem|inclinação mínima",
+   "texto": "Cada telha metálica tem uma inclinação mínima indicada pelo fabricante. Abaixo dela, a água pode voltar pelas emendas.",
+   "fundo": "cobertura"
+  },
+  {
+   "id": "c37",
+   "tipo": "curiosidade",
+   "titulo": "Galvanizado|não é tudo igual",
+   "texto": "Na galvanização a fogo a camada de zinco é bem mais grossa que na eletrolítica. Para área externa, essa diferença pesa.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "c38",
+   "tipo": "curiosidade",
+   "titulo": "Por que o|triângulo segura o vento?",
+   "texto": "No galpão, as barras em X e as treliças formam triângulos. Eles não deformam com o empurrão do vento e mantêm a estrutura no prumo.",
+   "fundo": "galpao"
+  },
+  {
+   "id": "a27",
+   "tipo": "aprendiz",
+   "titulo": "6013 ou 7018?",
+   "texto": "O 6013 é fácil de abrir arco e bom para serralheria leve. O 7018 é de baixo hidrogênio, para soldas estruturais, e precisa ficar seco em estufa.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a28",
+   "tipo": "aprendiz",
+   "titulo": "Polaridade certa",
+   "texto": "MIG com arame sólido trabalha com a tocha no positivo. Arame tubular sem gás, em geral, no negativo. Confira o que o fabricante do arame indica.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a29",
+   "tipo": "aprendiz",
+   "titulo": "Ângulo da tocha",
+   "texto": "Na MIG, incline a tocha cerca de 10 a 15 graus no sentido da solda. Tocha em pé demais espalha respingo e esconde a poça.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a30",
+   "tipo": "aprendiz",
+   "titulo": "Arco do tamanho|do eletrodo",
+   "texto": "No eletrodo revestido, mantenha o arco mais ou menos do tamanho do diâmetro da vareta. Arco longo vira respingo e solda fraca.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a31",
+   "tipo": "aprendiz",
+   "titulo": "Gás na medida",
+   "texto": "Vazão alta demais cria turbulência e puxa ar para a poça. Regule pelo bico e pelo vento do local, não no máximo.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a32",
+   "tipo": "aprendiz",
+   "titulo": "Marque antes|de furar",
+   "texto": "Um ponto de punção no centro do furo impede que a broca escorregue e risque a peça.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a33",
+   "tipo": "aprendiz",
+   "titulo": "Furar aço|sem queimar a broca",
+   "texto": "Broca afiada, rotação menor nos furos grandes e óleo de corte. Broca azulada é sinal de calor demais.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a34",
+   "tipo": "aprendiz",
+   "titulo": "Tire a escória|entre passes",
+   "texto": "No eletrodo revestido, limpe a escória antes do próximo passe. Escória presa vira inclusão e enfraquece a solda.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a35",
+   "tipo": "aprendiz",
+   "titulo": "Arame para fora|na medida",
+   "texto": "Na MIG, deixe o arame uns 10 a 15 mm para fora do bico. Muito longo, o arco fica instável e a proteção do gás piora.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a36",
+   "tipo": "aprendiz",
+   "titulo": "Proteja quem passa",
+   "texto": "Cortina ou biombo de solda protege os olhos de quem está por perto. O clarão do arco queima a vista mesmo de longe.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "a37",
+   "tipo": "aprendiz",
+   "titulo": "Meça sempre|do mesmo ponto",
+   "texto": "Medir peça por peça acumula erro. Marque tudo a partir de uma referência só e o conjunto fecha no final.",
+   "fundo": "escada"
+  },
+  {
+   "id": "a38",
+   "tipo": "aprendiz",
+   "titulo": "Resfrie devagar",
+   "texto": "Jogar água na solda quente pode trincar e endurecer o aço. Deixe esfriar ao ar, a não ser que o procedimento peça outra coisa.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "d21",
+   "tipo": "detalhe",
+   "titulo": "Calha escondida|na cobertura",
+   "texto": "A calha embutida na viga da cobertura recolhe a água sem aparecer. A fachada fica limpa e o desenho, leve.",
+   "fundo": "cobertura"
+  },
+  {
+   "id": "d22",
+   "tipo": "detalhe",
+   "titulo": "Corrimão|contínuo",
+   "texto": "Sem emendas aparentes e acompanhando toda a escada: a mão desliza do primeiro ao último degrau.",
+   "fundo": "guarda_corpo"
+  },
+  {
+   "id": "d23",
+   "tipo": "detalhe",
+   "titulo": "Base que|não aparece",
+   "texto": "Chumbadores e placa de base escondidos sob o piso. O pilar parece nascer do chão.",
+   "fundo": "cobertura"
+  },
+  {
+   "id": "d24",
+   "tipo": "detalhe",
+   "titulo": "Rufo na cor|certa",
+   "texto": "Rufo e pingadeira na cor do telhado ou da fachada: protegem sem virar remendo visual.",
+   "fundo": "calha"
+  },
+  {
+   "id": "d25",
+   "tipo": "detalhe",
+   "titulo": "Puxador que|faz parte do desenho",
+   "texto": "No portão de alto padrão, o puxador é desenhado junto com as lâminas. Nada parece colado depois.",
+   "fundo": "portao"
+  },
+  {
+   "id": "d26",
+   "tipo": "detalhe",
+   "titulo": "Luz que vem|do telhado",
+   "texto": "Telhas translúcidas intercaladas na cobertura do galpão trazem luz natural e reduzem a luz acesa durante o dia.",
+   "fundo": "galpao"
+  },
+  {
+   "id": "p21",
+   "tipo": "pergunta",
+   "titulo": "Telha metálica|ou policarbonato?",
+   "texto": "Para cobrir a garagem ou a área gourmet, qual você escolheria? Responde no direct.",
+   "fundo": "cobertura"
+  },
+  {
+   "id": "p22",
+   "tipo": "pergunta",
+   "titulo": "Portão automático|ou manual?",
+   "texto": "Na sua casa, o portão já é automatizado? Conta pra gente.",
+   "fundo": "portao"
+  },
+  {
+   "id": "p23",
+   "tipo": "pergunta",
+   "titulo": "Galpão aberto|ou fechado?",
+   "texto": "Para máquinas e depósito, qual funciona melhor para você? Manda no direct.",
+   "fundo": "galpao"
+  },
+  {
+   "id": "p24",
+   "tipo": "pergunta",
+   "titulo": "Escada caracol|ou reta?",
+   "texto": "Caracol economiza espaço, reta é mais confortável. Qual combina com o seu projeto?",
+   "fundo": "escada"
+  },
+  {
+   "id": "p25",
+   "tipo": "pergunta",
+   "titulo": "Já soldou inox?",
+   "texto": "Quem está aprendendo: já encarou o inox? Conta como foi no direct.",
+   "fundo": "chapa"
+  },
+  {
+   "id": "p26",
+   "tipo": "pergunta",
+   "titulo": "Sua casa|tem rufo?",
+   "texto": "Você sabe se o encontro do telhado com a parede está protegido? Conta pra gente.",
+   "fundo": "calha"
+  },
+  {
+   "id": "t17",
+   "tipo": "cta",
+   "titulo": "Cobertura para|sua garagem",
+   "texto": "Coberturas metálicas sob medida. Orçamento: (66) 99632-0774.",
+   "fundo": "cobertura"
+  },
+  {
+   "id": "t18",
+   "tipo": "cta",
+   "titulo": "Galpão para|a fazenda",
+   "texto": "Galpões e estruturas metálicas sob medida. Fale com a Metalize no direct.",
+   "fundo": "galpao"
+  },
+  {
+   "id": "t19",
+   "tipo": "cta",
+   "titulo": "Fachada nova|começa no portão",
+   "texto": "Portões residenciais e comerciais sob medida. Orçamento: (66) 99632-0774.",
+   "fundo": "portao"
+  },
+  {
+   "id": "t20",
+   "tipo": "cta",
+   "titulo": "Escada sob|medida",
+   "texto": "Escadas metálicas e corrimãos para o seu espaço. Chame no direct.",
+   "fundo": "escada"
+  },
+  {
+   "id": "t21",
+   "tipo": "cta",
+   "titulo": "Época de chuva",
+   "texto": "Calhas e rufos em dia protegem a casa. WhatsApp (66) 99632-0774.",
+   "fundo": "calha"
+  },
+  {
+   "id": "t22",
+   "tipo": "cta",
+   "titulo": "Conte o seu|projeto",
+   "texto": "Calhas, portões, galpões, coberturas, escadas e corrimãos. Fale com a Metalize no direct.",
+   "fundo": "cobertura"
   }
  ],
  "carrosseis": [
@@ -954,6 +1248,34 @@
     ]
    ],
    "legenda": "Um galpão bem planejado custa menos ao longo da vida do que um galpão consertado.\n\nSalve para o seu planejamento.\nImagem ilustrativa.\n\n#galpao #estruturametalica #agro #construcao #metalurgia #marcelandia"
+  },
+  {
+   "id": "car07",
+   "capa": "Estrutura bem|executada",
+   "fundo": "galpao",
+   "slides": [
+    [
+     "Medidas no local",
+     "Nada de peça adaptada na obra."
+    ],
+    [
+     "Esquadro e prumo",
+     "Conferidos em cada etapa."
+    ],
+    [
+     "Solda",
+     "Limpa, contínua e bem fundida."
+    ],
+    [
+     "Proteção",
+     "Preparação da superfície, fundo e acabamento."
+    ],
+    [
+     "Instalação",
+     "Fixações e ancoragens corretas, obra limpa."
+    ]
+   ],
+   "legenda": "Na foto toda estrutura parece igual. Nos detalhes, não. O que não aparece é o que decide quanto tempo ela dura.\n\nSalve e use na hora de comparar orçamentos.\nImagem ilustrativa.\n\n#estruturametalica #serralheria #altopadrao #engenharia #arquitetura #marcelandia"
   }
  ],
  "feeds": [
@@ -996,6 +1318,22 @@
    "texto": "Galpões e estruturas metálicas sob medida.",
    "fundo": "galpao",
    "legenda": "Fazenda, empresa ou indústria: o galpão precisa vencer o vão, segurar o vento e durar.\n\nPlanejando o seu? Chame no direct ou no WhatsApp (66) 99632-0774.\nImagem ilustrativa.\n\n#galpao #estruturametalica #agro #metalurgia #serralheria #marcelandia"
+  },
+  {
+   "id": "f06",
+   "kicker": "COBERTURAS",
+   "titulo": "Cobertura que|protege e valoriza",
+   "texto": "Garagem, área gourmet ou galpão, sob medida.",
+   "fundo": "cobertura",
+   "legenda": "Sombra para o carro, chuva longe da área gourmet e uma estrutura que combina com a casa.\n\nConte o seu projeto no direct ou no WhatsApp (66) 99632-0774.\nImagem ilustrativa.\n\n#cobertura #estruturametalica #altopadrao #arquitetura #garagem #marcelandia"
+  },
+  {
+   "id": "f07",
+   "kicker": "CORRIMÃOS",
+   "titulo": "Firmeza na mão,|leveza no desenho",
+   "texto": "Corrimãos sob medida para escadas e rampas.",
+   "fundo": "guarda_corpo",
+   "legenda": "O corrimão é a peça que todo mundo toca. Por isso ele precisa ser firme, confortável e bonito.\n\nOrçamento pelo direct ou WhatsApp (66) 99632-0774.\nImagem ilustrativa.\n\n#corrimao #escada #serralheria #altopadrao #arquitetura #marcelandia"
   }
  ]
 }

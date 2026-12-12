@@ -1,0 +1,56 @@
+{
+ "data": "2026-12-14",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_09h_1.jpg",
+   "pauta": "c17 Por que a viga tem forma de I?"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_09h_2.jpg",
+   "pauta": "a17 Disco de corte não desbasta"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_09h_3.jpg",
+   "pauta": "d09 Corrimão que cabe na mão"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_15h_1.jpg",
+   "pauta": "c18 O triângulo não deforma"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_15h_2.jpg",
+   "pauta": "a18 Gabarito economiza tempo"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_15h_3.jpg",
+   "pauta": "p09 Escada reta ou em L?"
+  }
+ ],
+ "20h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/feed.jpg",
+   "legenda": "Escada metálica permite degraus finos, vãos livres e aquele efeito flutuante.\n\nQual estilo você prefere? Conta nos comentários.\nImagem ilustrativa.\n\n#escadametalica #escada #altopadrao #arquitetura #serralheria #marcelandia",
+   "pauta": "f02 Leveza que sustenta"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_post.jpg",
+   "pauta": "story do feed"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-14/story_20h_1.jpg",
+   "pauta": "t05 Calhas e rufos sob medida"
+  }
+ ]
+}

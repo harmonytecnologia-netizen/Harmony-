@@ -1,7 +1,7 @@
 # Fundos 3D premium da Metalize (stills 9:16). uso: python3 fundos3d.py <cena> <saida.jpg>
-# cenas: calha, portao, escada, guarda_corpo, pergolado, galpao, chapa
+# cenas: calha, portao, escada, guarda_corpo, pergolado, galpao, cobertura, chapa
 import sys, math, os
-sys.path.insert(0, '/home/claude/harmony-/automacao/animacoes')
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'automacao', 'animacoes'))
 import bpy
 from lib3d import iniciar, mat, cube, cil, M, camera, T
 
@@ -121,6 +121,30 @@ elif cena == 'galpao':
     f.data.materials.append(mat('luz_int', (0, 0, 0), emis=QUENTE, es=3))
     area((6, -6, 5), (60, 0, 45), 1400, QUENTE, 5); area((-5, 4, 6), (30, 0, -140), 300, (0.6, 0.72, 1.0), 4)
     kc(0, (-6.5, -7.5, 1.7), (0.3, 3.0, 2.6))
+elif cena == 'cobertura':
+    # cobertura metálica de garagem/área gourmet: pilares pretos, vigas, telha em galvalume com leve caimento, calha e luz embutida
+    piso(); mundo(0.3, (0.55, 0.62, 0.8))
+    cube('casa', (0, 2.6, 1.6), (4.5, 0.2, 1.6), M['concreto'])
+    cube('deck', (0, 0.6, 0.02), (3.4, 2.2, 0.02), M['concreto'])
+    inc = math.radians(5)
+    for x in (-2.8, 0, 2.8):
+        cube(f'pil{x}', (x, -1.4, 1.25), (0.06, 0.06, 1.25), M['preto'], 0.004)
+    cube('viga_frente', (0, -1.4, 2.56), (3.1, 0.06, 0.1), M['preto'], 0.004)
+    cube('viga_fundo', (0, 2.38, 2.9), (3.1, 0.06, 0.1), M['preto'], 0.004)
+    for i in range(9):  # perfis transversais
+        b = cube(f'perfil{i}', (-2.8 + i * 0.7, 0.49, 2.73), (0.03, 1.92, 0.07), M['preto'])
+        b.rotation_euler = (inc, 0, 0)
+    t = cube('telha', (0, 0.49, 2.83), (3.15, 1.98, 0.01), M['cobre']); t.rotation_euler = (inc, 0, 0)
+    for i in range(-15, 16):  # ondas da telha
+        o = cube(f'onda{i}', (i * 0.2, 0.49, 2.85), (0.012, 1.98, 0.012), M['cobre']); o.rotation_euler = (inc, 0, 0)
+    cube('calha', (0, -1.55, 2.62), (3.15, 0.08, 0.06), M['preto'])
+    cil('condutor', (2.8, -1.55, 1.3), 0.04, 2.6, M['preto'], rot=(0, 0, 0))
+    for x in (-1.4, 1.4):  # luz embutida sob a cobertura
+        bpy.ops.mesh.primitive_plane_add(size=1, location=(x, 0.4, 2.62)); f = bpy.context.object; f.scale = (0.9, 0.05, 1)
+        f.rotation_euler = (math.radians(180) + inc, 0, 0); f.data.materials.append(mat(f'led{x}', (0, 0, 0), emis=QUENTE, es=12))
+    cube('banco', (-1.2, 1.6, 0.25), (1.2, 0.3, 0.04), M['madeira'], 0.01)
+    area((-5, -6, 5), (55, 0, -35), 900, QUENTE, 4); area((5, -2, 4), (60, 0, 60), 250, (0.6, 0.72, 1.0), 3)
+    kc(0, (-4.6, -6.6, 1.5), (0.4, 0.4, 2.1))
 else:  # chapa
     mundo(0.0)
     c = cube('chapa', (0, 0, 0), (2, 0.02, 3), mat('escovado', (0.5, 0.5, 0.52), 0.32, metal=1.0))

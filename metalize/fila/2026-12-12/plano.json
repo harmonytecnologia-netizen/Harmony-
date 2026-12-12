@@ -1,0 +1,45 @@
+{
+ "data": "2026-12-12",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_09h_1.jpg",
+   "pauta": "c13 A conta da escada confortável"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_09h_2.jpg",
+   "pauta": "a13 Teste na sobra"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_09h_3.jpg",
+   "pauta": "d07 Acabamento que dura"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_15h_1.jpg",
+   "pauta": "c14 MIG ou TIG?"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_15h_2.jpg",
+   "pauta": "a14 Eletrodo seco"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_15h_3.jpg",
+   "pauta": "p07 Pergolado aberto ou coberto?"
+  }
+ ],
+ "20h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-12/story_20h_1.jpg",
+   "pauta": "t03 Medimos no local"
+  }
+ ]
+}
