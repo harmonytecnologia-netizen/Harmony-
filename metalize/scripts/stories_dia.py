@@ -37,10 +37,22 @@ def story(cfg, saida):
     im, s, x0, y0 = bg(cfg['img'], cfg.get('zoom', 1.0), (ty0 - 260) if ty0 > 900 else 1400)
     def txt(d):
         y = cfg.get('txt_y', 330)
-        d.text((70, y), cfg['titulo'], font=F('Black', 46), fill=Y + (255,)); y += 86
-        size = cfg.get('size', 64)
-        for ln in wrap(cfg['texto'], F('Bold', size), W - 140, d):
-            d.text((70, y), ln, font=F('Bold', size), fill=WH + (255,)); y += int(size * 1.28)
+        lay = cfg.get('layout', 'topo'); size = cfg.get('size', 64)
+        if lay == 'centro':
+            y = cfg.get('txt_y', 760)
+            d.text((W // 2, y), cfg['titulo'], font=F('Black', 44), fill=Y + (255,), anchor='mt'); y += 80
+            for ln in wrap(cfg['texto'], F('Black', size + 14), W - 160, d):
+                d.text((W // 2, y), ln, font=F('Black', size + 14), fill=WH + (255,), anchor='mt'); y += int((size + 14) * 1.2)
+            return y
+        x = 70
+        if lay == 'faixa':
+            x = 104
+        y0 = y
+        d.text((x, y), cfg['titulo'], font=F('Black', 46), fill=Y + (255,)); y += 86
+        for ln in wrap(cfg['texto'], F('Bold', size), W - 70 - x, d):
+            d.text((x, y), ln, font=F('Bold', size), fill=WH + (255,)); y += int(size * 1.28)
+        if lay == 'faixa':
+            d.rectangle([70, y0 + 6, 80, y - 18], fill=Y + (255,))
         if cfg.get('lista'):
             yy = 1250
             for t in cfg['lista']:
