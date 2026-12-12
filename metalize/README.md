@@ -4,7 +4,7 @@ Branch `metalize`, pasta `metalize/`. Conta no Windsor.ai: **17841449079341071**
 
 ## Empresa (só fatos confirmados pelo João)
 - Metalize Metalúrgica, Marcelândia (MT). Atende também Cláudia, União do Sul, Atlântica e Itaúba (confirmado pelo João em 24/11/2026). Residencial, comercial e industrial. Orçamento: WhatsApp (66) 99632-0774.
-- Serviços (confirmados pelo João 12/12/2026, além dos abaixo): manutenção de portão, configuração de controle de portão, postes de concreto até 8 metros, aluguel de munck, telha isotérmica (sanduíche).
+- Serviços (confirmados pelo João 12/12/2026, além dos abaixo): manutenção de portão, configuração de controle de portão, postes de concreto até 8 metros (usados como base/colunas de barracões e colunas para caixa d'água), aluguel de munck, telha isotérmica (sanduíche).
 - Serviços: calhas e rufos; portões residenciais e comerciais; galpões e estruturas metálicas; coberturas metálicas; escadas metálicas; corrimãos; pilares e outras estruturas sob medida.
 - Confirmado pelo João em 12/12/2026: dono **Ricardo** (aceita aparecer em vídeo); NÃO trabalha com inox; trabalha com pintura e galvanizado; dá garantia; faz visita técnica (não confirmado se é grátis — não dizer "grátis"); atende cidades e fazendas; tem vários clientes que topam depoimento; **foco de venda: BARRACÕES**. Vídeos de obra dependem da equipe do Ricardo (João cuida a distância).
 - Métricas dos Reels (views, 12/12/2026): obra real terminada vista de baixo e máquina trabalhando vencem (cobertura 1.240, cobertura curral 968, perfuratriz 791, cobertura 735, portão automático 732); arte/3D perde (calha 3D 194, fachada 104). **Prioridade: Reels de obra real.** Reels de obra real com música em alta: Claude deixa pronto e o João publica pelo app (API não põe música do Instagram).
@@ -72,3 +72,6 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 
 - VARIEDADE (João 12/12/2026): não deixar saturado do mesmo jeito. Girar os layouts do stories_dia.py ("layout": topo | faixa | centro, txt_y alto ou baixo, com/sem ponto, com/sem botão, pergunta com lista) e nunca repetir o mesmo layout em 2 stories seguidos nem o mesmo tema/foto na semana. Variar ângulos das fotos (close de mão/peça, obra aberta, oficina, fachada pronta, caminhão/munck, dentro do barracão, de cima).
 - Temas extras na rotação: manutenção de portão (motor, roldana, trilho), controle de portão (cadastrar/configurar), postes de concreto até 8 m, aluguel de munck (caminhão amarelo), telha isotérmica (conforto térmico no calor de MT). Barracões e calhas continuam todo dia.
+
+- HORÁRIO DOS STORIES (João 12/12/2026): **4 stories por dia, todos às 07h** (chave "09h" do plano.json com 4 itens; chaves "15h" e "20h" sem stories próprios — a 20h só publica o post do dia seg/qua/sex e o story dele).
+- FOTO TEM QUE MOSTRAR EXATAMENTE O ASSUNTO (João 12/12/2026): telha isotérmica = telha sanduíche (duas chapas com miolo de espuma/EPS/PU aparecendo no corte); poste = poste de concreto servindo de coluna de barracão ou de base de caixa d'água; etc. NUNCA reaproveitar foto de outro post/story/Reel para outro assunto. Uma foto nova e específica por story.

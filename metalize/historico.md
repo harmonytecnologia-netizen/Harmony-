@@ -12,3 +12,7 @@ data | hora | ação | pauta | media id
 2026-12-12 | 11h50 | story (pergunta) | Seu barracão vai ser pra quê? (respostas no direct) | 17960377362279028
 2026-12-12 | 11h52 | story (pergunta v2) | Seu barracão vai ser pra quê? — comenta aqui embaixo, sem selo | 18125123362983409
 2026-12-12 | 11h55 | story APAGADO a pedido do João | pergunta v1 (responde na mensagem) 17960377362279028 | —
+2026-12-12 | 12h25 | story | solda: eletrodo seco | 17926130901463977
+2026-12-12 | 12h25 | story | calha: caimento | 17951199963366359
+2026-12-12 | 12h25 | story | calha: dobrada sob medida | 18123450254096499
+2026-12-12 | 12h25 | story | barracão: CTA máquina guardada | 17925882156465788
