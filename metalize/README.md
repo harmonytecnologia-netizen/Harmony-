@@ -52,3 +52,10 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 - Galpão: @engemagis 1 mil ("a ordem certa pra montar um galpão" em etapas); @steelhub.eng 964 ("qual a primeira peça que sobe? responde antes do final").
 - Padrão: ENSINA (erro x certo, passo a passo, "aprenda", "o segredo") + mãos/processo real + pergunta para comentar ou "salva". Post só de venda ("qualidade e compromisso") fica em 10–100 curtidas.
 - Nunca repostar vídeo de terceiros sem autorização; recriar o formato com obras da Metalize.
+
+## PADRÃO APROVADO de Reel explicativo (João, 12/12/2026)
+- Fotos ultrarrealistas geradas no ChatGPT do João (mesma cena e mesmo enquadramento em todas as etapas; Mato Grosso: terra vermelha, cerrado, luz de fim de tarde), com o **caminhão amarelo antigo da Metalize com munck vermelho e faixa METALIZE** sempre que houver caminhão. Nada de 3D de blocos (João reprovou).
+- Uma foto por etapa; em cada uma, **ponto amarelo pulsando em cima da peça** + linha subindo até o texto; **texto digitado letra por letra com som de teclado**, SEM caixa atrás (só sombra); título amarelo no alto à esquerda, explicação em branco embaixo; tudo no mesmo lado e no mesmo ritmo.
+- Abertura "METALIZE EXPLICA", fechamento com a foto pronta e cartão final (barracões sob medida, pintura e galvanizado, garantia, visita técnica, "Manda BARRACÃO no direct", WhatsApp). "Imagem ilustrativa" pequeno no canto.
+- Música: faixa sem direitos (ex.: Atch – All The Same, Liberty Sounds), começando na parte forte (sem introdução). Script: modelo em metalize/scripts/ (montagem2.py).
+- Primeiro publicado: barracão em 5 etapas (12/12/2026).

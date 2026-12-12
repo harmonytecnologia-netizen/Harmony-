@@ -7,3 +7,5 @@ data | hora | ação | pauta | media id
 2026-11-24 | 15h | story | a02 Limpe antes de soldar | 17929160718203936
 2026-11-24 | 15h | story | p01 Qual combina com sua casa? | 18150502552602857
 2026-11-24 | 20h | story | t01 Seu projeto em metal | 18047017934834496
+2026-12-12 | 11h35 | Reel (pedido do João) | Barracão em 5 etapas (ponto + digitação, música Atch – All The Same) | 17948985309090247
+2026-12-12 | 11h35 | story do Reel | Barracão em 5 etapas | 17917289703591311
