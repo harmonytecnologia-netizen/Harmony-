@@ -59,4 +59,6 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 - Abertura "METALIZE EXPLICA", fechamento com a foto pronta e cartão final (barracões sob medida, pintura e galvanizado, garantia, visita técnica, "Manda BARRACÃO no direct", WhatsApp). "Imagem ilustrativa" pequeno no canto.
 - Música: faixa sem direitos (ex.: Atch – All The Same, Liberty Sounds), começando na parte forte (sem introdução). Script: modelo em metalize/scripts/ (montagem2.py).
 - Primeiro publicado: barracão em 5 etapas (12/12/2026).
-- Stories de pergunta: NÃO usar botões de enquete desenhados (não são clicáveis e o João não vai pôr figurinha). Fazer pergunta + opções como lista simples embaixo + "Responde na mensagem aqui embaixo" (respostas chegam no direct). Música sempre sem direitos autorais (estilo Atch – All The Same / Liberty Sounds).
+- Stories de pergunta: NÃO usar botões de enquete desenhados (não são clicáveis e o João não vai pôr figurinha). Fazer pergunta + opções como lista simples embaixo + "Comenta aqui embaixo" (comentários de story). Música sempre sem direitos autorais (estilo Atch – All The Same / Liberty Sounds).
+
+- João (12/12/2026): NÃO colocar "Imagem ilustrativa" escrito na arte (story, feed, Reel). Manter só "Imagens ilustrativas." na legenda dos posts do feed/Reels e ativar o rótulo de IA do Instagram quando possível.

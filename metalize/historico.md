@@ -10,3 +10,4 @@ data | hora | ação | pauta | media id
 2026-12-12 | 11h35 | Reel (pedido do João) | Barracão em 5 etapas (ponto + digitação, música Atch – All The Same) | 17948985309090247
 2026-12-12 | 11h35 | story do Reel | Barracão em 5 etapas | 17917289703591311
 2026-12-12 | 11h50 | story (pergunta) | Seu barracão vai ser pra quê? (respostas no direct) | 17960377362279028
+2026-12-12 | 11h52 | story (pergunta v2) | Seu barracão vai ser pra quê? — comenta aqui embaixo, sem selo | 18125123362983409
