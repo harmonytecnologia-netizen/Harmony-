@@ -1,0 +1,60 @@
+{
+ "data": "2026-12-15",
+ "obs": "Produção diária 12/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d15_*, r15_*; prompts_chatgpt/2026-12-12_lote.json; script planob/dia_1512_ia.py). 09h SEGURANÇA portão pelo app; feed AUTOMAÇÃO toldo com sensor de vento; 15h enquete interfone no celular; carrossel SEGURANÇA \"Câmera que só grava não protege.\"; 21h enquete jantar jazz × bossa. 12h REEL padrão 06/12 SOM \"Som na piscina é caixinha na mesa?\" (animacoes/reel_piscina/montar.py: closes ChatGPT, antes→depois da mesma área gerado como edição, sem voz, sem efeitos, música House on a Hill (feat Olivia Flanigan) — Sandy's com a subida na virada (MUS_START=92.85), 13 s, −13,3 LUFS). 2º Reel da semana 14–20/12.",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Ventou, o toldo recolhe. 🌬️\n\nNa varanda de frente para o mar, o vento chega sem avisar. Com um sensor de vento ligado à automação, o toldo recolhe sozinho antes de forçar a lona ou o braço — e volta a abrir pelo app ou numa cena programada quando o tempo acalma. Ninguém precisa sair correndo da mesa.\n\nSua varanda pega muito vento? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #Varanda #CasaInteligente #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 5600,
+   "legenda": "Som na piscina é caixinha na mesa? 🌴🔊\n\nA caixinha portátil toca bem perto dela — do outro lado do deck o som já some e o grave desaparece. Na área externa projetada, as caixas viram \"pedras\" no paisagismo e um subwoofer fica enterrado no jardim: som igual em toda a piscina, sem nada à vista. Isso se planeja junto com o paisagismo.\n\nSalve para conferir no seu projeto.\nComenta: caixinha ou jardim?\n\nAmbiente conceito.\n\n#SomAmbiente #AreaExterna #Piscina #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Câmera que só grava não protege. 📹\n\nVer a gravação no dia seguinte não impede nada. O que faz diferença:\n\n1. Alerta no celular com imagem na hora do movimento.\n2. Câmera integrada à luz: detectou, o refletor acende e quem chega percebe que foi visto.\n3. Gravador, switch e câmeras no nobreak — caiu a energia, segue gravando.\n4. Pontos definidos na planta, com cabo e ângulo certos antes da obra.\n\nSalve para conferir na sua casa. Qual desses falta aí? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#SegurancaResidencial #CameraDeSeguranca #CasaInteligente #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
