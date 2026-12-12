@@ -45,3 +45,10 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 
 ## Registro
 `metalize/historico.md` (data | hora | ação | pauta | media id). Commits com user.name "Metalize", user.email metalize@users.noreply.github.com; push com `git -c push.negotiate=true push origin metalize`.
+
+## Referências virais do nicho (análise de 12/12/2026, Instagram)
+- Calha: @engenhariapordentro 55,1 mil curtidas (animação: chuva sem calha cava o chão/mancha parede + 3 erros: calha reta, baixa, sem tela); @uvs.calhas 24,6 mil (instalação de calha cocho, real) e 5,9 mil ("Aprenda a instalar calha de beiral sem suporte"); @bmcalhasrufos 21 mil (calha de beiral tradicional, real, benefício).
+- Solda/eletrodo: @soldador.zero.emcasa 2,2 mil ("o segredo do cordão é o RITMO" + 3 dicas: 15°, arco = grossura do eletrodo, velocidade constante + "salva pra treinar").
+- Galpão: @engemagis 1 mil ("a ordem certa pra montar um galpão" em etapas); @steelhub.eng 964 ("qual a primeira peça que sobe? responde antes do final").
+- Padrão: ENSINA (erro x certo, passo a passo, "aprenda", "o segredo") + mãos/processo real + pergunta para comentar ou "salva". Post só de venda ("qualidade e compromisso") fica em 10–100 curtidas.
+- Nunca repostar vídeo de terceiros sem autorização; recriar o formato com obras da Metalize.
