@@ -126,7 +126,7 @@ def wm(fr):
 ILU = None
 def ilustr_layer():
     o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(o)
-    d.text((W - 70, H - 120), 'Imagem ilustrativa', font=F('Medium', 26), fill=(235, 235, 235, 170), anchor='rs')
+    pass
     a = np.array(o); return cv2.cvtColor(a[:, :, :3], cv2.COLOR_RGB2BGR), a[:, :, 3:4].astype(np.float32) / 255
 ILU = ilustr_layer()
 
