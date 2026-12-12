@@ -75,3 +75,5 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 
 - HORÁRIO DOS STORIES (João 12/12/2026): **4 stories por dia, todos às 07h** (chave "09h" do plano.json com 4 itens; chaves "15h" e "20h" sem stories próprios — a 20h só publica o post do dia seg/qua/sex e o story dele).
 - FOTO TEM QUE MOSTRAR EXATAMENTE O ASSUNTO (João 12/12/2026): telha isotérmica = telha sanduíche (duas chapas com miolo de espuma/EPS/PU aparecendo no corte); poste = poste de concreto servindo de coluna de barracão ou de base de caixa d'água; etc. NUNCA reaproveitar foto de outro post/story/Reel para outro assunto. Uma foto nova e específica por story.
+
+- **FOTO USADA UMA VEZ, NUNCA MAIS (João 12/12/2026, regra máxima):** cada foto (ChatGPT ou real) aparece em UM único story/post/Reel. Antes de usar, conferir metalize/banco/fotos_usadas.json; depois de usar, registrar lá (arquivo, data, onde). Nada de recortar, dar zoom ou trocar o texto de uma foto já usada para parecer outra. Precisou de foto → gerar uma nova.
