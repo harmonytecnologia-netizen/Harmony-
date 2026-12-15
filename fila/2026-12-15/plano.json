@@ -49,6 +49,17 @@
   {
    "acao": "create_story",
    "arquivo": "story_carrossel.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_19h.mp4",
+   "thumb_offset": 1500,
+   "legenda": "Seu amplificador DESLIGA sozinho? 🔊🔥\n\n4 caixas de 8 Ω ligadas em paralelo dão 2 Ω — abaixo dos 4 Ω que o amplificador aguenta. Ele esquenta, entra em proteção e desliga no meio da festa.\n\nO jeito certo: duas duplas em série (16 Ω cada) e as duplas em paralelo = 8 Ω. Amplificador frio e seguro.\n\nRegra de ouro: a impedância final nunca pode ficar abaixo da mínima do amplificador.\n\nSalve para conferir no seu projeto. Ficou com dúvida? Manda no direct 👇\n\n#MOVEExplica #SomAmbiente #Impedancia #Amplificador #HomeTheater #LitoralSC #MOVE",
+   "obs": "EMERGÊNCIA 15/12 19h: plano sem Reel às 19h. MOVE Explica impedância (versão 2D anuncios/MOVE_explica_impedancia.mp4, pronta e nunca publicada, sem voz) com trilha trocada para Royal Flush — Chris von Sneidern (regra 18/11)."
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_19h.mp4"
   }
  ],
  "21h": [
