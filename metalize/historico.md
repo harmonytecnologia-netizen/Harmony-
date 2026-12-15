@@ -16,3 +16,6 @@ data | hora | ação | pauta | media id
 2026-12-12 | 12h25 | story | calha: caimento | 17951199963366359
 2026-12-12 | 12h25 | story | calha: dobrada sob medida | 18123450254096499
 2026-12-12 | 12h25 | story | barracão: CTA máquina guardada | 17925882156465788
+2026-12-15 | 07h | story | c19 Ferrugem precisa de água e ar | 18122083378789979
+2026-12-15 | 07h | story | a19 Confira antes de fechar | 18510374821101302
+2026-12-15 | 07h | story | d10 Pilar que aparece | 17998999818025649 (1ª tentativa deu erro "mídia não encontrada", saiu na 2ª)
