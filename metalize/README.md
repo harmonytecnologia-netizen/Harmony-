@@ -75,6 +75,13 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 
 - João (12/12/2026): NÃO colocar "Imagem ilustrativa" escrito na arte (story, feed, Reel). Manter só "Imagens ilustrativas." na legenda dos posts do feed/Reels e ativar o rótulo de IA do Instagram quando possível.
 
+
+## REELS — padrão do João (15/12/2026)
+- SEMPRE no modelo do barracão em etapas (fotos ultrarrealistas do ChatGPT, ponto amarelo pulsando na peça, texto digitado com som de teclado, sem caixa, abertura "METALIZE EXPLICA", cartão final), ou obra real quando a equipe mandar vídeo.
+- DIVERSIFICAR: todos os serviços em rodízio, mas sempre puxando os principais (BARRACÕES e CALHAS) e o que dá mais views (obra terminada vista de baixo, máquina/munck trabalhando, passo a passo "aprenda", erro x certo).
+- NUNCA repetir foto nem vídeo (banco/fotos_usadas.json), nem a mesma música seguida.
+- Temas na fila: calha em etapas (medir, dobrar, caimento, condutor), barracão para gado/maquinário, portão que arria (diagonal), telha isotérmica x comum, poste de concreto como coluna, munck içando tesoura, solda com eletrodo (3 dicas), cobertura de posto, torre de caixa d'água, escada.
+
 ## STORIES DO DIA — padrão do João (12/12/2026)
 - Grade diversificada TODO DIA, girando os temas: **barracões** e **calhas** (os principais, todo dia pelo menos 1 de cada), solda com eletrodo, dobra de calha (dobradeira), e os outros serviços (portões, coberturas, escadas, corrimãos, pilares, vigas, lixeiras, cobertura de posto, torre de caixa d'água, bebedouro).
 - Fotos NOVAS e ultrarrealistas do ChatGPT do João para cada story (nunca reaproveitar a imagem do Reel/vídeo), cenário de Mato Grosso, sem rosto. Script: metalize/scripts/stories_dia.py (config JSON: img, titulo, texto, ponto, txt_y, lista, botao). Logo oficial da Metalize sempre no topo. Sem "imagem ilustrativa" na arte.
