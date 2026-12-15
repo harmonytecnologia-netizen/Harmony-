@@ -4,6 +4,39 @@
  "09h": [
   {
    "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + v2/ov_1.png)",
+   "pauta": "dica: esquadro antes da solda final",
+   "destaque": "Dicas",
+   "media_id": "18103696043435535"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + v2/ov_2.png)",
+   "pauta": "calha: água parada enferruja, caimento",
+   "destaque": "Calhas",
+   "media_id": "17983282161141511"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + v2/ov_3.png)",
+   "pauta": "barracão: CTA chão vermelho ao telhado + caminhão",
+   "destaque": "Barracões",
+   "media_id": "18096844061213106"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + v2/ov_4.png)",
+   "pauta": "pergunta: telha comum x isotérmica",
+   "destaque": "Coberturas",
+   "media_id": "18121204343605298"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "publicado_09h": true,
+ "09h_apagados_3d": [
+  {
+   "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_09h_1.jpg",
    "pauta": "c19 Ferrugem precisa de água e ar"
   },
@@ -18,29 +51,7 @@
    "pauta": "d10 Pilar que aparece"
   }
  ],
- "15h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_15h_1.jpg",
-   "pauta": "c20 Telha sanduíche"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_15h_2.jpg",
-   "pauta": "a20 Tire a rebarba"
-  },
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_15h_3.jpg",
-   "pauta": "p10 Com qual você começou a soldar?"
-  }
- ],
- "20h": [
-  {
-   "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-15/story_20h_1.jpg",
-   "pauta": "t06 Portões residenciais e comerciais"
-  }
- ],
- "publicado_09h": true
+ "bloqueio": "BLOQUEADO 15/12 (João): itens 3D/fundos/produzir.py NÃO podem ser publicados. Só fotos ultrarrealistas do ChatGPT.",
+ "publicado_15h": true,
+ "publicado_20h": true
 }

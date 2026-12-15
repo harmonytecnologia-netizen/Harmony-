@@ -20,3 +20,9 @@ data | hora | ação | pauta | media id
 2026-12-15 | 07h | story | a19 Confira antes de fechar | 18510374821101302
 2026-12-15 | 07h | story | d10 Pilar que aparece | 17998999818025649 (1ª tentativa deu erro "mídia não encontrada", saiu na 2ª)
 2026-12-15 | 07h35 | destaques | NÃO FEITO: navegador do app Claude logado na MOVE (@move.s.a), não na Metalize. Pendentes: c19 Ferrugem (18122083378789979) e a19 Confira antes de fechar (18510374821101302) → Dicas (criar); d10 Pilar que aparece (17998999818025649) → Vigas. João avisado no celular.
+2026-12-15 | 08h20 | 3 stories 3D APAGADOS a pedido do João (c19, a19, d10) | João: "posts 3D não é pra postar" | —
+2026-12-15 | 08h40 | story (foto ChatGPT) | dica: esquadro antes da solda final → Dicas | 18103696043435535
+2026-12-15 | 08h40 | story (foto ChatGPT) | calha: água parada enferruja / caimento → Calhas | 17983282161141511
+2026-12-15 | 08h40 | story (foto ChatGPT) | barracão: chão vermelho ao telhado + caminhão, botão BARRACÃO → Barracões | 18096844061213106
+2026-12-15 | 08h40 | story (foto ChatGPT) | pergunta: telha comum x isotérmica → Coberturas | 18121204343605298
+2026-12-15 | 08h45 | fila 15/12 (15h, 20h) e 16/12 inteira BLOQUEADAS (eram 3D com "Imagem ilustrativa") | carrossel guarda-corpo 16/12 não sai | —

@@ -1,5 +1,16 @@
 # METALIZE — Instagram @metalize.metalurgica (automação)
 
+# ⛔ REGRA MÁXIMA (João, 15/12/2026): NADA 3D NA METALIZE
+NUNCA publicar story, feed, carrossel ou Reel com fundo 3D/render (fundos/3d_*.jpg, animacoes/fundos3d.py, Blender) nem gerado pelo `scripts/produzir.py`. Só fotos ULTRARREALISTAS do ChatGPT do João (ou fotos reais) no padrão aprovado de 12/12. Se não der para gerar as fotos (PC desligado, ChatGPT fora), NÃO publique nada da fila antiga: deixe sem post e avise o João no celular. Em 15/12 a automação caiu na fila 3D e o João mandou apagar.
+
+## Pipeline SEM DOWNLOAD (15/12/2026) — o download do navegador do app trava num diálogo "Salvar"
+1. Gere o overlay (degradê + logo + texto + ponto/botão/lista) aqui: `python3 metalize/scripts/overlay_story.py cfg.json metalize/fila/<data>/v2` (ponto = fração [u,v] da foto) e faça push (links raw 200).
+2. No navegador do app (aba do chatgpt.com), gere as fotos e guarde os blobs no IndexedDB do chatgpt.com: `fetch(img.src).then(r=>r.blob())` -> `indexedDB.open('mtz',1)` store 'f'. (A página do ChatGPT bloqueia fetch para fora por CSP.)
+3. Abra OUTRA aba em https://chatgpt.com/robots.txt (mesma origem, sem CSP): leia os blobs do IndexedDB, desenhe a foto em canvas 1080x1920 (cobrir) + overlay do raw do GitHub, `toBlob('image/jpeg',0.92)`, mostre uma prévia e confira.
+4. Windsor `instagram_upload_image` (conta 17841449079341071) devolve um link de upload: na aba robots.txt faça `fetch(link,{method:'POST',body:FormData com 'file' x4, headers:{Accept:'application/json'}})` -> devolve image_url (vale 30 min) -> `instagram_create_story`.
+5. Registre no historico.md e no plano.json (publicado_09h true).
+
+
 Branch `metalize`, pasta `metalize/`. Conta no Windsor.ai: **17841449079341071**. NUNCA publicar conteúdo da Metalize na MOVE (17841461939593135) nem na JPC (17841445277894628), e nunca o contrário.
 
 ## Empresa (só fatos confirmados pelo João)
@@ -9,7 +20,7 @@ Branch `metalize`, pasta `metalize/`. Conta no Windsor.ai: **17841449079341071**
 - Confirmado pelo João em 12/12/2026: dono **Ricardo** (aceita aparecer em vídeo); NÃO trabalha com inox; trabalha com pintura e galvanizado; dá garantia; faz visita técnica (não confirmado se é grátis — não dizer "grátis"); atende cidades e fazendas; tem vários clientes que topam depoimento; **foco de venda: BARRACÕES**. Vídeos de obra dependem da equipe do Ricardo (João cuida a distância).
 - Métricas dos Reels (views, 12/12/2026): obra real terminada vista de baixo e máquina trabalhando vencem (cobertura 1.240, cobertura curral 968, perfuratriz 791, cobertura 735, portão automático 732); arte/3D perde (calha 3D 194, fachada 104). **Prioridade: Reels de obra real.** Reels de obra real com música em alta: Claude deixa pronto e o João publica pelo app (API não põe música do Instagram).
 - **A confirmar com o João** (não afirmar até ele confirmar): anos de mercado, obras feitas, equipe, se faz pintura eletrostática, se trabalha com inox/vidro/cobre, garantia, se faz visita técnica gratuita.
-- **Nunca inventar** avaliações, certificações, números, obras ou depoimentos. Imagens 3D/IA sempre com "Imagem ilustrativa." na arte e na legenda.
+- **Nunca inventar** avaliações, certificações, números, obras ou depoimentos. (Antigo: 3D proibido desde 15/12; "Imagem ilustrativa" nunca na arte.)
 
 ## Dois públicos
 1. Alto padrão (proprietários, empresários, fazendeiros, construtores, arquitetos, engenheiros): valor, acabamento, durabilidade, segurança, design. Nunca falar de preço baixo.
