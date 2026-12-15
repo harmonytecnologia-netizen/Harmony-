@@ -19,3 +19,5 @@ Uma linha por comentário já tratado (respondido ou encaminhado ao João). A ta
 | 18013798160781657 | move.s.a | 2026-12-02 | própria conta | (resposta nossa — ignorar) |
 | 18179615296456637 | fabianapb_esteticista | 2026-12-03 | respondido | Muito obrigado, Fabiana! Ficamos felizes que tenha curtido 🔥 |
 | 18075135368790736 | move.s.a | 2026-12-03 | própria conta | (resposta nossa — ignorar) |
+| 18078700973788749 | alexandrebhayne | 2026-12-10 | respondido | Obrigado, Alexandre! A chegada em casa é o momento que mais pensamos em cada projeto, e ver isso reconhecido é muito bom 🙌 |
+| 18124563323082329 | move.s.a | 2026-12-15 | própria conta | (resposta nossa — ignorar) |
