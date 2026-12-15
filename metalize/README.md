@@ -95,3 +95,8 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 - FOTO TEM QUE MOSTRAR EXATAMENTE O ASSUNTO (João 12/12/2026): telha isotérmica = telha sanduíche (duas chapas com miolo de espuma/EPS/PU aparecendo no corte); poste = poste de concreto servindo de coluna de barracão ou de base de caixa d'água; etc. NUNCA reaproveitar foto de outro post/story/Reel para outro assunto. Uma foto nova e específica por story.
 
 - **FOTO USADA UMA VEZ, NUNCA MAIS (João 12/12/2026, regra máxima):** cada foto (ChatGPT ou real) aparece em UM único story/post/Reel. Antes de usar, conferir metalize/banco/fotos_usadas.json; depois de usar, registrar lá (arquivo, data, onde). Nada de recortar, dar zoom ou trocar o texto de uma foto já usada para parecer outra. Precisou de foto → gerar uma nova.
+
+## Vídeos de terceiros liberados (João, 15/12/2026)
+- João disse que conversou com as páginas e que elas liberam o uso, sem crédito, desde que a Metalize NÃO diga que o vídeo/obra é dela.
+- @j.m_funilariaa (JM Funilaria — Calheiro, 103 mil seguidores). NÃO usar trechos com rosto de frente. Estilo que o João gostou: voz/narração do próprio vídeo, meme com caixa branca de texto ("Eu às 6:59 da manhã no primeiro serviço do dia:"), frase de efeito na legenda, áudio em alta. Mais vistos (15/12): Dgn9coph_bm 98 mil (animação manta asfáltica x rufo), C2M8oCOAJI5 77 mil, Df-eMIYTtkW 66 mil (mãos fazendo rufo), DgDvncsB4Ll 37 mil (meme 6:59).
+- Texto da Metalize fala do SERVIÇO ("calha precisa de caimento"), nunca "nossa obra".
