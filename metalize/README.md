@@ -44,7 +44,7 @@ Preto, **amarelo da logomarca #FBCF0E**, branco, cinza grafite, metal discreto. 
 - plano.json: chaves "09h", "15h", "20h"; itens {acao: create_story | create_image_post | create_carousel_post (arquivos) | create_video_post (thumb_offset), arquivo (link raw completo), legenda, pauta}.
 - Links raw: `https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/<data>/<arquivo>` (conferir 200 antes de publicar).
 
-## Reels "Metalize Explica 3D"
+## Reels "Metalize Explica 3D" — ⛔ CANCELADO (João 15/12/2026: "ficou horrível, não queremos"). Reels só no modelo do barracão em etapas (fotos ChatGPT) ou obra real. Seção abaixo só como histórico.
 - Formato vencedor da MOVE: 20–23 s, gancho-pergunta em 0–3 s, o porquê visual até 8 s, o erro até 13 s, a correção até 18 s, resultado + "salva pra conferir" no fim. Visual 3D realista (Blender/bpy, `pip install bpy==5.3.0`), sem cartoon.
 - Primeiro: `animacoes/explica_calha_3d/cena.py` (calha sem caimento transborda × caimento mínimo de 0,5% = 5 mm por metro levando a água até o condutor, com trilha luminosa do caminho da água).
 - Render na nuvem: `cd animacoes/<pasta> && SAMPLES=10 LARG=540 ALT=960 STEP=2 python3 cena.py 1:540` em partes de até 9 min (pula quadros já feitos), depois interpolar 12→24 qps (ffmpeg minterpolate) e montar com `kit_instagram/scripts/montar_explicativo.py` usando `MARCA=metalize/marca.json`.
