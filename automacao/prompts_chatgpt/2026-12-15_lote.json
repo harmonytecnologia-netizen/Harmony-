@@ -1,0 +1,21 @@
+{
+ "base": "Crie uma imagem fotográfica ULTRARREALISTA, formato vertical 2:3, como foto de revista de arquitetura de alto padrão (Architectural Digest), câmera full frame, lente 50mm macro/35mm, profundidade de campo rasa, luz quente e baixa com recorte suave, contraste cinematográfico, materiais nobres com textura real. Tudo limpo, impecável, sem sujeira, sem entulho, sem fios soltos, sem ferramentas largadas. Sem pessoas de rosto, sem textos, sem letras, sem logotipos e sem marcas visíveis. CENA: ",
+ "img": {
+  "d18_st09": "caminho de pedra externo de uma casa de alto padrão à noite, balizadores baixos de LED quente acesos ao longo do caminho, jardim tropical com folhagens e palmeiras, porta de entrada de madeira ao fundo com luz suave; sem pessoas.",
+  "d18_feed": "sala de home cinema de alto padrão em penumbra, um projetor preto elegante descendo de um alçapão no forro de gesso branco por um elevador motorizado discreto, feixe de luz suave, poltronas de couro caramelo desfocadas abaixo; sem textos nem marcas.",
+  "d18_st15": "living de alto padrão com TV grande embutida num painel de madeira nogueira, altura correta em relação ao sofá de linho, luz quente indireta, tapete claro; tela da TV apagada, sem textos.",
+  "d18_c1": "sala de home cinema de alto padrão totalmente escura, só a luz da tela grande iluminando poltronas reclináveis de couro escuro em dois níveis, paredes revestidas de tecido grafite, degraus com LED baixo; tela com imagem abstrata de paisagem, sem textos.",
+  "d18_c2": "close lateral de uma cortina blackout de tecido grosso grafite fechada sobre uma janela, frestas totalmente vedadas pelo trilho embutido no forro, sala de cinema em penumbra com luz quente baixa.",
+  "d18_c3": "close de painéis acústicos de tecido em tons de cinza e verde musgo instalados na parede de uma sala de cinema de alto padrão, com ripas de madeira entre eles, luz rasante destacando a textura do tecido.",
+  "d18_c4": "close de uma porta acústica pesada de madeira escura estofada com vedação de borracha no batente, maçaneta de metal escovado, corredor de casa de alto padrão com luz quente.",
+  "d18_c5": "forro de gesso aberto durante a obra mostrando cabos de som e de rede perfeitamente organizados e clipados em eletrocalha, caixa de som de embutir redonda já posicionada no recorte, tudo limpo e impecável, luz de obra suave e quente.",
+  "d18_st21": "terraço de cobertura de alto padrão à noite com sofá de área externa, uma tela de cinema ao ar livre mostrando imagem abstrata de show com luzes, mesa com taças, cidade iluminada ao fundo; sem pessoas, sem textos.",
+  "r18_antes": "living e cozinha integrados de um apartamento de alto padrão no fim da tarde, VISTO DA PORTA DE ENTRADA, com TODAS as luzes acesas, a TV ligada com imagem colorida, o ar-condicionado com LED aceso, a cortina aberta, a luz da cozinha acesa — a casa está vazia e tudo ficou ligado; sem pessoas.",
+  "r18_keypad": "close de um dedo (sem rosto) tocando uma tecla de um keypad de vidro preto elegante com 4 teclas retroiluminadas, instalado na parede ao lado da porta de entrada de um apartamento de alto padrão; sem letras nem ícones legíveis.",
+  "r18_celular": "close de uma mão (sem rosto) segurando um celular no elevador de um prédio de alto padrão, a tela mostra um app minimalista de automação com um grande botão circular verde aceso, sem letras nem números legíveis.",
+  "r18_final": "fachada de um prédio residencial de alto padrão no litoral à noite, vista de baixo, com um único apartamento completamente apagado e com a cortina fechada entre outros iluminados, céu azul profundo; sem textos."
+ },
+ "edit_de_r18_antes": {
+  "r18_depois": "Agora gere a MESMA imagem, exatamente o mesmo enquadramento, mesmo apartamento e mesmos móveis, mas com TUDO desligado: todas as luzes apagadas, TV desligada (tela preta), ar-condicionado desligado sem LED, cortina blackout fechada, só uma luz bem fraca e quente de balizador perto do chão para dar leitura. Mesma qualidade ultrarrealista, sem textos, sem pessoas."
+ }
+}

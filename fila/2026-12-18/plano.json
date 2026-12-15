@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-18",
+ "obs": "Produção diária 15/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d18_*, r18_*; prompts_chatgpt/2026-12-15_lote.json; script planob/dia_1812_ia.py). 09h caminho com balizadores; feed CINEMA projetor que some no forro; 15h enquete altura da TV; carrossel SOM home cinema \"4 detalhes\"; 21h enquete filme ou show. 12h REEL padrão 06/12 AUTOMAÇÃO cena \"Saí de casa\" (animacoes/reel_sai_de_casa/montar.py: closes ChatGPT, antes→depois do MESMO apartamento gerado como edição, sem voz, sem efeitos, música Club Love — Everet Almond com o drop no toque da tecla, 12,8 s, −13,0 LUFS). 4º Reel da semana 14–20/12.",
+ "musica_reel": "12h: Club Love — Everet Almond (YouTube Audio Library, Dance & Electronic; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "O projetor some no forro. 🎬\n\nNa hora do filme, um elevador motorizado desce o projetor de um alçapão no gesso. Acabou a sessão, ele sobe e o teto volta a ser só gesso liso — nada pendurado no meio da sala. Precisa ser previsto no projeto: altura do forro, ventilação e o cabo certo até o ponto.\n\nVocê esconderia o projetor? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#HomeCinema #CinemaEmCasa #Projetor #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 1500,
+   "legenda": "Saiu e deixou tudo ligado? 🏠\n\nCom a cena \"Saí de casa\", uma tecla ao lado da porta apaga as luzes, desliga TV e ar-condicionado e fecha as cortinas de uma vez. Esqueceu? Dá pra fazer o mesmo pelo app, do elevador ou de qualquer lugar. Isso se define no projeto, junto com os pontos de luz e as cortinas.\n\nSalve para conferir no seu projeto.\nComenta: tecla ou app?\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #SmartHome #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "4 detalhes que fazem a sala virar cinema. 🎞️\n\nA tela grande é só o começo. O que muda a experiência:\n\n1. Escuro de verdade: cortina blackout com trilho no forro, sem fresta.\n2. Tratamento acústico: painéis de tecido nas paredes certas tiram o eco e deixam o diálogo limpo.\n3. Isolamento: porta pesada com vedação — o filme não acorda a casa.\n4. Tudo na obra: cabos e caixas definidos antes do gesso.\n\nSalve para conferir na sua sala. Qual desses falta aí? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#HomeCinema #TratamentoAcustico #CinemaEmCasa #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
