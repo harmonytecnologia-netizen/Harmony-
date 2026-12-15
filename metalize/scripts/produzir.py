@@ -1,5 +1,4 @@
 """Produz a fila da Metalize (@metalize.metalurgica): fila/AAAA-MM-DD/plano.json + artes.
-import sys as _s; _s.exit("BLOQUEADO 15/12/2026 (João): produzir.py gera arte 3D, que NÃO pode ser publicada. Use fotos do ChatGPT (ver README).")
 uso: python3 metalize/scripts/produzir.py [--dias 4] [--data AAAA-MM-DD] [--forcar]
 Frequência (pedido do João, 24/11/2026):
   09h: 3 stories | 15h: 3 stories | 20h: 1 story (convite/pergunta)
@@ -7,6 +6,8 @@ Frequência (pedido do João, 24/11/2026):
   Qua: carrossel | Sex: feed — sempre às 20h, com o story do post.
 Não publica: quem publica são as tarefas agendadas.
 """
+import sys as _s; _s.exit("BLOQUEADO 15/12/2026 (João): produzir.py gera arte 3D, que NÃO pode ser publicada. Use fotos do ChatGPT (ver README).")
+
 import json, os, sys, datetime, random, textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
