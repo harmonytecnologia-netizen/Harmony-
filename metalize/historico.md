@@ -19,3 +19,4 @@ data | hora | ação | pauta | media id
 2026-12-15 | 07h | story | c19 Ferrugem precisa de água e ar | 18122083378789979
 2026-12-15 | 07h | story | a19 Confira antes de fechar | 18510374821101302
 2026-12-15 | 07h | story | d10 Pilar que aparece | 17998999818025649 (1ª tentativa deu erro "mídia não encontrada", saiu na 2ª)
+2026-12-15 | 07h35 | destaques | NÃO FEITO: navegador do app Claude logado na MOVE (@move.s.a), não na Metalize. Pendentes: c19 Ferrugem (18122083378789979) e a19 Confira antes de fechar (18510374821101302) → Dicas (criar); d10 Pilar que aparece (17998999818025649) → Vigas. João avisado no celular.
