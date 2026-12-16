@@ -114,7 +114,7 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
     <label>Sua cor</label>
     <div class="chips" id="chips2"></div>
     <div class="row" style="margin-top:10px"><button class="btn alt" id="bCal">Calibrar minha cor</button></div>
-    <div class="small" id="calInfo">Aponte a câmera para a sua camiseta (bem de perto) e toque em calibrar.</div>
+    <div class="small" id="calInfo">Obrigatório para o acerto funcionar: aponte a câmera para a sua camiseta (bem de perto, ou peça para um amigo apontar) e toque em calibrar. Vale qualquer cor, até preta ou branca.</div>
     <div id="hostOpts">
       <label>Tempo de partida</label>
       <div class="seg" id="segDur"></div>
@@ -401,7 +401,7 @@ function samplePx(x,y,w,h){
   const vw=video.videoWidth,vh=video.videoHeight;x=Math.max(0,x);y=Math.max(0,y);w=Math.min(w,vw-x);h=Math.min(h,vh-y);
   if(w<4||h<4)return [];
   sx.drawImage(video,x,y,w,h,0,0,48,48);const d=sx.getImageData(0,0,48,48).data,out=[];
-  for(let i=0;i<d.length;i+=4)out.push(hsv(d[i],d[i+1],d[i+2]));return out;
+  for(let i=0;i<d.length;i+=4){const q=hsv(d[i],d[i+1],d[i+2]);q.push(d[i],d[i+1],d[i+2]);out.push(q)}return out;
 }
 const hd=(a,b)=>{const x=Math.abs(a-b)%360;return x>180?360-x:x};
 const hueOf=p=>p.hue??CBY[p.color].h;
@@ -409,6 +409,23 @@ function matchColor(px,cands){
   let best=null,bf=0;
   for(const c of cands){const h=hueOf(c);let n=0;for(const [ph,s,v] of px)if(s>.3&&v>.17&&hd(ph,h)<20)n++;const f=n/px.length;if(f>bf){bf=f;best=c}}
   return bf>.08?best:null;
+}
+
+// cor completa (Lab): funciona até com camiseta preta, branca ou cinza
+function lab(r,g,b){const f=c=>{c/=255;return c>.04045?((c+.055)/1.055)**2.4:c/12.92};const R=f(r),G2=f(g),B=f(b);
+  let x=(R*.4124+G2*.3576+B*.1805)/.95047,y=R*.2126+G2*.7152+B*.0722,z=(R*.0193+G2*.1192+B*.9505)/1.08883;
+  const t=v=>v>.008856?Math.cbrt(v):7.787*v+16/116;x=t(x);y=t(y);z=t(z);return [116*y-16,500*(x-y),200*(y-z)]}
+function hexLab(h){return lab(parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16))}
+function medLab(px){const L=[],A=[],B=[];for(const q of px){const v=lab(q[3],q[4],q[5]);L.push(v[0]);A.push(v[1]);B.push(v[2])}const md=a=>{a.sort((x,y)=>x-y);return a[a.length>>1]};return [md(L),md(A),md(B)]}
+const refOf=p=>Array.isArray(p.ref)&&p.ref.length===3?p.ref:hexLab(CBY[p.color].hex);
+const dLab=(u,v)=>Math.hypot((u[0]-v[0])*.5,u[1]-v[1],u[2]-v[2]);
+function identify(px,cands){
+  if(!px.length||!cands.length)return null;
+  if(cands.length===1)return cands[0];                       // só 1 adversário: quem estiver na mira é ele
+  const strong=matchColor(px,cands.filter(c=>!Array.isArray(c.ref)));if(strong)return strong;
+  const m=medLab(px),ds=cands.map(c=>[dLab(m,refOf(c)),c]).sort((a,b)=>a[0]-b[0]);
+  const [d1,c1]=ds[0],d2=ds[1]?ds[1][0]:999;
+  return (d1<45||d2-d1>15)?c1:null;
 }
 function dominantHue(px){
   const bins=new Array(36).fill(0);let n=0;for(const [h,s,v] of px)if(s>.3&&v>.17){bins[Math.floor(h/10)%36]++;n++}
@@ -457,9 +474,9 @@ function pushState(){broadcast(stateMsg())}
 function freeColor(want,id){const used=new Set(Object.values(G.players).filter(p=>p.id!==id).map(p=>p.color));if(!used.has(want))return want;return (COLORS.find(c=>!used.has(c.k))||{k:want}).k}
 function hostHandle(id,m){
   const P=G.players;
-  if(m.t==='hello'){P[id]={id,name:String(m.name||'Jogador').slice(0,14),color:freeColor(CBY[m.color]?m.color:'azul',id),hue:typeof m.hue==='number'?m.hue:null,hp:G.settings.hp,kills:0,deaths:0,alive:true,respawnAt:0,protectUntil:0};pushState();return}
+  if(m.t==='hello'){P[id]={id,name:String(m.name||'Jogador').slice(0,14),color:freeColor(CBY[m.color]?m.color:'azul',id),hue:typeof m.hue==='number'?m.hue:null,ref:(Array.isArray(m.ref)&&m.ref.length===3&&m.ref.every(Number.isFinite))?m.ref:null,hp:G.settings.hp,kills:0,deaths:0,alive:true,respawnAt:0,protectUntil:0};pushState();return}
   const p=P[id];if(!p)return;
-  if(m.t==='upd'){if(m.color&&CBY[m.color])p.color=freeColor(m.color,id);if('hue' in m)p.hue=typeof m.hue==='number'?m.hue:null;pushState();return}
+  if(m.t==='upd'){if(m.color&&CBY[m.color])p.color=freeColor(m.color,id);if('hue' in m)p.hue=typeof m.hue==='number'?m.hue:null;if('ref' in m)p.ref=(Array.isArray(m.ref)&&m.ref.length===3&&m.ref.every(Number.isFinite))?m.ref.map(v=>Math.round(v*10)/10):null;pushState();return}
   if(m.t==='shot'){
     if(G.phase!=='play'||!p.alive)return;
     const tg=Object.values(P).find(q=>q.color===m.color&&q.id!==id);
@@ -520,14 +537,14 @@ async function createRoom(){
   });
   net.peer.on('disconnected',()=>{try{net.peer.reconnect()}catch(e){}});
   G={phase:'lobby',players:{},settings:{dur:300,hp:100},endsAt:0,endsLocal:0};
-  hostHandle(net.myId,{t:'hello',name:me.name,color:me.color,hue:me.hue});
+  hostHandle(net.myId,{t:'hello',name:me.name,color:me.color,hue:me.hue,ref:me.ref||null});
 }
 async function joinRoom(code){
   const p=await newPeer();net.peer=p;net.isHost=false;net.myId=p.id;net.code=code;
   await new Promise((res,rej)=>{
     const c=p.connect(PREFIX+code,{reliable:true});const to=setTimeout(()=>rej(new Error('Sala '+code+' não respondeu. Confira o código e se estão no mesmo Wi-Fi.')),12000);
     p.on('error',e=>{clearTimeout(to);rej(e.type==='peer-unavailable'?new Error('Sala '+code+' não encontrada.'):e)});
-    c.on('open',()=>{clearTimeout(to);net.hostConn=c;c.send({t:'hello',name:me.name,color:me.color,hue:me.hue});res()});
+    c.on('open',()=>{clearTimeout(to);net.hostConn=c;c.send({t:'hello',name:me.name,color:me.color,hue:me.hue,ref:me.ref||null});res()});
     c.on('data',clientHandle);
     c.on('close',()=>{if(net.hostConn===c){leave();$('menuErr').textContent='A sala foi fechada ou a conexão caiu.'}});
   });
@@ -548,7 +565,7 @@ function renderLobby(){
   if(!$('lobby').classList.contains('on'))return;
   $('lCode').textContent=net.code||'----';
   const ps=Object.values(G.players);
-  $('plist').innerHTML=ps.map(p=>`<div class="pl"><span class="dot" style="background:${CBY[p.color].hex};color:${CBY[p.color].hex}"></span>${esc(p.name)}<span class="tag">${p.id===net.myId?'você':''}${p.hue!=null?' · calibrado':''}</span></div>`).join('')||'<div class="small">Conectando…</div>';
+  $('plist').innerHTML=ps.map(p=>`<div class="pl"><span class="dot" style="background:${CBY[p.color].hex};color:${CBY[p.color].hex}"></span>${esc(p.name)}<span class="tag">${p.id===net.myId?'você':''}${Array.isArray(p.ref)?' · calibrado ✓':' · sem calibrar'}</span></div>`).join('')||'<div class="small">Conectando…</div>';
   drawChips($('chips2'),new Set(ps.filter(p=>p.id!==net.myId).map(p=>p.color)));
   $('hostOpts').style.display=net.isHost?'':'none';$('bStart').style.display=net.isHost?'':'none';$('waitMsg').style.display=net.isHost?'none':'';
   seg($('segDur'),DURS,G.settings.dur,'dur');seg($('segHp'),HPS,G.settings.hp,'hp');
@@ -556,14 +573,15 @@ function renderLobby(){
 $('bCopy').onclick=async()=>{const u=location.origin+location.pathname+'?sala='+net.code;try{await navigator.clipboard.writeText(u);$('bCopy').textContent='Link copiado!'}catch(e){$('bCopy').textContent=u}setTimeout(()=>$('bCopy').textContent='Copiar link da sala',2500)};
 $('bCal').onclick=()=>{
   if(!camOn){$('calInfo').textContent='A câmera não está ligada.';return}
-  const vw=video.videoWidth,vh=video.videoHeight,s=Math.min(vw,vh)*.3;const h=dominantHue(samplePx(vw/2-s/2,vh/2-s/2,s,s));
-  if(h==null){$('calInfo').textContent='Não vi uma cor forte. Chegue mais perto da camiseta e acenda a luz.';return}
-  const near=COLORS.reduce((a,c)=>hd(c.h,h)<hd(a.h,h)?c:a);
-  if(near.k!==me.color&&hd(near.h,h)<25){$('calInfo').textContent='Isso parece '+near.n+', não '+CBY[me.color].n+'. Troque a cor acima se for o caso.'}
-  else{$('calInfo').textContent='Cor calibrada ✓ (tom '+h+'°)'}
-  me.hue=h;send({t:'upd',hue:h});
+  const vw=video.videoWidth,vh=video.videoHeight,sz=Math.min(vw,vh)*.3,px=samplePx(vw/2-sz/2,vh/2-sz/2,sz,sz);
+  if(!px.length){$('calInfo').textContent='A câmera ainda não está pronta. Tente de novo.';return}
+  const ref=medLab(px),h=dominantHue(px);me.ref=ref;me.hue=h;
+  const ps=Object.values(G.players).filter(p=>p.id!==net.myId&&Array.isArray(p.ref));
+  const close=ps.find(p=>dLab(ref,p.ref)<25);
+  $('calInfo').textContent=close?'Calibrado ✓, mas sua camiseta parece muito com a de '+close.name+'. Troquem de camiseta para o jogo não confundir.':'Calibrado ✓ O jogo já sabe a cor da sua camiseta.';
+  send({t:'upd',hue:h,ref});
 };
-$('bStart').onclick=()=>{if(Object.keys(G.players).length<2){$('lobbyErr').textContent='Precisa de pelo menos 2 jogadores. Os amigos entram pelo código.';return}$('lobbyErr').textContent='';hostStart()};
+$('bStart').onclick=()=>{if(Object.keys(G.players).length<2){$('lobbyErr').textContent='Precisa de pelo menos 2 jogadores. Os amigos entram pelo código.';return}const nc=Object.values(G.players).filter(p=>!Array.isArray(p.ref)).map(p=>p.name);if(nc.length&&Object.keys(G.players).length>2&&!$('bStart').dataset.ok){$('bStart').dataset.ok=1;$('lobbyErr').textContent='Falta calibrar: '+nc.join(', ')+'. Toque de novo para começar mesmo assim.';return}$('lobbyErr').textContent='';hostStart()};
 $('bLeave').onclick=leave;
 
 // ---------- menu actions ----------
@@ -684,8 +702,8 @@ function shootOnce(){
   if(!box){if(!W.auto)toast('Errou',500);return true}
   const px=samplePx(box.originX+box.width*.28,box.originY+box.height*.2,box.width*.44,box.height*.35);
   const cands=net.solo?COLORS.map(c=>({color:c.k,hue:null,name:c.n})):Object.values(G.players).filter(q=>q.id!==net.myId);
-  const hit=matchColor(px,cands);
-  if(!hit){if(!W.auto)toast('Acertou alguém sem cor de time',900);return true}
+  const hit=identify(px,cands.filter(q=>net.solo||q.alive!==false));
+  if(!hit){if(!W.auto)toast('Acertou alguém, mas não reconheci a camiseta',900);return true}
   if(net.solo){sfx.hit();const x=$('hitX');x.classList.remove('show');void x.offsetWidth;x.classList.add('show');toast('Acertou camiseta '+CBY[hit.color].n,700);return true}
   send({t:'shot',color:hit.color,w:wep});return true;
 }
@@ -783,7 +801,7 @@ function showEnd(){
 }
 $('bAgain').onclick=()=>{if(!net.isHost)return;G.phase='lobby';pushState()};
 
-window.__lt={get G(){return G},set G(v){G=v},net,hostHandle,clientHandle,hostStart,matchColor,dominantHue,hsv,COLORS};
+window.__lt={get G(){return G},set G(v){G=v},net,hostHandle,clientHandle,hostStart,matchColor,dominantHue,hsv,COLORS,identify,medLab,lab};
 }
 </script>
 </body>
