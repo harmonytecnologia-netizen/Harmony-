@@ -33,3 +33,4 @@ data | hora | ação | pauta | media id
 2026-12-16 | 06h30 | story (foto ChatGPT) | aluguel de munck, botão MUNCK → Nossos serviços | 17981792631171852
 2026-12-16 | 06h30 | feed (foto ChatGPT, rótulo IA) | barracão sob medida visto de dentro | 18053519540827598
 2026-12-16 | 06h30 | story do feed | barracão sob medida → Barracões | 18117762293218638
+2026-12-16 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes: poste de concreto 17951614092364847 e story do feed 18117762293218638 → Barracões; ralo em cúpula 18138772270866410 → Calhas; pergunta portão de correr 17961965916267557 → Portões; munck 17981792631171852 → Nossos serviços. João avisado no celular.
