@@ -20,8 +20,6 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-of
 .btn.hot{background:var(--hot);color:#fff}
 input{min-height:48px;width:100%;border-radius:14px;border:1px solid #2a3450;background:#0c1220;padding:0 14px;font-size:16px}
 #cam{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;background:#000;z-index:0}
-#toon{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:none;transition:transform .2s;pointer-events:none}
-body[data-v=jogo].playing #toon{display:block}
 #fx{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
 .screen{position:fixed;inset:0;z-index:5;display:none;overflow:auto;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 .screen.on{display:block}
@@ -39,7 +37,6 @@ label{display:block;font-size:13px;color:var(--dim);margin:14px 0 6px;font-weigh
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
-<canvas id="toon"></canvas>
 <canvas id="fx"></canvas>
 
 <style>
@@ -168,24 +165,12 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
 #dead h2{font-size:46px;margin:0;color:var(--hot)}
 #dead p{margin:6px 0 0;font-size:20px}
 #bQuit{position:absolute;right:max(12px,env(safe-area-inset-right));top:calc(max(10px,env(safe-area-inset-top)) + 64px);min-height:40px;padding:0 12px;background:rgba(26,34,54,.7);font-size:13px}
-body.gray #cam,body.gray #toon{filter:grayscale(1) brightness(.6)}
+body.gray #cam{filter:grayscale(1) brightness(.6)}
 #gunWrap{position:absolute;left:50%;bottom:0;width:min(78vw,60vh,560px);transform:translateX(-50%);pointer-events:none;transition:transform .22s ease,bottom .22s ease,opacity .22s}
 #gunKick{transform-origin:50% 100%}
 #gunKick.kick{animation:kick var(--kd,.09s) ease-out}
 @keyframes kick{0%{transform:none}30%{transform:translate(var(--kx,0px),var(--ky,14px)) rotate(var(--kr,0deg)) scale(1.04)}100%{transform:none}}
 @media (orientation:portrait){#gunWrap{width:96vw;bottom:0}}
-#amb{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s}
-body[data-v=noite] #cam{filter:grayscale(1) brightness(1.5) contrast(1.25) sepia(1) hue-rotate(65deg) saturate(3.2)}
-body[data-v=noite] #amb{opacity:1;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 4px),radial-gradient(circle,transparent 45%,rgba(0,20,0,.9) 100%)}
-body[data-v=termica] #cam{filter:grayscale(1) contrast(1.6) invert(1) sepia(1) saturate(6) hue-rotate(160deg) brightness(1.05)}
-body[data-v=termica] #amb{opacity:1;background:radial-gradient(circle,transparent 55%,rgba(0,0,40,.75) 100%)}
-body[data-v=guerra] #cam{filter:sepia(.55) contrast(1.3) saturate(.65) brightness(.8)}
-body[data-v=guerra] #amb{opacity:1;background:radial-gradient(60% 40% at 20% 30%,rgba(120,110,100,.35),transparent 70%),radial-gradient(50% 40% at 80% 60%,rgba(90,85,80,.35),transparent 70%),radial-gradient(circle,transparent 40%,rgba(20,10,0,.85) 100%);animation:smoke 9s ease-in-out infinite alternate}
-@keyframes smoke{0%{background-position:0 0,0 0,0 0}100%{background-position:60px -30px,-50px 20px,0 0}}
-body[data-v=apoc] #cam{filter:sepia(.9) saturate(2.2) hue-rotate(-20deg) contrast(1.3) brightness(.85)}
-body[data-v=apoc] #amb{opacity:1;background:linear-gradient(180deg,rgba(255,90,0,.25),transparent 40%,rgba(80,10,0,.5)),radial-gradient(circle,transparent 45%,rgba(30,0,0,.85) 100%)}
-#vis{position:absolute;left:max(12px,env(safe-area-inset-left));top:calc(max(10px,env(safe-area-inset-top)) + 64px);min-height:40px;padding:0 12px;background:rgba(26,34,54,.7);font-size:13px}
-#play.ads #vis{display:none}
 #gun{position:relative}#gun .wi{display:none;width:100%;height:auto;filter:drop-shadow(0 -4px 18px rgba(0,0,0,.5))}#gun .wi.on{display:block}#gunSvg{display:block;width:100%}#gun.img #gunSvg{display:none}#gun .w{display:none}#gun .w.on{display:inline}
 #gun>.mf{display:none}#gun.img>.mf{display:block}#gun>.mf{position:absolute;left:var(--mx,50%);top:var(--my,0%);width:46%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,#fffbe0 0,#ffd23f 18%,rgba(255,122,26,.8) 38%,rgba(255,61,0,0) 70%);mix-blend-mode:screen;pointer-events:none}
 body[data-glow=ciano] #gun>.mf{background:radial-gradient(circle,#fff 0,#9ff8ff 18%,rgba(43,240,255,.8) 38%,rgba(0,140,255,0) 70%)}
@@ -213,7 +198,6 @@ body[data-glow=ciano] #gun>.mf{background:radial-gradient(circle,#fff 0,#9ff8ff 
 
 </style>
 <section id="play" class="screen">
-  <div id="amb"></div>
   <div id="muzzle"></div>
   <div id="scope" aria-hidden="true">
     <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet"><circle cx="100" cy="100" r="62" fill="none" stroke="#000" stroke-width="2"/><path d="M100 20v60M100 120v60M20 100h60M120 100h60" stroke="#000" stroke-width="1.2"/><path d="M100 86v8M100 106v8M86 100h8M106 100h8" stroke="#ff2d55" stroke-width="1.4"/><circle cx="100" cy="100" r="1.8" fill="#ff2d55"/></svg>
@@ -311,7 +295,6 @@ body[data-glow=ciano] #gun>.mf{background:radial-gradient(circle,#fff 0,#9ff8ff 
   </div>
   <div id="dead"><div><h2 class="mono">ELIMINADO</h2><p id="deadMsg"></p></div></div>
   <button id="bQuit">Sair</button>
-  <button id="vis">Visão: Normal</button>
 </section>
 
 <style>
@@ -358,7 +341,7 @@ let G={phase:'menu',players:{},settings:{dur:300,hp:100},endsLocal:0};
 let reloading=false,lastShot=0;
 
 // ---------- screens ----------
-function show(id){for(const s of document.querySelectorAll('.screen'))s.classList.toggle('on',s.id===id);document.body.classList.toggle('playing',id==='play');try{toonSync()}catch(e){}}
+function show(id){for(const s of document.querySelectorAll('.screen'))s.classList.toggle('on',s.id===id);document.body.classList.toggle('playing',id==='play');}
 function toast(t,ms=1400){const el=$('toast');el.textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>el.textContent='',ms)}
 
 // ---------- color chips ----------
@@ -378,7 +361,7 @@ async function startCamera(){
   if(camOn)return true;
   if(!navigator.mediaDevices?.getUserMedia){throw new Error('Este navegador não libera a câmera. Use Chrome ou Safari atualizado.')}
   const s=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}},audio:false});
-  video.srcObject=s;await video.play().catch(()=>{});camOn=true;try{toonSync()}catch(e){}return true;
+  video.srcObject=s;await video.play().catch(()=>{});camOn=true;return true;
 }
 function loadDetector(){
   if(detLoading)return detLoading;
@@ -708,9 +691,9 @@ async function applyZoom(){
   const track=video.srcObject?.getVideoTracks?.()[0],cap=track?.getCapabilities?.();
   const z=ads?zoomLv:1;$('zoomVal').textContent=z.toFixed(1)+'x';
   if(cap&&cap.zoom&&cap.zoom.max>cap.zoom.min){
-    try{const v=Math.min(cap.zoom.max,Math.max(cap.zoom.min,cap.zoom.min*z));await track.applyConstraints({advanced:[{zoom:v}]});hwZoom=true;video.style.transform='';toon.style.transform='';return}catch(e){}
+    try{const v=Math.min(cap.zoom.max,Math.max(cap.zoom.min,cap.zoom.min*z));await track.applyConstraints({advanced:[{zoom:v}]});hwZoom=true;video.style.transform='';return}catch(e){}
   }
-  hwZoom=false;video.style.transform=z>1?`scale(${z})`:'';toon.style.transform=video.style.transform;
+  hwZoom=false;video.style.transform=z>1?`scale(${z})`:'';
 }
 function setAds(on){ads=on;$('play').classList.toggle('ads',on);$('aim').setAttribute('aria-pressed',on);applyZoom()}
 $('aim').addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();setAds(!ads)});
@@ -747,50 +730,6 @@ addEventListener('keydown',e=>{if(!$('play').classList.contains('on')||e.target.
 addEventListener('keyup',e=>{if($('play').classList.contains('on'))stopTrigger()});
 $('bQuit').onclick=()=>{stopTrigger();setAds(false);leave()};
 
-// ---------- visão "Jogo": desenho estilo videogame na placa de vídeo ----------
-const toon=$('toon');let tg=null,tProg,tTex,tU={},toonOn=false,lastF=0,slow=0,fpsT=[];
-function initToon(){
-  if(tg)return true;tg=toon.getContext('webgl',{antialias:false,alpha:false,preserveDrawingBuffer:false});if(!tg)return false;
-  const vs='attribute vec2 p;varying vec2 u;void main(){u=p*.5+.5;u.y=1.-u.y;gl_Position=vec4(p,0,1);}';
-  const fs=`precision mediump float;varying vec2 u;uniform sampler2D t;uniform vec2 px;uniform vec4 m;
-  vec3 B(vec2 q){return (texture2D(t,q).rgb*4.+texture2D(t,q+vec2(px.x,0.)).rgb+texture2D(t,q-vec2(px.x,0.)).rgb+texture2D(t,q+vec2(0.,px.y)).rgb+texture2D(t,q-vec2(0.,px.y)).rgb)/8.;}
-  float L(vec2 q){return dot(B(q),vec3(.299,.587,.114));}
-  void main(){vec2 q=u*m.xy+m.zw;vec2 o=px*1.6;
-   float a=L(q+o*vec2(-1,-1)),b=L(q+o*vec2(0,-1)),c=L(q+o*vec2(1,-1)),d=L(q+o*vec2(-1,0)),f=L(q+o*vec2(1,0)),g=L(q+o*vec2(-1,1)),h=L(q+o*vec2(0,1)),i=L(q+o*vec2(1,1));
-   float gx=-a-2.*d-g+c+2.*f+i,gy=-a-2.*b-c+g+2.*h+i,e=smoothstep(.32,.62,sqrt(gx*gx+gy*gy));
-   vec3 col=B(q);float l=dot(col,vec3(.299,.587,.114));
-   float ql=(floor(l*4.+.5)/4.)*.85+.12;vec3 ch=col/max(l,.04);
-   vec3 c2=clamp(ch*ql,0.,1.);float g2=dot(c2,vec3(.333));c2=clamp(mix(vec3(g2),c2,1.45),0.,1.);
-   gl_FragColor=vec4(mix(c2,vec3(.05,.04,.06),e),1.);}`;
-  const sh=(t,src)=>{const o=tg.createShader(t);tg.shaderSource(o,src);tg.compileShader(o);return o};
-  tProg=tg.createProgram();tg.attachShader(tProg,sh(tg.VERTEX_SHADER,vs));tg.attachShader(tProg,sh(tg.FRAGMENT_SHADER,fs));tg.linkProgram(tProg);
-  if(!tg.getProgramParameter(tProg,tg.LINK_STATUS)){tg=null;return false}
-  tg.useProgram(tProg);const bf=tg.createBuffer();tg.bindBuffer(tg.ARRAY_BUFFER,bf);tg.bufferData(tg.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),tg.STATIC_DRAW);
-  const loc=tg.getAttribLocation(tProg,'p');tg.enableVertexAttribArray(loc);tg.vertexAttribPointer(loc,2,tg.FLOAT,false,0,0);
-  tTex=tg.createTexture();tg.bindTexture(tg.TEXTURE_2D,tTex);
-  for(const [k,v] of [[tg.TEXTURE_MIN_FILTER,tg.LINEAR],[tg.TEXTURE_MAG_FILTER,tg.LINEAR],[tg.TEXTURE_WRAP_S,tg.CLAMP_TO_EDGE],[tg.TEXTURE_WRAP_T,tg.CLAMP_TO_EDGE]])tg.texParameteri(tg.TEXTURE_2D,k,v);
-  tU.px=tg.getUniformLocation(tProg,'px');tU.m=tg.getUniformLocation(tProg,'m');return true;
-}
-function toonFrame(now){
-  if(!toonOn)return;requestAnimationFrame(toonFrame);
-  if(now-lastF<30||video.readyState<2)return;
-  if(lastF){const dt=now-lastF;fpsT.push(dt);if(fpsT.length>30)fpsT.shift();const avg=fpsT.reduce((a,b)=>a+b,0)/fpsT.length;
-    if(fpsT.length>=30&&avg>70){if(++slow>20){setVis(0);toast('Visão Jogo desligada para não travar o celular',2500);return}}else slow=0}
-  lastF=now;
-  const W=Math.round(innerWidth*Math.min(devicePixelRatio,2)*.6),H=Math.round(innerHeight*Math.min(devicePixelRatio,2)*.6);
-  if(toon.width!==W||toon.height!==H){toon.width=W;toon.height=H}
-  tg.viewport(0,0,W,H);tg.bindTexture(tg.TEXTURE_2D,tTex);
-  try{tg.texImage2D(tg.TEXTURE_2D,0,tg.RGB,tg.RGB,tg.UNSIGNED_BYTE,video);if(tg.getError()){throw 0}}catch(e){setVis(0);toast('Visão Jogo não funcionou neste celular');return}
-  const vw=video.videoWidth,vh=video.videoHeight,va=vw/vh,sa=W/H;let sx=1,sy=1;if(va>sa)sx=sa/va;else sy=va/sa;
-  tg.uniform4f(tU.m,sx,sy,(1-sx)/2,(1-sy)/2);tg.uniform2f(tU.px,1.4/vw,1.4/vh);tg.drawArrays(tg.TRIANGLE_STRIP,0,4);
-}
-function toonSync(){
-  const want=document.body.dataset.v==='jogo'&&camOn&&document.body.classList.contains('playing');
-  if(want&&!toonOn){if(!initToon()){setVis(0);toast('Este celular não suporta a Visão Jogo');return}toonOn=true;lastF=0;slow=0;fpsT=[];requestAnimationFrame(toonFrame)}
-  if(!want)toonOn=false;
-}
-
-
 // ---------- vigia da câmera: se a imagem congelar, religa sozinho ----------
 let lastCT=-1,stuck=0,restarting=false;
 setInterval(async()=>{
@@ -810,12 +749,6 @@ setInterval(async()=>{
 },1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&camOn){lastCT=-1;stuck=0;video.play().catch(()=>{})}});
 
-// ---------- visões (filtros de ambiente) ----------
-const VIS=[['','Normal'],['jogo','Jogo'],['noite','Noturna'],['termica','Térmica'],['guerra','Guerra'],['apoc','Apocalipse']];
-let visI=0;try{visI=+(localStorage.getItem('lt-vis2')||0)%VIS.length}catch(e){}
-function setVis(i){visI=i;document.body.dataset.v=VIS[i][0];toonSync();$('vis').textContent='Visão: '+VIS[i][1];try{localStorage.setItem('lt-vis2',i)}catch(e){}}
-$('vis').addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();setVis((visI+1)%VIS.length);play(SND.swap,.5)});
-setVis(visI);
 for(const im of document.querySelectorAll('#gun .wi'))im.addEventListener('load',()=>{if(im.dataset.w===wep&&$('play').classList.contains('on'))setWep(wep,true)});
 
 
