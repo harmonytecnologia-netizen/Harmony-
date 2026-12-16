@@ -21,7 +21,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-of
 input{min-height:48px;width:100%;border-radius:14px;border:1px solid #2a3450;background:#0c1220;padding:0 14px;font-size:16px}
 #cam{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;background:#000;z-index:0}
 #toon{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:none;transition:transform .2s;pointer-events:none}
-body[data-v=jogo] #toon{display:block}
+body[data-v=jogo].playing #toon{display:block}
 #fx{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
 .screen{position:fixed;inset:0;z-index:5;display:none;overflow:auto;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 .screen.on{display:block}
@@ -354,7 +354,7 @@ let G={phase:'menu',players:{},settings:{dur:300,hp:100},endsLocal:0};
 let reloading=false,lastShot=0;
 
 // ---------- screens ----------
-function show(id){for(const s of document.querySelectorAll('.screen'))s.classList.toggle('on',s.id===id)}
+function show(id){for(const s of document.querySelectorAll('.screen'))s.classList.toggle('on',s.id===id);document.body.classList.toggle('playing',id==='play');try{toonSync()}catch(e){}}
 function toast(t,ms=1400){const el=$('toast');el.textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>el.textContent='',ms)}
 
 // ---------- color chips ----------
@@ -732,20 +732,40 @@ function toonFrame(now){
   const W=Math.round(innerWidth*Math.min(devicePixelRatio,2)*.6),H=Math.round(innerHeight*Math.min(devicePixelRatio,2)*.6);
   if(toon.width!==W||toon.height!==H){toon.width=W;toon.height=H}
   tg.viewport(0,0,W,H);tg.bindTexture(tg.TEXTURE_2D,tTex);
-  try{tg.texImage2D(tg.TEXTURE_2D,0,tg.RGB,tg.RGB,tg.UNSIGNED_BYTE,video)}catch(e){return}
+  try{tg.texImage2D(tg.TEXTURE_2D,0,tg.RGB,tg.RGB,tg.UNSIGNED_BYTE,video);if(tg.getError()){throw 0}}catch(e){setVis(0);toast('Visão Jogo não funcionou neste celular');return}
   const vw=video.videoWidth,vh=video.videoHeight,va=vw/vh,sa=W/H;let sx=1,sy=1;if(va>sa)sx=sa/va;else sy=va/sa;
   tg.uniform4f(tU.m,sx,sy,(1-sx)/2,(1-sy)/2);tg.uniform2f(tU.px,1.4/vw,1.4/vh);tg.drawArrays(tg.TRIANGLE_STRIP,0,4);
 }
 function toonSync(){
-  const want=document.body.dataset.v==='jogo'&&camOn;
+  const want=document.body.dataset.v==='jogo'&&camOn&&document.body.classList.contains('playing');
   if(want&&!toonOn){if(!initToon()){setVis(0);toast('Este celular não suporta a Visão Jogo');return}toonOn=true;lastF=0;slow=0;fpsT=[];requestAnimationFrame(toonFrame)}
   if(!want)toonOn=false;
 }
 
+
+// ---------- vigia da câmera: se a imagem congelar, religa sozinho ----------
+let lastCT=-1,stuck=0,restarting=false;
+setInterval(async()=>{
+  if(!camOn||restarting||document.hidden)return;
+  if(video.paused){video.play().catch(()=>{})}
+  const tr=video.srcObject?.getVideoTracks?.()[0];
+  const ct=video.currentTime;
+  if(ct===lastCT||!tr||tr.readyState==='ended'||tr.muted){stuck++}else stuck=0;
+  lastCT=ct;
+  if(stuck>=3){
+    restarting=true;stuck=0;
+    try{video.srcObject?.getTracks().forEach(t=>t.stop())}catch(e){}
+    camOn=false;
+    try{await startCamera();if(ads)applyZoom()}catch(e){toast('A câmera parou. Toque na tela para religar.',3000)}
+    restarting=false;
+  }
+},1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&camOn){lastCT=-1;stuck=0;video.play().catch(()=>{})}});
+
 // ---------- visões (filtros de ambiente) ----------
 const VIS=[['','Normal'],['jogo','Jogo'],['noite','Noturna'],['termica','Térmica'],['guerra','Guerra'],['apoc','Apocalipse']];
-let visI=0;try{visI=+(localStorage.getItem('lt-vis')||0)%VIS.length}catch(e){}
-function setVis(i){visI=i;document.body.dataset.v=VIS[i][0];toonSync();$('vis').textContent='Visão: '+VIS[i][1];try{localStorage.setItem('lt-vis',i)}catch(e){}}
+let visI=0;try{visI=+(localStorage.getItem('lt-vis2')||0)%VIS.length}catch(e){}
+function setVis(i){visI=i;document.body.dataset.v=VIS[i][0];toonSync();$('vis').textContent='Visão: '+VIS[i][1];try{localStorage.setItem('lt-vis2',i)}catch(e){}}
 $('vis').addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();setVis((visI+1)%VIS.length);play(SND.swap,.5)});
 setVis(visI);
 for(const im of document.querySelectorAll('#gun .wi'))im.addEventListener('load',()=>{if(im.dataset.w===wep&&$('play').classList.contains('on'))setWep(wep,true)});
