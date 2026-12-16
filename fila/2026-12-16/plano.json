@@ -57,5 +57,11 @@
    "acao": "create_story",
    "arquivo": "story_21h_1.jpg"
   }
- ]
+ ],
+ "publicado_09h": true,
+ "publicado_12h": true,
+ "publicado_15h": true,
+ "publicado_19h": true,
+ "publicado_21h": true,
+ "obs_publicacao": "16/12 ~09h (Brasília): João trocou o Windsor para a MOVE; tudo de hoje publicado de uma vez manualmente pelo Claude no chat."
 }
