@@ -29,7 +29,7 @@ body[data-v=jogo].playing #toon{display:block}
 .row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 140px}
 label{display:block;font-size:13px;color:var(--dim);margin:14px 0 6px;font-weight:600}
 .chips{display:grid;grid-template-columns:repeat(6,minmax(0,52px));gap:10px;justify-content:space-between}
-.chip{aspect-ratio:1;border-radius:50%;border:3px solid transparent;min-height:0;padding:0}
+.chip{aspect-ratio:1;border-radius:50%;border:3px solid transparent;min-height:0;padding:0;color:#000;font-family:'Chakra Petch',sans-serif;font-size:20px;font-weight:700}
 .chip[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.25)}
 .chip:disabled{opacity:.25}
 .small{font-size:13px;color:var(--dim)}
@@ -69,7 +69,7 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
   <div class="card">
     <label for="name">Seu nome</label>
     <input id="name" maxlength="14" placeholder="Ex.: João" autocomplete="nickname">
-    <label>Cor da sua camiseta</label>
+    <label>Sua cor e número do alvo</label>
     <div class="chips" id="chips"></div>
     <div class="row" style="margin-top:18px">
       <button class="btn" id="bCreate">Criar sala</button>
@@ -84,11 +84,11 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
     <details>
       <summary>Como jogar</summary>
       <ol>
-        <li>Cada jogador veste uma camiseta lisa de uma cor diferente (vermelho, laranja, amarelo, verde, azul ou roxo) e escolhe essa cor aqui.</li>
+        <li>Cada jogador escolhe uma cor. O número na bolinha é o <b>número do alvo</b> dele.</li>
+        <li>Abra <a href="alvos.html" target="_blank" style="color:#2bf0ff">alvos para imprimir</a>, imprima o seu e prenda no peito (e outro nas costas, se quiser). Não precisa de camiseta de cor.</li>
         <li>Um cria a sala; os outros digitam o código. Melhor todo mundo no mesmo Wi-Fi.</li>
-        <li>Mire no peito do amigo e toque na tela (ou no botão de tiro). O jogo vê a pessoa pela câmera e reconhece a cor da camiseta.</li>
-        <li>Na sala, use "Calibrar minha cor": aponte a câmera para a sua camiseta. Isso deixa o acerto mais preciso com a luz da sua casa.</li>
-        <li>Prenda o celular num suporte de arma AR (tem barato em loja online) para ficar igual ao vídeo. Um gatilho Bluetooth também funciona.</li>
+        <li>Mire no alvo do amigo e atire. Jogando em 2, qualquer tiro na pessoa conta, mesmo sem alvo.</li>
+        <li>Alvo impresso funciona até uns 4 metros. Luz boa ajuda.</li>
       </ol>
     </details>
   </div>
@@ -111,10 +111,11 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
     <div class="row"><button class="btn alt" id="bCopy">Copiar link da sala</button></div>
     <label>Jogadores</label>
     <div class="plist" id="plist"></div>
-    <label>Sua cor</label>
+    <label>Sua cor e número do alvo</label>
+    <div class="small" id="myAlvo"></div>
     <div class="chips" id="chips2"></div>
-    <div class="row" style="margin-top:10px"><button class="btn alt" id="bCal">Calibrar minha cor</button></div>
-    <div class="small" id="calInfo">Obrigatório para o acerto funcionar: aponte a câmera para a sua camiseta (bem de perto, ou peça para um amigo apontar) e toque em calibrar. Vale qualquer cor, até preta ou branca.</div>
+    <div class="row" style="margin-top:10px"><button class="btn alt" id="bCal">Calibrar minha roupa (opcional)</button></div>
+    <div class="small" id="calInfo">Opcional: se alguém estiver sem o alvo impresso, o jogo tenta reconhecer pela roupa. Aponte a câmera para a roupa da pessoa e toque em calibrar.</div>
     <div id="hostOpts">
       <label>Tempo de partida</label>
       <div class="seg" id="segDur"></div>
@@ -331,6 +332,8 @@ body[data-glow=ciano] #gun>.mf{background:radial-gradient(circle,#fff 0,#9ff8ff 
 </section>
 
 <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="vendor/cv.js"></script>
+<script src="vendor/aruco.js"></script>
 <script type="module">
 {
 const $=id=>document.getElementById(id);
@@ -359,7 +362,7 @@ function toast(t,ms=1400){const el=$('toast');el.textContent=t;clearTimeout(toas
 
 // ---------- color chips ----------
 function drawChips(el,taken){
-  el.innerHTML=COLORS.map(c=>`<button class="chip" data-k="${c.k}" style="background:${c.hex}" aria-label="${c.n}" aria-pressed="${c.k===me.color}" ${taken&&taken.has(c.k)&&c.k!==me.color?'disabled':''}></button>`).join('');
+  el.innerHTML=COLORS.map((c,i)=>`<button class="chip" data-k="${c.k}" style="background:${c.hex}" aria-label="${c.n}, alvo ${i+1}" aria-pressed="${c.k===me.color}" ${taken&&taken.has(c.k)&&c.k!==me.color?'disabled':''}>${i+1}</button>`).join('');
 }
 function bindChips(el,onPick){el.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b||b.disabled)return;me.color=b.dataset.k;me.hue=null;save();onPick()})}
 $('name').value=me.name;
@@ -564,8 +567,9 @@ function seg(el,opts,cur,key){el.innerHTML=opts.map(([v,l])=>`<button data-v="${
 function renderLobby(){
   if(!$('lobby').classList.contains('on'))return;
   $('lCode').textContent=net.code||'----';
+  $('myAlvo').innerHTML='Seu alvo é o <b>Nº '+(COLORS.findIndex(c=>c.k===me.color)+1)+'</b>. Imprima em <a href="alvos.html" target="_blank" style="color:#2bf0ff">alvos para imprimir</a> e prenda no peito.';
   const ps=Object.values(G.players);
-  $('plist').innerHTML=ps.map(p=>`<div class="pl"><span class="dot" style="background:${CBY[p.color].hex};color:${CBY[p.color].hex}"></span>${esc(p.name)}<span class="tag">${p.id===net.myId?'você':''}${Array.isArray(p.ref)?' · calibrado ✓':' · sem calibrar'}</span></div>`).join('')||'<div class="small">Conectando…</div>';
+  $('plist').innerHTML=ps.map(p=>`<div class="pl"><span class="dot" style="background:${CBY[p.color].hex};color:${CBY[p.color].hex}"></span>${esc(p.name)}<span class="tag">${p.id===net.myId?'você · ':''}alvo ${markerOf(p)}${Array.isArray(p.ref)?' · cor calibrada':''}</span></div>`).join('')||'<div class="small">Conectando…</div>';
   drawChips($('chips2'),new Set(ps.filter(p=>p.id!==net.myId).map(p=>p.color)));
   $('hostOpts').style.display=net.isHost?'':'none';$('bStart').style.display=net.isHost?'':'none';$('waitMsg').style.display=net.isHost?'none':'';
   seg($('segDur'),DURS,G.settings.dur,'dur');seg($('segHp'),HPS,G.settings.hp,'hp');
@@ -581,7 +585,7 @@ $('bCal').onclick=()=>{
   $('calInfo').textContent=close?'Calibrado ✓, mas sua camiseta parece muito com a de '+close.name+'. Troquem de camiseta para o jogo não confundir.':'Calibrado ✓ O jogo já sabe a cor da sua camiseta.';
   send({t:'upd',hue:h,ref});
 };
-$('bStart').onclick=()=>{if(Object.keys(G.players).length<2){$('lobbyErr').textContent='Precisa de pelo menos 2 jogadores. Os amigos entram pelo código.';return}const nc=Object.values(G.players).filter(p=>!Array.isArray(p.ref)).map(p=>p.name);if(nc.length&&Object.keys(G.players).length>2&&!$('bStart').dataset.ok){$('bStart').dataset.ok=1;$('lobbyErr').textContent='Falta calibrar: '+nc.join(', ')+'. Toque de novo para começar mesmo assim.';return}$('lobbyErr').textContent='';hostStart()};
+$('bStart').onclick=()=>{if(Object.keys(G.players).length<2){$('lobbyErr').textContent='Precisa de pelo menos 2 jogadores. Os amigos entram pelo código.';return}const nc=Object.values(G.players).filter(p=>!Array.isArray(p.ref)).map(p=>p.name);if(false){$('bStart').dataset.ok=1;$('lobbyErr').textContent='Falta calibrar: '+nc.join(', ')+'. Toque de novo para começar mesmo assim.';return}$('lobbyErr').textContent='';hostStart()};
 $('bLeave').onclick=leave;
 
 // ---------- menu actions ----------
@@ -598,6 +602,29 @@ $('bJoin').onclick=async()=>{const code=$('code').value.replace(/\D/g,'');if(cod
 $('bSolo').onclick=async()=>{try{await prep();net.solo=true;net.myId='solo';G={phase:'play',players:{solo:{id:'solo',name:me.name,color:me.color,hue:me.hue,hp:100,kills:0,deaths:0,alive:true}},settings:{dur:0,hp:100},endsLocal:0};enterPlay();toast('Treino: mire em alguém e atire',2500)}catch(e){$('menuErr').textContent=errText(e)}};
 function leaveSilently(){try{net.peer?.destroy()}catch(e){}Object.assign(net,{peer:null,isHost:false,conns:new Map(),hostConn:null,myId:null,solo:false})}
 $('code').addEventListener('keydown',e=>{if(e.key==='Enter')$('bJoin').click()});
+
+
+// ---------- alvos impressos (marcadores) : jeito mais garantido de saber quem foi atingido ----------
+const markerOf=p=>COLORS.findIndex(c=>c.k===p.color)+1;   // Vermelho=1, Laranja=2 ... Roxo=6
+let arDet=null;const mc=document.createElement('canvas'),mctx=mc.getContext('2d',{willReadFrequently:true});
+function markerNearCenter(box){
+  if(!window.AR||video.readyState<2)return null;
+  if(!arDet){try{arDet=new AR.Detector({dictionaryName:'ARUCO_MIP_36h12'})}catch(e){return null}}
+  const vw=video.videoWidth,vh=video.videoHeight;let x,y,w,h;
+  if(box){x=box.originX-box.width*.1;y=box.originY-box.height*.05;w=box.width*1.2;h=box.height*1.1}
+  else{const s=Math.min(vw,vh)*.6;x=vw/2-s/2;y=vh/2-s/2;w=s;h=s}
+  x=Math.max(0,x);y=Math.max(0,y);w=Math.min(w,vw-x);h=Math.min(h,vh-y);if(w<20||h<20)return null;
+  const sc=Math.min(1,720/Math.max(w,h));mc.width=Math.round(w*sc);mc.height=Math.round(h*sc);
+  mctx.drawImage(video,x,y,w,h,0,0,mc.width,mc.height);
+  let ms=[];try{ms=arDet.detect(mctx.getImageData(0,0,mc.width,mc.height))}catch(e){return null}
+  const cx=vw/2,cy=vh/2;let best=null,bd=1e9;
+  for(const m of ms){if(m.id<1||m.id>COLORS.length)continue;
+    const pts=m.corners.map(c=>[x+c.x/sc,y+c.y/sc]),mx=pts.reduce((a,p)=>a+p[0],0)/4,my=pts.reduce((a,p)=>a+p[1],0)/4;
+    const size=Math.hypot(pts[0][0]-pts[2][0],pts[0][1]-pts[2][1]);
+    const d=Math.hypot(mx-cx,my-cy),lim=box?1e9:Math.max(size*2.5,vw*.07);   // dentro da pessoa: vale; sem pessoa: tem que estar perto da mira
+    if(d<lim&&d<bd){bd=d;best=m.id}}
+  return best;
+}
 
 // ---------- weapons ----------
 const WEAPONS={
@@ -697,14 +724,14 @@ function shootOnce(){
   const sc=$('scope');sc.classList.remove('kick');void sc.offsetWidth;sc.classList.add('kick');
   const mz=$('muzzle');mz.classList.remove('on');void mz.offsetWidth;mz.classList.add('on');
   if(ammoBy[wep]===0)setTimeout(reload,250);renderHud();
-  if(!detector){toast('A IA de mira ainda está carregando');return true}
-  const box=(W.auto&&performance.now()-lockedAt<160)?locked:targetAtCenter(detect());
-  if(!box){if(!W.auto)toast('Errou',500);return true}
-  const px=samplePx(box.originX+box.width*.28,box.originY+box.height*.2,box.width*.44,box.height*.35);
-  const cands=net.solo?COLORS.map(c=>({color:c.k,hue:null,name:c.n})):Object.values(G.players).filter(q=>q.id!==net.myId);
-  const hit=identify(px,cands.filter(q=>net.solo||q.alive!==false));
-  if(!hit){if(!W.auto)toast('Acertou alguém, mas não reconheci a camiseta',900);return true}
-  if(net.solo){sfx.hit();const x=$('hitX');x.classList.remove('show');void x.offsetWidth;x.classList.add('show');toast('Acertou camiseta '+CBY[hit.color].n,700);return true}
+  const box=!detector?null:(W.auto&&performance.now()-lockedAt<160)?locked:targetAtCenter(detect());
+  const cands=(net.solo?COLORS.map(c=>({color:c.k,hue:null,name:c.n})):Object.values(G.players).filter(q=>q.id!==net.myId)).filter(q=>net.solo||q.alive!==false);
+  const mid=markerNearCenter(box);let hit=mid?cands.find(q=>markerOf(q)===mid):null;
+  if(!hit&&mid&&net.solo===false){if(!W.auto)toast('Alvo '+mid+' não está na partida',900)}
+  if(!hit&&!box){if(!W.auto)toast('Errou',500);return true}
+  if(!hit){const px=samplePx(box.originX+box.width*.28,box.originY+box.height*.2,box.width*.44,box.height*.35);hit=identify(px,cands)}
+  if(!hit){if(!W.auto)toast('Acertou alguém, mas não vi o alvo dele',900);return true}
+  if(net.solo){sfx.hit();const x=$('hitX');x.classList.remove('show');void x.offsetWidth;x.classList.add('show');toast((mid?'Acertou o Alvo '+mid+' · ':'Acertou ')+CBY[hit.color].n,700);return true}
   send({t:'shot',color:hit.color,w:wep});return true;
 }
 function startTrigger(){audio();buildSounds();trigger=true;const W=WEAPONS[wep];if(!shootOnce()||!W.auto)return;clearInterval(autoT);autoT=setInterval(()=>{if(!trigger||!shootOnce())stopTrigger()},W.rate)}
@@ -801,7 +828,7 @@ function showEnd(){
 }
 $('bAgain').onclick=()=>{if(!net.isHost)return;G.phase='lobby';pushState()};
 
-window.__lt={get G(){return G},set G(v){G=v},net,hostHandle,clientHandle,hostStart,matchColor,dominantHue,hsv,COLORS,identify,medLab,lab};
+window.__lt={get G(){return G},set G(v){G=v},net,hostHandle,clientHandle,hostStart,matchColor,dominantHue,hsv,COLORS,identify,medLab,lab,markerNearCenter};
 }
 </script>
 </body>

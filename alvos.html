@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alvos do Laser Tag AR</title>
+<style>
+body{margin:0;font:16px/1.4 system-ui,sans-serif;color:#111;background:#fff}
+header{padding:16px;max-width:900px;margin:0 auto}
+h1{margin:0 0 6px;font-size:26px}
+button{font:inherit;font-weight:700;min-height:46px;padding:0 18px;border:0;border-radius:12px;background:#0aa;color:#fff;cursor:pointer}
+.sheet{page-break-after:always;break-after:page;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:96vh;padding:16px;box-sizing:border-box}
+.sheet svg{width:min(17cm,88vw);height:auto;display:block}
+.lab{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:28px;font-weight:800}
+.dot{width:28px;height:28px;border-radius:50%}
+@media print{header{display:none}.sheet{min-height:100vh}}
+</style>
+</head>
+<body>
+<header>
+<h1>Alvos para imprimir</h1>
+<p>Imprima uma folha por jogador (folha A4, sem "ajustar à página" cortando a borda branca) e prenda no peito com fita ou alfinete. Quem escolheu a cor <b>Vermelho</b> no jogo usa o Alvo 1, <b>Laranja</b> o Alvo 2, e assim por diante. Dá para colocar um nas costas também. Não dobre o quadrado e deixe a borda branca em volta.</p>
+<button onclick="print()">Imprimir</button>
+</header>
+<main id="m"></main>
+<script src="vendor/cv.js"></script>
+<script src="vendor/aruco.js"></script>
+<script>
+{
+const C=[['Vermelho','#ff2d3d'],['Laranja','#ff8a1f'],['Amarelo','#ffe11f'],['Verde','#25e06b'],['Azul','#2f7bff'],['Roxo','#a14dff']];
+const d=new AR.Dictionary('ARUCO_MIP_36h12');
+document.getElementById('m').innerHTML=C.map(([n,h],i)=>`<section class="sheet">${d.generateSVG(i+1).replace('<svg ','<svg shape-rendering="crispEdges" ')}<div class="lab"><span class="dot" style="background:${h}"></span>Alvo ${i+1} · ${n}</div></section>`).join('');
+}
+</script>
+</body>
+</html>
