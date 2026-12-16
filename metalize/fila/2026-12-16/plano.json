@@ -1,7 +1,36 @@
 {
  "data": "2026-12-16",
  "conta": "17841449079341071",
- "09h": [],
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão: poste de concreto até 8 m como coluna (topo + ponto)",
+   "destaque": "Barracões",
+   "media_id": "17951614092364847"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: ralo em cúpula no bocal segura folhas (faixa + ponto)",
+   "destaque": "Calhas",
+   "media_id": "18138772270866410"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "pergunta: o que mais dá problema no portão de correr (lista + comenta)",
+   "destaque": "Portões",
+   "media_id": "17961965916267557"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "aluguel de munck: içamento na obra (faixa + botão MUNCK)",
+   "destaque": "Nossos serviços",
+   "media_id": "17981792631171852"
+  }
+ ],
  "15h": [],
  "20h": [],
  "itens_3d_bloqueados": {
@@ -66,5 +95,18 @@
    }
   ]
  },
- "bloqueio": "BLOQUEADO 15/12 (João): itens 3D/fundos/produzir.py NÃO podem ser publicados. Só fotos ultrarrealistas do ChatGPT."
+ "bloqueio": "BLOQUEADO 15/12 (João): itens 3D/fundos/produzir.py NÃO podem ser publicados. Só fotos ultrarrealistas do ChatGPT.",
+ "post": {
+  "acao": "create_image_post",
+  "arquivo": "composto no navegador (ChatGPT + foto/ov_feed.png)",
+  "pauta": "feed: barracão sob medida visto de dentro (trator e plantadeira)",
+  "is_ai_generated": true,
+  "media_id": "18053519540827598",
+  "story_do_post": {
+   "destaque": "Barracões",
+   "media_id": "18117762293218638"
+  }
+ },
+ "publicado_09h": true,
+ "publicado_20h": true
 }

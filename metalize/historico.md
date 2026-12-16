@@ -27,3 +27,9 @@ data | hora | ação | pauta | media id
 2026-12-15 | 08h40 | story (foto ChatGPT) | pergunta: telha comum x isotérmica → Coberturas | 18121204343605298
 2026-12-15 | 08h45 | fila 15/12 (15h, 20h) e 16/12 inteira BLOQUEADAS (eram 3D com "Imagem ilustrativa") | carrossel guarda-corpo 16/12 não sai | —
 2026-12-16 | 05h45 | preparação (sem publicar) | Drive: pasta "Metalize para postar" não encontrada, nenhuma foto/vídeo real novo. Pautas novas: 10 stories (d27–d30, a39–a40, c39, p27, t23–t24) e 5 Reels no modelo do barracão (r01 calha em 4 etapas, r02 barracão de máquinas, r03 solda 3 dicas, r04 telha comum x sanduíche, r05 portão que pesa) | —
+2026-12-16 | 06h30 | story (foto ChatGPT) | barracão: poste de concreto até 8 m como coluna → Barracões | 17951614092364847
+2026-12-16 | 06h30 | story (foto ChatGPT) | calha: ralo em cúpula no bocal segura folhas → Calhas | 18138772270866410
+2026-12-16 | 06h30 | story (foto ChatGPT) | pergunta: o que mais dá problema no portão de correr → Portões | 17961965916267557
+2026-12-16 | 06h30 | story (foto ChatGPT) | aluguel de munck, botão MUNCK → Nossos serviços | 17981792631171852
+2026-12-16 | 06h30 | feed (foto ChatGPT, rótulo IA) | barracão sob medida visto de dentro | 18053519540827598
+2026-12-16 | 06h30 | story do feed | barracão sob medida → Barracões | 18117762293218638
