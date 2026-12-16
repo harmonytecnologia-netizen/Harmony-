@@ -164,15 +164,15 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
 #dead p{margin:6px 0 0;font-size:20px}
 #bQuit{position:absolute;right:max(12px,env(safe-area-inset-right));top:calc(max(10px,env(safe-area-inset-top)) + 64px);min-height:40px;padding:0 12px;background:rgba(26,34,54,.7);font-size:13px}
 body.gray #cam{filter:grayscale(1) brightness(.6)}
-#gunWrap{position:absolute;right:-8vw;bottom:-6vh;width:min(68vw,150vh,600px);pointer-events:none;transform:rotate(-13deg);transform-origin:90% 90%;transition:transform .22s ease,bottom .22s ease,opacity .22s}
-#gunKick{transform-origin:80% 80%}
-@media (orientation:portrait){#gunWrap{width:118vw;right:-34vw;bottom:9vh}}
+#gunWrap{position:absolute;left:50%;bottom:0;width:min(78vw,62vh,520px);transform:translateX(-42%);pointer-events:none;transition:transform .22s ease,bottom .22s ease,opacity .22s}
+#gunKick{transform-origin:50% 100%}
 #gunKick.kick{animation:kick var(--kd,.09s) ease-out}
-@keyframes kick{0%{transform:translate(0,0) rotate(0)}30%{transform:translate(var(--kx,16px),var(--ky,10px)) rotate(var(--kr,4deg))}100%{transform:translate(0,0) rotate(0)}}
+@keyframes kick{0%{transform:none}30%{transform:translate(var(--kx,0px),var(--ky,14px)) rotate(var(--kr,0deg)) scale(1.04)}100%{transform:none}}
+@media (orientation:portrait){#gunWrap{width:92vw;bottom:6vh}}
 #gun .w{display:none}#gun .w.on{display:inline}
 #gun .mf{opacity:0}#gunKick.kick .mf{animation:mf .07s}
 @keyframes mf{0%{opacity:1}100%{opacity:0}}
-#gunWrap.swap{transform:rotate(10deg) translateY(60%)}
+#gunWrap.swap{transform:translateX(-42%) translateY(70%)}
 #play.ads #gunWrap{bottom:-60vh;opacity:0}
 #scope{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .2s;background:radial-gradient(circle at 50% 50%,transparent 0 31vmin,rgba(0,0,0,.92) calc(31vmin + 2px))}
 #scope svg{position:absolute;left:50%;top:50%;width:62vmin;height:62vmin;transform:translate(-50%,-50%)}
@@ -199,69 +199,64 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
     <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet"><circle cx="100" cy="100" r="62" fill="none" stroke="#000" stroke-width="2"/><path d="M100 20v60M100 120v60M20 100h60M120 100h60" stroke="#000" stroke-width="1.2"/><path d="M100 86v8M100 106v8M86 100h8M106 100h8" stroke="#ff2d55" stroke-width="1.4"/><circle cx="100" cy="100" r="1.8" fill="#ff2d55"/></svg>
   </div>
   <div id="gunWrap" aria-hidden="true"><div id="gunKick">
-    <svg id="gun" viewBox="0 0 600 320">
+    <svg id="gun" viewBox="0 0 400 420">
       <defs>
-        <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a505c"/><stop offset=".5" stop-color="#2a2e36"/><stop offset="1" stop-color="#15181d"/></linearGradient>
-        <linearGradient id="poly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3e46"/><stop offset="1" stop-color="#1b1e23"/></linearGradient>
-        <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b0652c"/><stop offset=".6" stop-color="#7c3f17"/><stop offset="1" stop-color="#4e260c"/></linearGradient>
-        <linearGradient id="glove" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3328"/><stop offset="1" stop-color="#1d1913"/></linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1d22"/><stop offset=".5" stop-color="#4c535f"/><stop offset="1" stop-color="#1a1d22"/></linearGradient>
+        <linearGradient id="steelD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2e36"/><stop offset="1" stop-color="#111317"/></linearGradient>
+        <linearGradient id="poly" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#16181c"/><stop offset=".5" stop-color="#3a3f48"/><stop offset="1" stop-color="#16181c"/></linearGradient>
+        <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4e260c"/><stop offset=".5" stop-color="#b56a2e"/><stop offset="1" stop-color="#4e260c"/></linearGradient>
+        <linearGradient id="glove" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4033"/><stop offset="1" stop-color="#1d1913"/></linearGradient>
         <radialGradient id="fl"><stop offset="0" stop-color="#fffbe0"/><stop offset=".35" stop-color="#ffd23f"/><stop offset=".7" stop-color="#ff7a1a" stop-opacity=".8"/><stop offset="1" stop-color="#ff3d00" stop-opacity="0"/></radialGradient>
+        <g id="rhand"><path d="M250 330Q305 326 330 372L346 420H204Q214 372 250 330Z" fill="url(#glove)"/><path d="M246 318Q262 298 266 266Q272 254 282 264Q280 306 262 342Z" fill="url(#glove)"/><path d="M232 370q40 -8 82 4M226 398q44 -8 98 4" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/></g>
       </defs>
       <g class="w" data-w="pistola">
-        <g class="mf" transform="translate(120 104)"><circle r="46" fill="url(#fl)"/><path d="M0 0L-80 -8L-60 0L-80 8Z M0 0L-40 -34L-34 -10Z M0 0L-40 34L-34 10Z" fill="#ffe680"/></g>
-        <rect x="128" y="92" width="22" height="24" rx="3" fill="#111"/>
-        <path d="M150 76H468Q484 76 484 92V134H150Z" fill="url(#steel)"/>
-        <path d="M420 82v46M432 82v46M444 82v46M456 82v46" stroke="#111" stroke-width="3"/>
-        <rect x="160" y="66" width="12" height="12" fill="#222"/><rect x="452" y="64" width="22" height="14" fill="#222"/>
-        <path d="M172 134H470V164H172Z" fill="url(#poly)"/>
-        <path d="M300 164Q300 210 342 210H378V164" fill="none" stroke="#1b1e23" stroke-width="10"/>
-        <path d="M352 164q4 26-6 34" stroke="#555" stroke-width="7" fill="none" stroke-linecap="round"/>
-        <path d="M384 160H470L510 290Q512 302 500 302H424Q412 302 410 290Z" fill="url(#poly)"/>
-        <path d="M368 170Q360 150 392 146H486Q506 150 512 176L540 300Q536 318 512 318H400Q380 318 378 296Z" fill="url(#glove)"/>
-        <path d="M380 210q30 -6 70 0M384 244q34 -6 76 0M390 278q34 -6 80 0" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <path d="M330 176Q350 170 372 180L376 206Q352 212 332 200Z" fill="url(#glove)"/>
+        <g class="mf" transform="translate(200 160)"><circle r="56" fill="url(#fl)"/><path d="M0 0L-8 -80L0 -60L8 -80Z M0 0L-44 -40L-14 -30Z M0 0L44 -40L14 -30Z" fill="#ffe680"/></g>
+        <path d="M138 344H262L226 172H174Z" fill="url(#steelD)"/>
+        <path d="M152 302H248L222 178H178Z" fill="url(#steel)"/>
+        <path d="M164 290l-2 10M176 290l-1 10M224 290l1 10M236 290l2 10" stroke="#111" stroke-width="3"/>
+        <ellipse cx="200" cy="178" rx="9" ry="4" fill="#050505"/>
+        <rect x="194" y="160" width="12" height="16" rx="2" fill="#15181d"/><circle cx="200" cy="166" r="2.5" fill="#25e06b"/>
+        <rect x="138" y="300" width="124" height="50" rx="6" fill="#1b1e23"/>
+        <path d="M152 306v38M164 306v38M176 306v38M224 306v38M236 306v38M248 306v38" stroke="#0a0b0d" stroke-width="4"/>
+        <path d="M146 284H178V302H146ZM222 284H254V302H222Z" fill="#111"/><circle cx="168" cy="293" r="2.5" fill="#25e06b"/><circle cx="232" cy="293" r="2.5" fill="#25e06b"/>
+        <path d="M150 350H250L262 420H138Z" fill="url(#poly)"/>
+        <path d="M150 334Q96 334 74 384L62 420H198Q188 380 150 334Z" fill="url(#glove)"/>
+        <path d="M154 320Q138 298 132 268Q126 256 116 266Q120 308 140 344Z" fill="url(#glove)"/>
+        <path d="M86 398q44 -10 96 0" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <use href="#rhand"/>
       </g>
       <g class="w" data-w="m4">
-        <g class="mf" transform="translate(-4 104)"><circle r="54" fill="url(#fl)"/><path d="M0 0L-90 -10L-70 0L-90 10Z M0 0L-46 -40L-38 -12Z M0 0L-46 40L-38 12Z" fill="#ffe680"/></g>
-        <rect x="0" y="94" width="34" height="20" rx="3" fill="#15181d"/>
-        <rect x="30" y="98" width="86" height="12" fill="url(#steel)"/>
-        <path d="M118 66L130 66L136 86H112Z" fill="#1b1e23"/>
-        <rect x="110" y="84" width="158" height="48" rx="6" fill="url(#poly)"/>
-        <path d="M124 92h130M124 124h130" stroke="#111" stroke-width="4" stroke-dasharray="10 6"/>
-        <path d="M262 78H430V128H262Z" fill="url(#steel)"/>
-        <rect x="270" y="66" width="156" height="12" fill="#1b1e23"/>
-        <path d="M280 66v12M296 66v12M312 66v12M328 66v12M344 66v12M360 66v12M376 66v12M392 66v12M408 66v12" stroke="#000" stroke-width="3"/>
-        <rect x="300" y="30" width="74" height="36" rx="8" fill="#16191e"/><circle cx="337" cy="48" r="10" fill="#0a2a33" stroke="#2bf0ff" stroke-width="2"/>
-        <path d="M276 128H418V152H276Z" fill="url(#poly)"/>
-        <path d="M300 152H352L362 262H312Z" fill="url(#steel)"/>
-        <path d="M398 152H432L462 246H424Z" fill="url(#poly)"/>
-        <path d="M352 152Q352 186 384 186H398" fill="none" stroke="#1b1e23" stroke-width="8"/>
-        <rect x="428" y="94" width="60" height="20" fill="url(#steel)"/>
-        <path d="M480 80H596V176Q560 170 520 150L480 128Z" fill="url(#poly)"/>
-        <path d="M150 128Q170 116 214 120L250 128L254 170Q230 186 176 178Q150 170 150 150Z" fill="url(#glove)"/>
-        <path d="M168 150q30 -4 70 2" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <path d="M384 168Q380 146 410 144H446Q466 150 474 176L506 300Q502 318 478 318H420Q396 318 392 298Z" fill="url(#glove)"/>
-        <path d="M400 214q30 -6 66 0M404 248q34 -6 74 0" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <g class="mf" transform="translate(200 64)"><circle r="60" fill="url(#fl)"/><path d="M0 0L-9 -90L0 -66L9 -90Z M0 0L-50 -44L-16 -32Z M0 0L50 -44L16 -32Z" fill="#ffe680"/></g>
+        <rect x="192" y="58" width="16" height="22" rx="2" fill="#15181d"/>
+        <path d="M195 160H205L203 78H197Z" fill="url(#steel)"/>
+        <path d="M186 168H214L205 118H195Z" fill="#1b1e23"/><rect x="198" y="108" width="4" height="14" fill="#111"/>
+        <path d="M138 336H262L222 150H178Z" fill="url(#poly)"/>
+        <path d="M148 300h12M152 272h10M156 244h9M160 216h8M165 188h7M240 300h12M238 272h10M235 244h9M232 216h8M228 188h7" stroke="#0a0b0d" stroke-width="7"/>
+        <path d="M176 336H224L208 150H192Z" fill="#2a2e36"/>
+        <path d="M177 320h46M179 296h42M181 272h38M183 248h34M185 224h30M187 200h26M189 178h22M190 160h20" stroke="#0e1014" stroke-width="4"/>
+        <path d="M128 420H272L262 330H138Z" fill="url(#steel)"/>
+        <rect x="160" y="336" width="80" height="66" rx="12" fill="#14171b"/>
+        <circle cx="200" cy="366" r="27" fill="rgba(43,240,255,.18)" stroke="#05070a" stroke-width="8"/>
+        <circle cx="200" cy="366" r="3.5" fill="#ff2d55"/>
+        <rect x="244" y="350" width="10" height="22" rx="3" fill="#0a0b0d"/>
+        <path d="M56 300Q84 246 148 228Q170 224 174 244L164 296Q124 330 66 344Z" fill="url(#glove)"/>
+        <path d="M150 236q14 18 10 52M132 244q14 20 8 58" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <use href="#rhand" transform="translate(16 20)"/>
       </g>
       <g class="w" data-w="ak47">
-        <g class="mf" transform="translate(-4 104)"><circle r="60" fill="url(#fl)"/><path d="M0 0L-100 -12L-76 0L-100 12Z M0 0L-52 -44L-42 -12Z M0 0L-52 44L-42 12Z" fill="#ffe680"/></g>
-        <rect x="0" y="96" width="30" height="16" rx="2" fill="#15181d"/>
-        <rect x="26" y="100" width="120" height="9" fill="url(#steel)"/>
-        <path d="M42 76H52L56 100H40Z" fill="#1b1e23"/>
-        <rect x="120" y="84" width="140" height="13" fill="url(#steel)"/>
-        <path d="M138 82H258V100H138Z" fill="url(#wood)"/>
-        <path d="M128 100H262V128Q240 136 140 134Q128 132 128 120Z" fill="url(#wood)"/>
-        <path d="M256 84H432Q440 84 440 94V136H256Z" fill="url(#steel)"/>
-        <path d="M268 84Q330 70 432 84" fill="#2a2e36"/>
-        <path d="M276 76H300V86H276Z" fill="#1b1e23"/>
-        <path d="M300 134H350Q362 206 404 262L356 286Q314 214 300 134Z" fill="url(#steel)"/>
-        <path d="M352 136Q352 170 386 170H404" fill="none" stroke="#1b1e23" stroke-width="8"/>
-        <path d="M400 134H434L456 230H420Z" fill="url(#wood)"/>
-        <path d="M436 90H596V176Q520 160 436 138Z" fill="url(#wood)"/>
-        <path d="M150 128Q170 116 214 120L250 128L254 170Q230 186 176 178Q150 170 150 150Z" fill="url(#glove)"/>
-        <path d="M168 150q30 -4 70 2" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <path d="M384 160Q380 140 410 138H446Q466 144 474 170L506 300Q502 318 478 318H420Q396 318 392 298Z" fill="url(#glove)"/>
-        <path d="M400 210q30 -6 66 0M404 246q34 -6 74 0" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <g class="mf" transform="translate(200 66)"><circle r="66" fill="url(#fl)"/><path d="M0 0L-10 -96L0 -70L10 -96Z M0 0L-56 -48L-18 -34Z M0 0L56 -48L18 -34Z" fill="#ffe680"/></g>
+        <rect x="193" y="62" width="14" height="18" rx="2" fill="#15181d"/>
+        <path d="M196 172H204L202 78H198Z" fill="url(#steel)"/>
+        <path d="M188 134H212L207 100H193Z" fill="#1b1e23"/><path d="M193 104h14" stroke="#0a0a0a" stroke-width="5"/><rect x="198" y="106" width="4" height="16" fill="#0a0a0a"/>
+        <path d="M144 334H256L224 170H176Z" fill="url(#wood)"/>
+        <path d="M176 262H224L210 166H190Z" fill="url(#steel)"/>
+        <path d="M178 254H222L209 170H191Z" fill="url(#wood)" opacity=".95"/>
+        <path d="M176 262H224V282H176Z" fill="#1b1e23"/><path d="M190 262h20v10h-20z" fill="#0a0a0a"/>
+        <path d="M132 420L148 282Q200 266 252 282L268 420Z" fill="url(#steel)"/>
+        <path d="M150 300Q200 288 250 300M146 336Q200 324 254 336M142 372Q200 360 258 372" stroke="#16181c" stroke-width="3" fill="none"/>
+        <path d="M56 300Q84 246 150 230Q172 226 176 246L166 298Q124 332 66 346Z" fill="url(#glove)"/>
+        <path d="M152 238q14 18 10 52M134 246q14 20 8 58" stroke="#0e0c09" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <use href="#rhand" transform="translate(18 20)"/>
       </g>
     </svg>
   </div></div>
@@ -563,9 +558,9 @@ $('code').addEventListener('keydown',e=>{if(e.key==='Enter')$('bJoin').click()})
 
 // ---------- weapons ----------
 const WEAPONS={
- pistola:{n:'Pistola',mag:12,rate:230,auto:false,dmg:25,reload:1400,zmax:2.5,kick:{x:'10px',y:'16px',r:'-6deg',d:'.12s'}},
- m4:{n:'M4',mag:30,rate:95,auto:true,dmg:12,reload:2200,zmax:4,kick:{x:'14px',y:'8px',r:'2deg',d:'.08s'}},
- ak47:{n:'AK-47',mag:30,rate:115,auto:true,dmg:16,reload:2500,zmax:3.5,kick:{x:'20px',y:'12px',r:'4deg',d:'.1s'}}};
+ pistola:{n:'Pistola',mag:12,rate:230,auto:false,dmg:25,reload:1400,zmax:2.5,kick:{x:'0px',y:'10px',r:'0deg',d:'.12s'}},
+ m4:{n:'M4',mag:30,rate:95,auto:true,dmg:12,reload:2200,zmax:4,kick:{x:'2px',y:'14px',r:'1deg',d:'.08s'}},
+ ak47:{n:'AK-47',mag:30,rate:115,auto:true,dmg:16,reload:2500,zmax:3.5,kick:{x:'4px',y:'20px',r:'2deg',d:'.1s'}}};
 let wep=store.wep&&WEAPONS[store.wep]?store.wep:'m4';
 const ammoBy=Object.fromEntries(Object.keys(WEAPONS).map(k=>[k,WEAPONS[k].mag]));
 let trigger=false,autoT=null,ads=false,zoomLv=2,hwZoom=null;
