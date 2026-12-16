@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-19",
+ "obs": "Produção diária 16/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d19_*; prompts_chatgpt/2026-12-16_lote.json; script planob/dia_1912_ia.py). 09h piscina aquecida pelo app; feed SOM caixa de embutir no banheiro-spa; 15h enquete piscina ou praia; carrossel SEGURANÇA \"Viajou? A casa se cuida sozinha.\" (câmera com alerta, senha temporária, sensor de vazamento, simulação de presença); 21h enquete casa cheia ou a dois. Sem Reel: semana 14–20/12 já tem 4 Reels na fila (15, 16, 17, 18) — regra 4–5/semana e 'Reel fraco não vai ao ar'.",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Som no spa, sem caixinha. 🛁\n\nNo banheiro, a música vem do forro: uma caixa de embutir própria para umidade, pintada da cor do gesso, quase invisível. Sem caixinha Bluetooth em cima da bancada, sem fio, sem carregar nada. É só tocar no app e o banho ganha trilha. Precisa ser previsto antes do forro fechar.\n\nVocê ouviria música no banho? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#SomAmbiente #Sonorizacao #BanheiroDeLuxo #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Viajou? A casa se cuida sozinha. ✈️\n\nFim de ano é época de viagem. Com o projeto certo, a casa trabalha enquanto você está fora:\n\n1. Câmera com alerta: aviso no celular só quando importa, com a imagem na hora.\n2. Senha temporária: a fechadura abre só para quem rega as plantas ou limpa a piscina, no dia e hora combinados.\n3. Sensor de vazamento: detectou água no piso, o registro motorizado fecha e você recebe o aviso.\n4. Simulação de presença: luzes e cortinas mudam ao longo da noite como se tivesse gente em casa.\n\nSalve para conferir antes da próxima viagem. Qual desses a sua casa já tem? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #Seguranca #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
