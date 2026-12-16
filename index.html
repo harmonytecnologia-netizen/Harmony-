@@ -169,7 +169,21 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
 #gunKick.kick{animation:kick var(--kd,.09s) ease-out}
 @keyframes kick{0%{transform:none}30%{transform:translate(var(--kx,0px),var(--ky,14px)) rotate(var(--kr,0deg)) scale(1.04)}100%{transform:none}}
 @media (orientation:portrait){#gunWrap{width:92vw;bottom:6vh}}
-#gun .w{display:none}#gun .w.on{display:inline}
+#amb{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s}
+body[data-v=noite] #cam{filter:grayscale(1) brightness(1.5) contrast(1.25) sepia(1) hue-rotate(65deg) saturate(3.2)}
+body[data-v=noite] #amb{opacity:1;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 4px),radial-gradient(circle,transparent 45%,rgba(0,20,0,.9) 100%)}
+body[data-v=termica] #cam{filter:grayscale(1) contrast(1.6) invert(1) sepia(1) saturate(6) hue-rotate(160deg) brightness(1.05)}
+body[data-v=termica] #amb{opacity:1;background:radial-gradient(circle,transparent 55%,rgba(0,0,40,.75) 100%)}
+body[data-v=guerra] #cam{filter:sepia(.55) contrast(1.3) saturate(.65) brightness(.8)}
+body[data-v=guerra] #amb{opacity:1;background:radial-gradient(60% 40% at 20% 30%,rgba(120,110,100,.35),transparent 70%),radial-gradient(50% 40% at 80% 60%,rgba(90,85,80,.35),transparent 70%),radial-gradient(circle,transparent 40%,rgba(20,10,0,.85) 100%);animation:smoke 9s ease-in-out infinite alternate}
+@keyframes smoke{0%{background-position:0 0,0 0,0 0}100%{background-position:60px -30px,-50px 20px,0 0}}
+body[data-v=apoc] #cam{filter:sepia(.9) saturate(2.2) hue-rotate(-20deg) contrast(1.3) brightness(.85)}
+body[data-v=apoc] #amb{opacity:1;background:linear-gradient(180deg,rgba(255,90,0,.25),transparent 40%,rgba(80,10,0,.5)),radial-gradient(circle,transparent 45%,rgba(30,0,0,.85) 100%)}
+#vis{position:absolute;left:max(12px,env(safe-area-inset-left));top:calc(max(10px,env(safe-area-inset-top)) + 64px);min-height:40px;padding:0 12px;background:rgba(26,34,54,.7);font-size:13px}
+#play.ads #vis{display:none}
+#gun{position:relative}#gun .wi{display:none;width:100%;height:auto;filter:drop-shadow(0 -4px 18px rgba(0,0,0,.5))}#gun .wi.on{display:block}#gunSvg{display:block;width:100%}#gun.img #gunSvg{display:none}#gun .w{display:none}#gun .w.on{display:inline}
+#gun>.mf{display:none}#gun.img>.mf{display:block}#gun>.mf{position:absolute;left:var(--mx,50%);top:var(--my,0%);width:46%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,#fffbe0 0,#ffd23f 18%,rgba(255,122,26,.8) 38%,rgba(255,61,0,0) 70%);mix-blend-mode:screen;pointer-events:none}
+body[data-glow=ciano] #gun>.mf{background:radial-gradient(circle,#fff 0,#9ff8ff 18%,rgba(43,240,255,.8) 38%,rgba(0,140,255,0) 70%)}
 #gun .mf{opacity:0}#gunKick.kick .mf{animation:mf .07s}
 @keyframes mf{0%{opacity:1}100%{opacity:0}}
 #gunWrap.swap{transform:translateX(-42%) translateY(70%)}
@@ -194,12 +208,17 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
 
 </style>
 <section id="play" class="screen">
+  <div id="amb"></div>
   <div id="muzzle"></div>
   <div id="scope" aria-hidden="true">
     <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet"><circle cx="100" cy="100" r="62" fill="none" stroke="#000" stroke-width="2"/><path d="M100 20v60M100 120v60M20 100h60M120 100h60" stroke="#000" stroke-width="1.2"/><path d="M100 86v8M100 106v8M86 100h8M106 100h8" stroke="#ff2d55" stroke-width="1.4"/><circle cx="100" cy="100" r="1.8" fill="#ff2d55"/></svg>
   </div>
   <div id="gunWrap" aria-hidden="true"><div id="gunKick">
-    <svg id="gun" viewBox="0 0 400 420">
+    <div id="gun">
+      <img class="wi" data-w="pistola" src="gun_pistola.webp" alt="">
+      <img class="wi" data-w="m4" src="gun_fuzil.webp" alt="">
+      <img class="wi" data-w="ak47" src="gun_metra.webp" alt="">
+    <svg id="gunSvg" viewBox="0 0 400 420">
       <defs>
         <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1d22"/><stop offset=".5" stop-color="#4c535f"/><stop offset="1" stop-color="#1a1d22"/></linearGradient>
         <linearGradient id="steelD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2e36"/><stop offset="1" stop-color="#111317"/></linearGradient>
@@ -259,6 +278,8 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
         <use href="#rhand" transform="translate(18 20)"/>
       </g>
     </svg>
+      <div class="mf"></div>
+    </div>
   </div></div>
   <div id="flash"></div>
   <div class="hud" id="hTop">
@@ -277,7 +298,7 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
   <div id="zoomBox"><span class="mono" id="zoomVal">2.0x</span><input type="range" id="zoom" min="1.5" max="4" step="0.1" value="2" aria-label="Zoom da mira"></div>
   <div class="hud" id="hBot">
     <div id="ammoWrap">
-      <div id="weps"><button data-w="pistola">Pistola</button><button data-w="m4">M4</button><button data-w="ak47">AK-47</button></div>
+      <div id="weps"><button data-w="pistola">Pistola</button><button data-w="m4">Fuzil</button><button data-w="ak47">Metralhad.</button></div>
       <div id="ammo">12/12</div>
       <button id="reload">Recarregar</button>
     </div>
@@ -285,6 +306,7 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
   </div>
   <div id="dead"><div><h2 class="mono">ELIMINADO</h2><p id="deadMsg"></p></div></div>
   <button id="bQuit">Sair</button>
+  <button id="vis">Visão: Normal</button>
 </section>
 
 <style>
@@ -558,9 +580,9 @@ $('code').addEventListener('keydown',e=>{if(e.key==='Enter')$('bJoin').click()})
 
 // ---------- weapons ----------
 const WEAPONS={
- pistola:{n:'Pistola',mag:12,rate:230,auto:false,dmg:25,reload:1400,zmax:2.5,kick:{x:'0px',y:'10px',r:'0deg',d:'.12s'}},
- m4:{n:'M4',mag:30,rate:95,auto:true,dmg:12,reload:2200,zmax:4,kick:{x:'2px',y:'14px',r:'1deg',d:'.08s'}},
- ak47:{n:'AK-47',mag:30,rate:115,auto:true,dmg:16,reload:2500,zmax:3.5,kick:{x:'4px',y:'20px',r:'2deg',d:'.1s'}}};
+ pistola:{n:'Pistola',mx:'50%',my:'2%',glow:'',mag:12,rate:230,auto:false,dmg:25,reload:1400,zmax:2.5,kick:{x:'0px',y:'10px',r:'0deg',d:'.12s'}},
+ m4:{n:'Fuzil',mx:'50%',my:'2%',glow:'ciano',mag:30,rate:95,auto:true,dmg:12,reload:2200,zmax:4,kick:{x:'2px',y:'14px',r:'1deg',d:'.08s'}},
+ ak47:{n:'Metralhadora',mx:'50%',my:'2%',glow:'laranja',mag:30,rate:115,auto:true,dmg:16,reload:2500,zmax:3.5,kick:{x:'4px',y:'20px',r:'2deg',d:'.1s'}}};
 let wep=store.wep&&WEAPONS[store.wep]?store.wep:'m4';
 const ammoBy=Object.fromEntries(Object.keys(WEAPONS).map(k=>[k,WEAPONS[k].mag]));
 let trigger=false,autoT=null,ads=false,zoomLv=2,hwZoom=null;
@@ -615,7 +637,11 @@ function renderHud(){
 setInterval(()=>{if(G.phase==='play'&&!net.solo)$('timer').textContent=fmt(G.endsLocal-Date.now());if(net.solo)$('timer').textContent='TREINO'},250);
 function setWep(k,silent){
   if(!WEAPONS[k])return;stopTrigger();wep=k;try{store.wep=k;localStorage.setItem('lt-ar',JSON.stringify({name:me.name,color:me.color,wep:k}))}catch(e){}
-  for(const g of document.querySelectorAll('#gun .w'))g.classList.toggle('on',g.dataset.w===k);
+  const im=document.querySelector(`#gun .wi[data-w="${k}"]`),useImg=!!(im&&im.complete&&im.naturalWidth);
+  $('gun').classList.toggle('img',useImg);
+  for(const g of document.querySelectorAll('#gun .wi'))g.classList.toggle('on',g.dataset.w===k);
+  for(const g of document.querySelectorAll('#gunSvg .w'))g.classList.toggle('on',g.dataset.w===k);
+  const gn=$('gun');gn.style.setProperty('--mx',WEAPONS[k].mx);gn.style.setProperty('--my',WEAPONS[k].my);document.body.dataset.glow=WEAPONS[k].glow;
   const w=$('gunWrap');if(!silent){w.classList.add('swap');play(SND.swap,.7);setTimeout(()=>w.classList.remove('swap'),220)}
   const z=$('zoom');z.max=WEAPONS[k].zmax;if(zoomLv>WEAPONS[k].zmax)zoomLv=WEAPONS[k].zmax;z.value=zoomLv;if(ads)applyZoom();
   reloading=false;renderHud();
@@ -669,6 +695,14 @@ for(const ev of ['pointerup','pointercancel','blur'])addEventListener(ev,stopTri
 addEventListener('keydown',e=>{if(!$('play').classList.contains('on')||e.target.tagName==='INPUT'||e.repeat)return;const k=e.key.toLowerCase();if(k==='r'){reload();return}if(k==='1')return setWep('pistola');if(k==='2')return setWep('m4');if(k==='3')return setWep('ak47');if(k==='q'||k==='e'){setAds(!ads);return}e.preventDefault();startTrigger()});
 addEventListener('keyup',e=>{if($('play').classList.contains('on'))stopTrigger()});
 $('bQuit').onclick=()=>{stopTrigger();setAds(false);leave()};
+// ---------- visões (filtros de ambiente) ----------
+const VIS=[['','Normal'],['noite','Noturna'],['termica','Térmica'],['guerra','Guerra'],['apoc','Apocalipse']];
+let visI=0;try{visI=+(localStorage.getItem('lt-vis')||0)%VIS.length}catch(e){}
+function setVis(i){visI=i;document.body.dataset.v=VIS[i][0];$('vis').textContent='Visão: '+VIS[i][1];try{localStorage.setItem('lt-vis',i)}catch(e){}}
+$('vis').addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();setVis((visI+1)%VIS.length);play(SND.swap,.5)});
+setVis(visI);
+for(const im of document.querySelectorAll('#gun .wi'))im.addEventListener('load',()=>{if(im.dataset.w===wep&&$('play').classList.contains('on'))setWep(wep,true)});
+
 
 
 // ---------- end ----------
