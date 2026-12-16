@@ -26,3 +26,4 @@ data | hora | ação | pauta | media id
 2026-12-15 | 08h40 | story (foto ChatGPT) | barracão: chão vermelho ao telhado + caminhão, botão BARRACÃO → Barracões | 18096844061213106
 2026-12-15 | 08h40 | story (foto ChatGPT) | pergunta: telha comum x isotérmica → Coberturas | 18121204343605298
 2026-12-15 | 08h45 | fila 15/12 (15h, 20h) e 16/12 inteira BLOQUEADAS (eram 3D com "Imagem ilustrativa") | carrossel guarda-corpo 16/12 não sai | —
+2026-12-16 | 05h45 | preparação (sem publicar) | Drive: pasta "Metalize para postar" não encontrada, nenhuma foto/vídeo real novo. Pautas novas: 10 stories (d27–d30, a39–a40, c39, p27, t23–t24) e 5 Reels no modelo do barracão (r01 calha em 4 etapas, r02 barracão de máquinas, r03 solda 3 dicas, r04 telha comum x sanduíche, r05 portão que pesa) | —

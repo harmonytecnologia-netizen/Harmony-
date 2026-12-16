@@ -1050,6 +1050,86 @@
    "titulo": "Conte o seu|projeto",
    "texto": "Calhas, portões, galpões, coberturas, escadas e corrimãos. Fale com a Metalize no direct.",
    "fundo": "cobertura"
+  },
+  {
+   "id": "d27",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "titulo": "O X que segura|o barracão",
+   "texto": "As barras em X entre colunas e no telhado são o contraventamento. Elas travam a estrutura contra o vento.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: barracão metálico aberto visto de dentro, barras em X entre as colunas e na cobertura; ponto na barra em X"
+  },
+  {
+   "id": "a39",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "Eletrodo 7018|vai pra estufa",
+   "texto": "Ele é básico e puxa umidade do ar. Guardado na estufa, solda sem poro e sem trinca.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close de mãos com luva de couro tirando eletrodo de uma estufa portátil de eletrodos na oficina; ponto no eletrodo"
+  },
+  {
+   "id": "a40",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "6013 x 7018",
+   "texto": "O 6013 é mais fácil de abrir arco e bom para acabamento. O 7018 é o de estrutura, mas pede eletrodo seco.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: duas caixas de eletrodos abertas sobre bancada de aço, eletrodos de revestimentos diferentes lado a lado"
+  },
+  {
+   "id": "d28",
+   "tipo": "detalhe",
+   "destaque": "Portões",
+   "titulo": "Graxa no trilho?|Cuidado",
+   "texto": "Graxa grossa pega poeira e vira lixa. Trilho limpo e roldana boa valem mais que lubrificante.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close do trilho no chão e roldana de um portão de correr metálico; ponto na roldana"
+  },
+  {
+   "id": "c39",
+   "tipo": "curiosidade",
+   "destaque": "Coberturas",
+   "titulo": "O miolo|que segura o calor",
+   "texto": "Na telha sanduíche, o recheio (EPS, PU ou PIR) entre as duas chapas dificulta o calor de passar para dentro.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: telha sanduíche cortada mostrando as duas chapas metálicas e o miolo de espuma; ponto no miolo"
+  },
+  {
+   "id": "d29",
+   "tipo": "detalhe",
+   "destaque": "Coberturas",
+   "titulo": "Corte da telha|também se protege",
+   "texto": "Ponto de metal exposto e limalha esquecida em cima da telha viram ferrugem. Obra boa limpa e protege.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: cobertura metálica nova vista de cima, telhas trapezoidais limpas e parafusos com arruela de vedação"
+  },
+  {
+   "id": "d30",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "titulo": "Poste de concreto|como coluna",
+   "texto": "Postes de concreto de até 8 metros podem servir de coluna para barracão ou base de caixa d'água.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: barracão rural em montagem com colunas de poste de concreto e tesouras metálicas, caminhão amarelo antigo com munck vermelho e faixa METALIZE ao lado"
+  },
+  {
+   "id": "t23",
+   "tipo": "cta",
+   "destaque": "Nossos serviços",
+   "titulo": "Munck pra|sua obra",
+   "texto": "Precisa içar estrutura, poste ou caixa d'água? Aluguel de munck com a Metalize. WhatsApp (66) 99632-0774.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: caminhão amarelo antigo com munck vermelho e faixa METALIZE içando uma tesoura metálica"
+  },
+  {
+   "id": "p27",
+   "tipo": "pergunta",
+   "destaque": "Calhas",
+   "titulo": "Sua calha|transborda quando?",
+   "texto": "Comenta aqui embaixo:|Só em chuva forte|Toda chuva|Nunca reparei",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: beiral de casa com calha metálica transbordando água na chuva"
+  },
+  {
+   "id": "t24",
+   "tipo": "cta",
+   "destaque": "Portões",
+   "titulo": "Portão pesado|ou barulhento?",
+   "texto": "Manutenção de portão e configuração de controle. Chame a Metalize no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: portão de correr metálico de casa em cidade do interior de MT, motor de portão em close"
   }
  ],
  "carrosseis": [
@@ -1335,5 +1415,120 @@
    "fundo": "guarda_corpo",
    "legenda": "O corrimão é a peça que todo mundo toca. Por isso ele precisa ser firme, confortável e bonito.\n\nOrçamento pelo direct ou WhatsApp (66) 99632-0774.\nImagem ilustrativa.\n\n#corrimao #escada #serralheria #altopadrao #arquitetura #marcelandia"
   }
- ]
+ ],
+ "reels": [
+  {
+   "id": "r01",
+   "tema": "Calha em 4 etapas",
+   "formato": "modelo barracão (fotos ChatGPT mesma cena, ponto amarelo, texto digitado)",
+   "etapas": [
+    [
+     "Medir no local",
+     "Cada beiral tem uma medida. Calha boa nasce da trena, não do catálogo."
+    ],
+    [
+     "Dobrar sob medida",
+     "A chapa vai para a dobradeira no formato e no tamanho do seu telhado."
+    ],
+    [
+     "Dar caimento",
+     "Mínimo de 0,5%: 5 mm a cada metro, levando a água até o condutor."
+    ],
+    [
+     "Ligar o condutor",
+     "A água desce pelo tubo e sai longe da parede e da fundação."
+    ]
+   ],
+   "final": "Calhas e rufos sob medida. WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r02",
+   "tema": "Barracão de máquinas: o que não pode faltar",
+   "formato": "modelo barracão",
+   "etapas": [
+    [
+     "Colunas firmes",
+     "Base bem feita e coluna no prumo. Pode ser metálica ou poste de concreto até 8 m."
+    ],
+    [
+     "Tesouras no lugar",
+     "Içadas com munck, uma a uma, no alinhamento."
+    ],
+    [
+     "Contraventamento",
+     "As barras em X travam o barracão contra o vento."
+    ],
+    [
+     "Cobertura e calha",
+     "Telha bem fixada e calha levando a água pra longe das máquinas."
+    ]
+   ],
+   "final": "Manda BARRACÃO no direct."
+  },
+  {
+   "id": "r03",
+   "tema": "Solda com eletrodo: 3 dicas",
+   "formato": "modelo barracão (close de mãos, sem rosto)",
+   "etapas": [
+    [
+     "Eletrodo seco",
+     "O 7018 puxa umidade. Guardado em estufa, sem poro e sem trinca."
+    ],
+    [
+     "Peça limpa",
+     "Tinta, óleo e ferrugem atrapalham a fusão. Limpe antes."
+    ],
+    [
+     "Ritmo constante",
+     "Velocidade e distância do arco iguais do começo ao fim."
+    ]
+   ],
+   "final": "Salva pra treinar."
+  },
+  {
+   "id": "r04",
+   "tema": "Telha comum x telha sanduíche",
+   "formato": "modelo barracão (mesma cena, duas versões)",
+   "etapas": [
+    [
+     "Telha comum",
+     "Uma chapa só: o sol de Mato Grosso esquenta e passa calor pra baixo."
+    ],
+    [
+     "Telha sanduíche",
+     "Duas chapas com miolo isolante no meio. Menos calor lá dentro."
+    ],
+    [
+     "O corte mostra",
+     "EPS, PU ou PIR: o recheio é o que faz a diferença."
+    ]
+   ],
+   "final": "Telha isotérmica com a Metalize. Chame no direct."
+  },
+  {
+   "id": "r05",
+   "tema": "Portão que pesa: onde olhar",
+   "formato": "modelo barracão",
+   "etapas": [
+    [
+     "Trilho",
+     "Desnível ou sujeira no trilho força o motor sempre no mesmo ponto."
+    ],
+    [
+     "Roldana",
+     "Roldana gasta ou torta deixa o portão pesado e barulhento."
+    ],
+    [
+     "Graxa demais",
+     "Graxa grossa pega poeira e vira lixa. Limpar vem antes."
+    ],
+    [
+     "Controle",
+     "Controle novo? A gente cadastra e configura."
+    ]
+   ],
+   "final": "Manutenção de portão: WhatsApp (66) 99632-0774."
+  }
+ ],
+ "_ajuda_reels": "reels: pautas de Reel no modelo aprovado do barracão em etapas (fotos ultrarrealistas do ChatGPT, ponto amarelo, texto digitado). NADA 3D (João 15/12/2026). Campo 'foto' nos stories novos = descrição para gerar a foto no ChatGPT."
 }
