@@ -1,0 +1,40 @@
+{
+ "data": "2026-12-17",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "calha: dobrada na dobradeira sob medida, menos emenda (topo + ponto)",
+   "destaque": "Calhas",
+   "media_id": "18069130829798991"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "dica de solda: eletrodo revestido, arco curto ~ diâmetro do eletrodo (faixa + ponto)",
+   "destaque": "Dicas",
+   "media_id": "18118427111164836"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "pergunta: qual escada combina mais, reta / em L / caracol (lista + comenta)",
+   "destaque": "Escadas",
+   "media_id": "17940952971147177"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "barracão pra gado: cobertura de curral sob medida (faixa + botão BARRACÃO)",
+   "destaque": "Barracões",
+   "media_id": "18230024344340902"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "post": null,
+ "obs": "quinta-feira: sem post no feed",
+ "publicado_09h": true,
+ "publicado_20h": true
+}

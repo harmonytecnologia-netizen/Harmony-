@@ -34,3 +34,8 @@ data | hora | ação | pauta | media id
 2026-12-16 | 06h30 | feed (foto ChatGPT, rótulo IA) | barracão sob medida visto de dentro | 18053519540827598
 2026-12-16 | 06h30 | story do feed | barracão sob medida → Barracões | 18117762293218638
 2026-12-16 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes: poste de concreto 17951614092364847 e story do feed 18117762293218638 → Barracões; ralo em cúpula 18138772270866410 → Calhas; pergunta portão de correr 17961965916267557 → Portões; munck 17981792631171852 → Nossos serviços. João avisado no celular.
+2026-12-17 | 06h45 | story (foto ChatGPT) | calha: dobrada na dobradeira sob medida, menos emenda → Calhas | 18069130829798991
+2026-12-17 | 06h45 | story (foto ChatGPT) | dica de solda: eletrodo revestido, arco curto ~ diâmetro do eletrodo → Dicas | 18118427111164836
+2026-12-17 | 06h45 | story (foto ChatGPT) | pergunta: qual escada combina mais, reta / em L / caracol → Escadas | 17940952971147177
+2026-12-17 | 06h45 | story (foto ChatGPT) | barracão pra gado: cobertura de curral sob medida → Barracões | 18230024344340902
+2026-12-17 | 06h45 | obs | 1º story (calha) deu erro 'mídia não encontrada' na 1ª tentativa e saiu na 2ª. Quinta: sem feed. Destaques não adicionados (pendentes pelo app). | —
