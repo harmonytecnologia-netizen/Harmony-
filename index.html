@@ -124,7 +124,7 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
 .op svg{width:64px;height:72px}.op b{font-family:"Chakra Petch",sans-serif;font-size:16px}.op small{font-size:12px;opacity:.75;line-height:1.25}
 .op[aria-pressed=true]{border-color:#ffd23f;background:#1d2338;box-shadow:0 0 0 3px rgba(255,210,63,.25)}
 body.fase #cam{visibility:hidden}
-#fCtl{position:absolute;inset:0;z-index:1;display:none;touch-action:none}body.fase #fCtl{display:block}
+#fCtl{position:absolute;inset:0;z-index:0;display:none;touch-action:none}body.fase #fCtl{display:block}
 #joy{position:absolute;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:2px solid rgba(255,255,255,.45);background:rgba(10,16,30,.35);display:none;pointer-events:none}
 #joy i{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:50%;background:rgba(255,255,255,.55)}
 #joyHint{position:absolute;left:8%;bottom:34%;color:rgba(255,255,255,.7);font-size:12px;pointer-events:none;text-shadow:0 1px 3px #000}
@@ -332,7 +332,7 @@ body.lowhp #hpbar i{background:linear-gradient(90deg,#ff2d3d,#ff8a1f)}
 </style>
 <section id="play" class="screen">
   <div id="zLayer"></div>
-  <div id="fCtl"><div id="joy"><i></i></div><div id="joyHint">◀ arraste aqui para andar · arraste à direita para olhar ▶</div></div>
+  <div id="fCtl"><div id="joy"><i></i></div><div id="joyHint">◀ arraste aqui para andar · mire mexendo o celular · toque para atirar ▶</div></div>
   <div id="zL" class="zarrow">◀</div><div id="zR" class="zarrow">▶</div>
   <div id="muzzle"></div>
   <div id="smoke"></div>
@@ -1020,7 +1020,12 @@ function zCam(){
   const T=Z.T,W=innerWidth,H=innerHeight;
   if(T.r.domElement.width!==Math.round(W*T.r.getPixelRatio())||T.r.domElement.height!==Math.round(H*T.r.getPixelRatio()))T.r.setSize(W,H,false);
   T.cam.aspect=W/H;T.cam.fov=FASE.on?(W>H?62:78):dispVfov();T.cam.zoom=ads?zoomLv:1;T.cam.updateProjectionMatrix();
-  if(FASE.on){T.cam.position.set(FASE.x,1.62+FASE.bob,FASE.z);T.eu.set(FASE.pitch,FASE.yaw,0,'YXZ');T.cam.quaternion.setFromEuler(T.eu);return}
+  if(FASE.on){T.cam.position.set(FASE.x,1.62+FASE.bob,FASE.z);
+    if(Z.gyro&&Z.ori){if(Z.a0==null)Z.a0=Z.ori.a;const d=Math.PI/180,orient=(screen.orientation?.angle??window.orientation??0)*d;
+      T.eu.set(Z.ori.b*d,(Z.ori.a-Z.a0)*d,-Z.ori.g*d,'YXZ');T.cam.quaternion.setFromEuler(T.eu);T.cam.quaternion.multiply(T.q1);T.cam.quaternion.multiply(T.q0.setFromAxisAngle(T.zee,-orient));
+      T.yax=T.yax||new Z.T.THREE.Vector3(0,1,0);T.cam.quaternion.premultiply(T.q0.setFromAxisAngle(T.yax,FASE.yaw));}
+    else{T.eu.set(FASE.pitch,FASE.yaw,0,'YXZ');T.cam.quaternion.setFromEuler(T.eu)}
+    const f=(T.fv=T.fv||new Z.T.THREE.Vector3()).set(0,0,-1).applyQuaternion(T.cam.quaternion);FASE.head=Math.atan2(-f.x,-f.z);return}
   if(Z.gyro&&Z.ori){
     if(Z.a0==null)Z.a0=Z.ori.a;
     const d=Math.PI/180,orient=(screen.orientation?.angle??window.orientation??0)*d;
@@ -1065,7 +1070,8 @@ function zFrame(now){
   }
   const camP=T.cam.position,v=new THREE.Vector3(),fwd=new THREE.Vector3(0,0,-1).applyQuaternion(T.cam.quaternion);let left=false,right=false;
   for(const z of Z.list){
-    z.mix.update(dt);
+    // zumbi fora da tela e longe: anima menos vezes (deixa o jogo leve)
+    z.acc=(z.acc||0)+dt;if(z.rect||z.state!=='walk'||z.acc>.12||(z.dist||0)<10){z.mix.update(z.acc);z.acc=0}
     if(z.state==='dead'){z.el.style.display='none';continue}
     const dx=camP.x-z.g.position.x,dz=camP.z-z.g.position.z,dist=Math.hypot(dx,dz);z.dist=dist;
     z.g.rotation.y=Math.atan2(dx,dz);
@@ -1142,9 +1148,9 @@ const fPlates=()=>OPS[FASE.op].pl;
 function opSvg(c){return `<svg viewBox="0 0 64 72" aria-hidden="true"><ellipse cx="32" cy="69" rx="18" ry="3" fill="rgba(0,0,0,.4)"/><path d="M14 68 V44 Q14 32 32 32 Q50 32 50 44 V68Z" fill="#2a3346"/><path d="M22 34 H42 V56 H22Z" fill="${c}" opacity=".9"/><rect x="26" y="38" width="12" height="5" rx="1" fill="#1a2030"/><circle cx="32" cy="20" r="11" fill="#c99a76"/><path d="M19 19 Q19 6 32 6 Q45 6 45 19 L45 16 Q32 12 19 16Z" fill="#3a4a3a"/><rect x="23" y="17" width="18" height="5" rx="2" fill="#111" opacity=".85"/><path d="M19 17 Q32 9 45 17" stroke="${c}" stroke-width="2" fill="none"/></svg>`}
 function renderOps(){$('ops').innerHTML=Object.entries(OPS).map(([k,o])=>`<button class="op" data-k="${k}" aria-pressed="${FASE.op===k}">${opSvg(o.c)}<b>${o.n}</b><small>${o.d}</small></button>`).join('')}
 $('ops').addEventListener('click',e=>{const b=e.target.closest('.op');if(!b)return;FASE.op=b.dataset.k;store.op=FASE.op;save();renderOps()});
-$('bFase').onclick=()=>{me.name=$('name').value.trim()||'Jogador';save();audio();if(store.op&&OPS[store.op])FASE.op=store.op;renderOps();show('pick')};
+$('bFase').onclick=()=>{askGyro();me.name=$('name').value.trim()||'Jogador';save();audio();if(store.op&&OPS[store.op])FASE.op=store.op;renderOps();show('pick')};
 $('pBack').onclick=()=>show('menu');
-$('pGo').onclick=()=>{zStart(true)};
+$('pGo').onclick=()=>{askGyro();zStart(true)};
 
 function ctex(w,h,draw,rep){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new Z.T.THREE.CanvasTexture(c);t.colorSpace=Z.T.THREE.SRGBColorSpace;t.wrapS=t.wrapT=Z.T.THREE.RepeatWrapping;if(rep)t.repeat.set(rep[0],rep[1]);t.anisotropy=4;return t}
 function noise(g,w,h,n,a){for(let i=0;i<n;i++){g.fillStyle=`rgba(${Math.random()<.5?0:255},${Math.random()<.5?0:255},${Math.random()<.5?0:255},${a*Math.random()})`;g.fillRect(Math.random()*w,Math.random()*h,1+Math.random()*3,1+Math.random()*3)}}
@@ -1189,18 +1195,18 @@ function fBuild(){
   M.visible=false;Z.T.scene.add(M);FASE.map=M;
   // céu do fim de tarde
   FASE.sky=ctex(4,256,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#1b2440');gr.addColorStop(.55,'#5b4a62');gr.addColorStop(.8,'#d98b5a');gr.addColorStop(1,'#3a3230');g.fillStyle=gr;g.fillRect(0,0,w,h)});
-  FASE.fog=new THREE.Fog(0x6a5560,14,46);
+  FASE.fog=new THREE.Fog(0x6a5560,12,38);
   FASE.ray=new THREE.Raycaster();
 }
 function fEnter(){
   if(!FASE.map)fBuild();
   Object.assign(FASE,{on:true,last:true,x:0,z:14,yaw:0,pitch:0,bob:0,hurt:0,unl:['deagle'],mv:{x:0,y:0},look:null,joy:null});
-  FASE.map.visible=true;Z.T.scene.background=FASE.sky;Z.T.scene.fog=FASE.fog;document.body.classList.add('fase');
+  FASE.map.visible=true;Z.T.r.setPixelRatio(1);Z.T.cam.far=40;Z.T.scene.background=FASE.sky;Z.T.scene.fog=FASE.fog;document.body.classList.add('fase');
   for(const b of $('weps').children)b.classList.toggle('lock',!FASE.unl.includes(b.dataset.w));
   wep='deagle';$('joyHint').style.display='';
 }
 function fExit(){
-  FASE.on=false;if(FASE.map)FASE.map.visible=false;if(Z.T){Z.T.scene.background=null;Z.T.scene.fog=null;Z.T.cam.position.set(0,1.35,0)}
+  FASE.on=false;if(FASE.map)FASE.map.visible=false;if(Z.T){Z.T.r.setPixelRatio(Math.min(devicePixelRatio,1.5));Z.T.cam.far=60;Z.T.scene.background=null;Z.T.scene.fog=null;Z.T.cam.position.set(0,1.35,0)}
   document.body.classList.remove('fase');for(const b of $('weps').children)b.classList.remove('lock');$('joy').style.display='none';
 }
 function fRound(){
@@ -1230,7 +1236,7 @@ function fBlocked(dist){
 function fUpdate(dt,now,p){
   if(p?.alive){
     const sp=3.4*OPS[FASE.op].spd*(ads?.55:1),mx=FASE.mv.x,my=FASE.mv.y,m=Math.min(1,Math.hypot(mx,my));
-    if(m>.08){const s=Math.sin(FASE.yaw),c=Math.cos(FASE.yaw),vx=(mx*c+my*s)*sp*dt,vz=(-mx*s+my*c)*sp*dt;
+    if(m>.08){const hd=FASE.head??FASE.yaw,s=Math.sin(hd),c=Math.cos(hd),vx=(mx*c+my*s)*sp*dt,vz=(-mx*s+my*c)*sp*dt;
       if(fFree(FASE.x+vx,FASE.z,.35))FASE.x+=vx;if(fFree(FASE.x,FASE.z+vz,.35))FASE.z+=vz;
       FASE.walkT+=dt*m*9;FASE.bob=Math.sin(FASE.walkT)*.035*m}else FASE.bob*=.85;
     if(FASE.op==='medico'&&now-FASE.hurt>4000&&p.hp<100){p.hp=Math.min(100,p.hp+4*dt);if(now-FASE.regenT>400){FASE.regenT=now;renderHud()}}
@@ -1242,13 +1248,13 @@ function fUpdate(dt,now,p){
   ctl.addEventListener('pointerdown',e=>{
     e.stopPropagation();if(!FASE.on)return;try{ctl.setPointerCapture(e.pointerId)}catch(_){}
     if(e.clientX<innerWidth*.45&&!FASE.joy){FASE.joy={id:e.pointerId,x:e.clientX,y:e.clientY};joy.style.left=e.clientX+'px';joy.style.top=e.clientY+'px';joy.style.display='block';knob.style.transform='';$('joyHint').style.display='none'}
-    else if(!FASE.look)FASE.look={id:e.pointerId,x:e.clientX,y:e.clientY};
+    else if(!FASE.look)FASE.look={id:e.pointerId,x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,t:performance.now()};
   });
   ctl.addEventListener('pointermove',e=>{
     if(FASE.joy&&e.pointerId===FASE.joy.id){let dx=e.clientX-FASE.joy.x,dy=e.clientY-FASE.joy.y;const d=Math.hypot(dx,dy),R=50;if(d>R){dx*=R/d;dy*=R/d}knob.style.transform=`translate(${dx}px,${dy}px)`;FASE.mv.x=dx/R;FASE.mv.y=dy/R}
-    else if(FASE.look&&e.pointerId===FASE.look.id){const k=(ads?.0022/zoomLv:.0055);FASE.yaw-=(e.clientX-FASE.look.x)*k;FASE.pitch=Math.max(-1.2,Math.min(1.2,FASE.pitch-(e.clientY-FASE.look.y)*k));FASE.look.x=e.clientX;FASE.look.y=e.clientY}
+    else if(FASE.look&&e.pointerId===FASE.look.id){const k=(ads?.0022/zoomLv:.0055);FASE.yaw-=(e.clientX-FASE.look.x)*k;if(!Z.gyro)FASE.pitch=Math.max(-1.2,Math.min(1.2,FASE.pitch-(e.clientY-FASE.look.y)*k));FASE.look.x=e.clientX;FASE.look.y=e.clientY}
   });
-  const up=e=>{if(FASE.joy&&e.pointerId===FASE.joy.id){FASE.joy=null;FASE.mv.x=FASE.mv.y=0;joy.style.display='none'}if(FASE.look&&e.pointerId===FASE.look.id)FASE.look=null};
+  const up=e=>{if(FASE.joy&&e.pointerId===FASE.joy.id){FASE.joy=null;FASE.mv.x=FASE.mv.y=0;joy.style.display='none'}if(FASE.look&&e.pointerId===FASE.look.id){const L=FASE.look;FASE.look=null;if(e.type==='pointerup'&&Math.hypot(e.clientX-L.x0,e.clientY-L.y0)<14&&performance.now()-L.t<350){startTrigger();setTimeout(stopTrigger,WEAPONS[wep].auto?140:30)}}};
   ctl.addEventListener('pointerup',up);ctl.addEventListener('pointercancel',up);
 }
 function zStop(){if(FASE.on)fExit();Z.on=false;cancelAnimationFrame(Z.raf);zClear();$('zL').classList.remove('on');$('zR').classList.remove('on');const c=$('z3d');if(c)c.style.display='none'}
