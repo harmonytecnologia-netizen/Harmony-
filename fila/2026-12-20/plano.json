@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-20",
+ "obs": "Produção diária 17/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d20_*; prompts_chatgpt/2026-12-17_lote.json; script planob/dia_2012_ia.py). 09h cortina do quarto abre sozinha; feed AUTOMAÇÃO luz de Natal do jardim; 15h enquete churrasco samba × rock; carrossel SOM área gourmet \"Churrasco com som que não grita.\"; 21h enquete filme de Natal. Sem Reel: semana 14–20/12 já tem 4 Reels na fila (regra 4–5/semana; Reel fraco não vai ao ar).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "O Natal acende sozinho. ✨\n\nA luz da árvore e do jardim entra numa cena da automação: liga no pôr do sol, desliga à meia-noite e não depende de ninguém lembrar. Sem timer de tomada, sem extensão aparente e sem ficar acesa a madrugada inteira. Depois das festas, a mesma cena vira a luz de jardim do ano todo.\n\nNa sua casa, quem liga as luzes de Natal? Comenta 👇 Salve para o próximo projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #Natal #Iluminacao #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Churrasco com som que não grita. 🔥\n\nNa área gourmet, música alta demais acaba com a conversa. O segredo é o projeto:\n\n1. Várias caixas, volume baixo: caixas distribuídas no forro, cada uma baixinha, em vez de uma caixa alta num canto.\n2. Caixa própria para fora: no jardim e na piscina, só caixa externa de verdade. A comum não aguenta sol, chuva e maresia.\n3. Volume por zona: área gourmet num volume, sala em outro, tudo no app.\n4. Grave escondido: subwoofer embutido no banco ou no mobiliário, grave cheio sem caixa à vista.\n\nSalve para conferir na sua obra. Qual desses a sua área gourmet já tem? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#SomAmbiente #AreaGourmet #Sonorizacao #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
