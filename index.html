@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>Laser Tag AR</title>
 <meta name="theme-color" content="#05070d">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -235,6 +236,10 @@ body.lowhp #play::after{content:"";position:absolute;inset:0;pointer-events:none
 #iron svg{position:absolute;left:50%;top:50%;width:min(80vw,80vh);height:min(80vw,80vh);transform:translate(-50%,-50%)}
 #play.ads:not(.scope) #iron{opacity:1}#play.ads:not(.scope) #scope{opacity:0}
 #iron.kick svg{animation:skick .12s}
+#z3d{position:absolute;inset:0;width:100%;height:100%;display:none}
+.ztag{position:absolute;pointer-events:none;text-align:center;transform-origin:50% 100%;z-index:2}
+.ztag span{display:block;font:700 12px "Chakra Petch",sans-serif;color:#ffd0d0;text-shadow:0 1px 3px #000;letter-spacing:1px}
+.ztag .zbar{position:static;width:90px;height:8px;margin:2px auto 0;background:rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.4);border-radius:4px;overflow:hidden}.ztag .zbar b{display:block;height:100%;background:linear-gradient(90deg,#ff2d3d,#ff7a1a)}
 #zLayer{position:absolute;inset:0;pointer-events:none;z-index:0;isolation:isolate;transform-origin:50% 50%;overflow:hidden}
 .zb{position:absolute;pointer-events:none}
 .zb img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;animation:zw var(--sp,.9s) ease-in-out infinite alternate;filter:drop-shadow(0 10px 12px rgba(0,0,0,.5))}
@@ -834,80 +839,119 @@ function drawLockSeg(){for(const b of $('segLock').children)b.setAttribute('aria
 $('segLock').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;store.lock=b.dataset.v;try{const o=JSON.parse(localStorage.getItem('lt-ar')||'{}');o.lock=store.lock;localStorage.setItem('lt-ar',JSON.stringify(o))}catch(e){}drawLockSeg()});
 drawLockSeg();
 
-// ---------- MODO ZUMBI (treino sozinho, zumbis em tamanho real pela câmera) ----------
-const Z={on:false,list:[],wave:0,toSpawn:0,nextSpawn:0,kills:0,last:0,yaw:0,pitch:0,gyro:false,pauseUntil:0,raf:0};
+// ---------- MODO ZUMBI 3D (boneco animado, tamanho real, pisando no chão) ----------
+const Z={on:false,list:[],wave:0,toSpawn:0,nextSpawn:0,kills:0,last:0,pauseUntil:0,raf:0,gyro:false,ori:null,a0:null,T:null,ready:null};
 const wrap=a=>((a%360)+540)%360-180;
-addEventListener('deviceorientation',e=>{if(e.alpha==null)return;Z.gyro=true;
-  const ang=(screen.orientation?.angle??window.orientation??0);
-  Z.yaw=ang===90?e.alpha-90:ang===270||ang===-90?e.alpha+90:e.alpha;
-  Z.pitch=(ang%180===0&&e.beta!=null)?e.beta-90:0;if(!(Math.abs(Z.pitch)<80))Z.pitch=0;
-});
+addEventListener('deviceorientation',e=>{if(e.alpha==null||e.beta==null)return;Z.gyro=true;Z.ori={a:e.alpha,b:e.beta,g:e.gamma||0}});
 function askGyro(){try{if(typeof DeviceOrientationEvent!=='undefined'&&DeviceOrientationEvent.requestPermission)DeviceOrientationEvent.requestPermission().catch(()=>{})}catch(e){}}
-const vfov=()=>innerHeight>innerWidth?62:42;           // campo de visão vertical aproximado da câmera na tela
-function zStart(){
-  for(const z of Z.list)z.el.remove();
-  Object.assign(Z,{on:true,list:[],wave:0,kills:0,toSpawn:0,nextSpawn:0,last:performance.now(),pauseUntil:performance.now()+2500});
+function zLoad(){
+  if(Z.ready)return Z.ready;
+  Z.ready=(async()=>{
+    const THREE=await import('three');const {GLTFLoader}=await import('three/addons/loaders/GLTFLoader.js');const SU=await import('three/addons/utils/SkeletonUtils.js');
+    const gltf=await new GLTFLoader().loadAsync('zombie.glb');
+    const T={THREE,SU,gltf,clips:Object.fromEntries(gltf.animations.map(a=>[a.name,a]))};
+    const tpl=gltf.scene;tpl.updateMatrixWorld(true);const bb=new THREE.Box3().setFromObject(tpl);const size=bb.getSize(new THREE.Vector3());
+    T.scale=1.75/size.y;T.yOff=-bb.min.y*T.scale;
+    const canvas=document.createElement('canvas');canvas.id='z3d';$('zLayer').appendChild(canvas);
+    T.r=new THREE.WebGLRenderer({canvas,alpha:true,antialias:false,powerPreference:'high-performance'});T.r.setPixelRatio(Math.min(devicePixelRatio,1.5));
+    T.r.outputColorSpace=THREE.SRGBColorSpace;
+    T.scene=new THREE.Scene();T.cam=new THREE.PerspectiveCamera(60,1,.1,60);T.cam.position.set(0,1.35,0);
+    T.scene.add(new THREE.HemisphereLight(0xffffff,0x887766,3.2));T.scene.add(new THREE.AmbientLight(0xffffff,.8));const dl=new THREE.DirectionalLight(0xffffff,2.2);dl.position.set(1,4,2);T.cam.add(dl);T.scene.add(T.cam);
+    // sombra no chão para o boneco não parecer flutuando
+    const sc=document.createElement('canvas');sc.width=sc.height=64;const sx=sc.getContext('2d');const gr=sx.createRadialGradient(32,32,2,32,32,32);gr.addColorStop(0,'rgba(0,0,0,.6)');gr.addColorStop(1,'rgba(0,0,0,0)');sx.fillStyle=gr;sx.fillRect(0,0,64,64);
+    T.shadowMat=new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false});T.shadowGeo=new THREE.PlaneGeometry(1,1);
+    T.q1=new THREE.Quaternion(-Math.sqrt(.5),0,0,Math.sqrt(.5));T.zee=new THREE.Vector3(0,0,1);T.eu=new THREE.Euler();T.q0=new THREE.Quaternion();
+    Z.T=T;return T;
+  })().catch(e=>{Z.ready=null;throw e});
+  return Z.ready;
+}
+// campo de visão vertical da câmera como aparece na tela (para o tamanho real bater)
+function dispVfov(){
+  const vw=video.videoWidth||1280,vh=video.videoHeight||720,W=innerWidth,H=innerHeight,L=66*Math.PI/180,t=Math.tan(L/2);
+  const vV=vh>=vw?L:2*Math.atan(t*vh/vw),s=Math.max(W/vw,H/vh);
+  return 2*Math.atan(Math.tan(vV/2)*(H/(vh*s)))*180/Math.PI;
+}
+function zCam(){
+  const T=Z.T,W=innerWidth,H=innerHeight;
+  if(T.r.domElement.width!==Math.round(W*T.r.getPixelRatio())||T.r.domElement.height!==Math.round(H*T.r.getPixelRatio()))T.r.setSize(W,H,false);
+  T.cam.aspect=W/H;T.cam.fov=dispVfov();T.cam.zoom=ads?zoomLv:1;T.cam.updateProjectionMatrix();
+  if(Z.gyro&&Z.ori){
+    if(Z.a0==null)Z.a0=Z.ori.a;
+    const d=Math.PI/180,orient=(screen.orientation?.angle??window.orientation??0)*d;
+    T.eu.set(Z.ori.b*d,(Z.ori.a-Z.a0)*d,-Z.ori.g*d,'YXZ');T.cam.quaternion.setFromEuler(T.eu);T.cam.quaternion.multiply(T.q1);T.cam.quaternion.multiply(T.q0.setFromAxisAngle(T.zee,-orient));
+  }else T.cam.quaternion.set(0,0,0,1);
+}
+async function zStart(){
+  zStop();toast('Carregando os zumbis…',4000);
+  try{await zLoad()}catch(e){toast('Não consegui carregar os zumbis. Confira a internet.',3500);return}
+  Object.assign(Z,{on:true,list:[],wave:0,kills:0,toSpawn:0,nextSpawn:0,last:performance.now(),pauseUntil:performance.now()+2000,a0:null});
   net.solo=true;net.myId='solo';
   G={phase:'play',mode:'zumbi',players:{solo:{id:'solo',name:me.name,color:me.color,hp:100,armor:150,spare:3,nades:{flash:3,smoke:3},kills:0,deaths:0,alive:true}},settings:{dur:0,hp:100,plates:3},endsLocal:0};
-  shown='play';enterPlay();zNextWave();cancelAnimationFrame(Z.raf);Z.raf=requestAnimationFrame(zFrame);
+  shown='play';$('z3d').style.display='block';enterPlay();zNextWave();cancelAnimationFrame(Z.raf);Z.raf=requestAnimationFrame(zFrame);
 }
-function zNextWave(){Z.wave++;Z.toSpawn=4+(Z.wave-1)*2;Z.nextSpawn=performance.now()+(Z.wave===1?2500:3500);toast('ONDA '+Z.wave,2200);playS('zumbi2',.8)}
+function zNextWave(){Z.wave++;Z.toSpawn=2+Z.wave;Z.nextSpawn=performance.now()+(Z.wave===1?2500:3500);toast('ONDA '+Z.wave,2200);playS('zumbi2',.8)}
 function zSpawn(){
-  const spread=Z.gyro?(Z.wave<3?55:120):25;
-  const el=document.createElement('div');el.className='zb';el.innerHTML='<div class="zbar"><b></b></div><img src="zombie.webp" alt="">';
-  const v=Math.random();if(v<.33)el.querySelector('img').style.filter='hue-rotate(40deg) saturate(.8)';else if(v<.66)el.querySelector('img').style.filter='brightness(.8) sepia(.3)';
-  el.style.setProperty('--sp',(0.7+Math.random()*.5)+'s');
-  $('zLayer').appendChild(el);
-  const hp=100+15*(Z.wave-1);
-  Z.list.push({el,a:wrap(Z.yaw+(Math.random()*2-1)*spread),d:7+Math.random()*3,hp,max:hp,speed:Math.min(1.9,.55+.12*Z.wave)*(0.85+Math.random()*.3),state:'walk',atk:0,stun:0,slow:0,groan:performance.now()+1000+Math.random()*4000,rect:null});
+  const T=Z.T,{THREE}=T;const o=T.SU.clone(T.gltf.scene);o.scale.setScalar(T.scale);
+  const g=new THREE.Group();o.position.y=T.yOff;g.add(o);
+  const sh=new THREE.Mesh(T.shadowGeo,T.shadowMat);sh.rotation.x=-Math.PI/2;sh.position.y=.01;sh.scale.set(.9,.9,1);g.add(sh);
+  let yaw=0;if(Z.gyro){const v=new THREE.Vector3(0,0,-1).applyQuaternion(T.cam.quaternion);yaw=Math.atan2(-v.x,-v.z)}
+  const spread=(Z.gyro?(Z.wave<3?60:120):24)*Math.PI/180,ang=yaw+(Math.random()*2-1)*spread,d=6+Math.random()*2.5;
+  g.position.set(-Math.sin(ang)*d,0,-Math.cos(ang)*d);T.scene.add(g);
+  const mix=new THREE.AnimationMixer(o);const act=n=>mix.clipAction(T.clips[n]);
+  const walk=act('WALK');walk.play();walk.time=Math.random()*2;
+  const el=document.createElement('div');el.className='ztag';el.innerHTML='<span>ZUMBI</span><div class="zbar"><b></b></div>';$('play').appendChild(el);
+  const hp=90+10*(Z.wave-1);
+  const speed=Math.min(.9,.32+.05*Z.wave)*(0.85+Math.random()*.3);walk.timeScale=speed/.45;
+  Z.list.push({g,o,mix,act,cur:'WALK',hp,max:hp,speed,state:'walk',atk:0,stun:0,slow:0,groan:performance.now()+1500+Math.random()*4000,el,rect:null});
 }
+function zPlay(z,n,once){if(z.cur===n)return;const a=z.act(n),b=z.act(z.cur);a.reset();if(once){a.setLoop(Z.T.THREE.LoopOnce,1);a.clampWhenFinished=true}a.play();b.crossFadeTo(a,.25,false);z.cur=n}
 function zFrame(now){
   if(!Z.on)return;Z.raf=requestAnimationFrame(zFrame);
-  const dt=Math.min(.1,(now-Z.last)/1000);Z.last=now;
-  const me1=G.players.solo,W=innerWidth,H=innerHeight,ppd=H/vfov(),zoom=ads?zoomLv:1;
-  $('zLayer').style.transform=zoom>1?`scale(${zoom})`:'';
-  if(me1&&me1.alive&&now>Z.pauseUntil){
-    if(Z.toSpawn>0&&now>=Z.nextSpawn){zSpawn();Z.toSpawn--;Z.nextSpawn=now+Math.max(700,2300-150*Z.wave)}
-    if(Z.toSpawn===0&&!Z.list.some(z=>z.state!=='dead')){Z.pauseUntil=now+3000;setTimeout(()=>{if(Z.on)zNextWave()},2500);Z.toSpawn=-1}
+  const T=Z.T,{THREE}=T,dt=Math.min(.1,(now-Z.last)/1000);Z.last=now;const p=G.players.solo,W=innerWidth,H=innerHeight;
+  zCam();
+  if(p&&p.alive&&now>Z.pauseUntil){
+    if(Z.toSpawn>0&&now>=Z.nextSpawn){zSpawn();Z.toSpawn--;Z.nextSpawn=now+Math.max(1500,3500-200*Z.wave)}
+    if(Z.toSpawn===0&&!Z.list.some(z=>z.state!=='dead')){Z.toSpawn=-1;Z.pauseUntil=now+3000;setTimeout(()=>{if(Z.on)zNextWave()},2500)}
   }
-  let left=0,right=0;
+  const camP=T.cam.position,v=new THREE.Vector3(),fwd=new THREE.Vector3(0,0,-1).applyQuaternion(T.cam.quaternion);let left=false,right=false;
   for(const z of Z.list){
-    if(z.state==='dead')continue;
-    const stunned=now<z.stun,slow=now<z.slow?.45:1;
-    if(!stunned&&me1?.alive){
-      if(z.d>1.3){z.d-=z.speed*slow*dt;z.state='walk'}
-      else{z.state='attack';if(now>=z.atk){z.atk=now+1100;zBite(15)}}
-    }
-    if(now>z.groan){z.groan=now+3500+Math.random()*5000;playS(Math.random()<.5?'zumbi1':'zumbi2',Math.max(.15,Math.min(1,1.6/z.d)))}
-    const rel=Z.gyro?wrap(z.a-Z.yaw):z.a,ppm=H/(2*z.d*Math.tan(vfov()*Math.PI/360));
-    const h=1.75*ppm,w=h*.46,cx=W/2-rel*ppd,feet=H/2+1.35*ppm+(Z.gyro?Z.pitch*ppd:0);
-    const x=cx-w/2,y=feet-h;
-    z.rect={x,y,w,h};
-    z.el.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px;z-index:${Math.round(100-z.d*10)};--sp:${z.el.style.getPropertyValue('--sp')}`;
-    z.el.classList.toggle('stun',stunned);z.el.classList.toggle('atk',z.state==='attack');
-    z.el.querySelector('.zbar b').style.width=Math.max(0,z.hp/z.max*100)+'%';
-    if(cx<-w/2)left++;else if(cx>W+w/2)right++;
+    z.mix.update(dt);
+    if(z.state==='dead'){z.el.style.display='none';continue}
+    const dx=camP.x-z.g.position.x,dz=camP.z-z.g.position.z,dist=Math.hypot(dx,dz);z.dist=dist;
+    z.g.rotation.y=Math.atan2(dx,dz);
+    const stunned=now<z.stun,slow=now<z.slow?.4:1;
+    if(p?.alive&&!stunned){
+      if(dist>1.1){z.state='walk';zPlay(z,'WALK');const k=z.speed*slow*dt/dist;z.g.position.x+=dx*k;z.g.position.z+=dz*k;z.act('WALK').timeScale=z.speed*slow/.45}
+      else{z.state='attack';zPlay(z,'ATK');if(now>=z.atk){z.atk=now+1600;setTimeout(()=>{if(z.state==='attack'&&Z.on)zBite(8)},450)}}
+    }else if(stunned){z.act(z.cur).timeScale=.15}
+    if(now>z.groan){z.groan=now+4000+Math.random()*5000;playS(Math.random()<.5?'zumbi1':'zumbi2',Math.max(.12,Math.min(1,1.5/dist)))}
+    // posição na tela: pés e cabeça
+    v.set(z.g.position.x,0,z.g.position.z).project(T.cam);const fx=(v.x+1)/2*W,fy=(1-v.y)/2*H,behind=v.z>1;
+    v.set(z.g.position.x,1.78,z.g.position.z).project(T.cam);const hx=(v.x+1)/2*W,hy=(1-v.y)/2*H;
+    const hgt=fy-hy,wid=hgt*.36;z.rect=behind?null:{x:hx-wid/2,y:hy,w:wid,h:hgt};
+    const on=!behind&&hx>-50&&hx<W+50&&hy<H&&fy>0;
+    z.el.style.display=on?'':'none';if(on){z.el.style.left=hx+'px';z.el.style.top=(hy-8)+'px';z.el.style.transform=`translate(-50%,-100%) scale(${Math.max(.6,Math.min(1.2,2.6/dist))})`;z.el.querySelector('b').style.width=Math.max(0,z.hp/z.max*100)+'%'}
+    if(!on){const to=new THREE.Vector3(z.g.position.x-camP.x,0,z.g.position.z-camP.z),side=fwd.x*to.z-fwd.z*to.x;if(side>0)left=true;else right=true}
   }
-  $('zL').classList.toggle('on',left>0);$('zR').classList.toggle('on',right>0);
-  const tgt=zAtCenter();$('cross').classList.toggle('lock',!!tgt);
-  $('timer').textContent='ONDA '+Z.wave;
+  T.r.render(T.scene,T.cam);
+  $('zL').classList.toggle('on',left);$('zR').classList.toggle('on',right);
+  $('cross').classList.toggle('lock',!!zAtCenter());$('timer').textContent='ONDA '+Z.wave;
 }
 function zAtCenter(tol){
-  const cx=innerWidth/2,cy=innerHeight/2,z0=ads?zoomLv:1,t=innerWidth*(tol||.02);let best=null;
-  for(const z of Z.list){if(z.state==='dead'||!z.rect)continue;
-    const r={x:cx+(z.rect.x-cx)*z0,y:cy+(z.rect.y-cy)*z0,w:z.rect.w*z0,h:z.rect.h*z0};
-    const ix=r.x+r.w*.18,iw=r.w*.64;   // corpo, sem as pontas dos braços
-    if(cx>=ix-t&&cx<=ix+iw+t&&cy>=r.y-t&&cy<=r.y+r.h+t){if(!best||z.d<best.z.d)best={z,r}}}
+  const cx=innerWidth/2,cy=innerHeight/2,t=innerWidth*(tol||.015);let best=null;
+  for(const z of Z.list){if(z.state==='dead'||!z.rect)continue;const r=z.rect;
+    if(cx>=r.x-t&&cx<=r.x+r.w+t&&cy>=r.y-t&&cy<=r.y+r.h+t){if(!best||z.dist<best.z.dist)best={z,r}}}
   return best;
 }
 function zShoot(W){
   const hit=zAtCenter(W.tol);if(!hit){if(!W.auto)toast('Errou',400);return}
-  const {z,r}=hit,rel=(innerHeight/2-r.y)/r.h,zone=rel<.17?'head':rel>.62?'legs':'body';
+  const {z,r}=hit,rel=(innerHeight/2-r.y)/r.h,zone=rel<.15?'head':rel>.6?'legs':'body';
   const dmg=calcDmg(W,zone,Math.min(1,r.h/innerHeight));z.hp-=dmg;
   fxAt(innerWidth/2,innerHeight/2,(zone==='head'?'💀 ':'')+dmg,zone==='head'?'head':'');sfx.hit();
-  z.el.classList.remove('hit');void z.el.offsetWidth;z.el.classList.add('hit');
-  if(W.n.startsWith('Escopeta')||zone==='head')z.d=Math.min(z.d+.25,10);
-  if(z.hp<=0){z.state='dead';Z.kills++;G.players.solo.kills=Z.kills;z.el.classList.add('dead');playS(Math.random()<.5?'zmorte1':'zmorte2',.9);feed('Zumbi abatido'+(zone==='head'?' (na cabeça)':''));setTimeout(()=>{z.el.remove();Z.list=Z.list.filter(q=>q!==z)},900);renderHud()}
+  if(z.hp<=0){z.state='dead';Z.kills++;G.players.solo.kills=Z.kills;zPlay(z,'DEAD',true);playS(Math.random()<.5?'zmorte1':'zmorte2',.9);feed('Zumbi abatido'+(zone==='head'?' (na cabeça)':''));
+    setTimeout(()=>{Z.T.scene.remove(z.g);z.el.remove();Z.list=Z.list.filter(q=>q!==z)},2600);renderHud();return}
+  if(z.state==='walk'||W.n.startsWith('Escopeta')){zPlay(z,'HIT',true);clearTimeout(z.ht);z.ht=setTimeout(()=>{if(z.state!=='dead'){z.cur='HIT';zPlay(z,z.state==='attack'?'ATK':'WALK')}},500)}
+  if(W.n.startsWith('Escopeta')||zone==='head'){const dx=z.g.position.x-Z.T.cam.position.x,dz=z.g.position.z-Z.T.cam.position.z,d=Math.hypot(dx,dz)||1;z.g.position.x+=dx/d*.35;z.g.position.z+=dz/d*.35}
 }
 function zBite(d){
   const p=G.players.solo;if(!p.alive)return;let left=d;
@@ -927,11 +971,11 @@ function zGameOver(){
     G.phase='end';shown='end';show('end');try{wake?.release()}catch(e){}document.body.classList.remove('gray','lowhp');
     $('endTitle').textContent='Os zumbis te pegaram!';$('endSub').textContent='Você chegou na onda '+Z.wave;
     $('rank').innerHTML=`<div class="rk"><b>🧟</b><span></span><span>${esc(me.name)}</span><span>${Z.kills} zumbis</span></div>`;
-    $('bAgain').style.display='';$('endWait').style.display='none';
-    for(const z of Z.list)z.el.remove();Z.list=[];
+    $('bAgain').style.display='';$('endWait').style.display='none';zClear();
   },1800);
 }
-function zStop(){Z.on=false;cancelAnimationFrame(Z.raf);for(const z of Z.list)z.el.remove();Z.list=[];$('zL').classList.remove('on');$('zR').classList.remove('on');$('zLayer').style.transform=''}
+function zClear(){if(Z.T)for(const z of Z.list){Z.T.scene.remove(z.g);z.el.remove()}Z.list=[];if(Z.T)Z.T.r.render(Z.T.scene,Z.T.cam)}
+function zStop(){Z.on=false;cancelAnimationFrame(Z.raf);zClear();$('zL').classList.remove('on');$('zR').classList.remove('on');const c=$('z3d');if(c)c.style.display='none'}
 
 // ---------- vigia da câmera: se a imagem congelar, religa sozinho ----------
 let lastCT=-1,stuck=0,restarting=false;
