@@ -513,7 +513,7 @@ function clientHandle(m){
     if(m.dead)feed(m.fromName+' ➜ '+m.toName+(m.zone==='head'?' (na cabeça)':''));
     return;
   }
-  if(m.t==='nade'&&m.to===net.myId){if(m.kind==='flash'){flashFx();toast('Flash de '+m.from+'!',1500)}else{smokeFx(8000,.9);playS('fumaca',.8);toast('Fumaça de '+m.from+'!',1500)}return}
+  if(m.t==='nade'&&m.to===net.myId){if(m.kind==='flash'){flashFx();toast('Flash de '+m.from+'!',1500)}else{smokeFx(3000,.9);playS('fumaca',.8);toast('Fumaça de '+m.from+'!',1500)}return}
   if(m.t==='miss'&&m.to===net.myId)toast(m.why);
 }
 function feed(t){const d=document.createElement('div');d.textContent=t;$('feed').prepend(d);setTimeout(()=>d.remove(),4200)}
@@ -776,7 +776,7 @@ function throwNade(kind){
     playS(kind==='flash'?'flash':'fumaca',kind==='flash'?.9:.7);
     const W=innerWidth*.3;let targets=[];
     if(detector){const boxes=detect();const cands=opponents();for(const b of boxes){const r=v2s(b),cx=r.x+r.w/2;if(Math.abs(cx-innerWidth/2)<W){const who=whoIs(b,cands);if(who&&!targets.includes(who.color))targets.push(who.color)}}}
-    if(kind==='smoke')smokeFx(5000,.55);
+    if(kind==='smoke')smokeFx(3000,.55);
     if(net.solo){toast(targets.length?'Granada pegou: '+targets.map(c=>CBY[c].n).join(', '):'A granada não pegou ninguém',1200);return}
     send({t:'nade',kind,colors:targets});
     toast(targets.length?'Granada pegou '+targets.length+' jogador(es)':'A granada não pegou ninguém',1200);
