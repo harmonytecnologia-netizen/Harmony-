@@ -115,7 +115,8 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
     <p style="margin:0 0 14px;opacity:.8;font-size:14px">Cenário montado pela gente. Rodada 1 começa só com a Desert Eagle; cada rodada libera uma arma nova.</p>
     <label>Escolha seu operador</label>
     <div id="ops"></div>
-    <label for="sens1">Sensibilidade do giro (maior = vira tudo sem girar o corpo)</label><div class="row" style="align-items:center"><input type="range" class="sens" id="sens1" min="1" max="5" step=".5" style="flex:1"><b class="sensv mono"></b></div>
+    <label>Jeito de mirar na Fase</label><div class="seg aimseg"><button data-v="dedo">Arrastando o dedo</button><button data-v="giro">Mexendo o celular</button></div>
+    <label for="sens1">Sensibilidade da mira</label><div class="row" style="align-items:center"><input type="range" class="sens" id="sens1" min="1" max="5" step=".5" style="flex:1"><b class="sensv mono"></b></div>
     <div class="row" style="margin-top:16px"><button class="btn alt" id="pBack">Voltar</button><button class="btn hot" id="pGo">Começar a fase</button></div>
   </div>
 </section>
@@ -145,7 +146,8 @@ body.fase #cam{visibility:hidden}
     <div class="small" id="calInfo"><b>Todo mundo precisa calibrar.</b> Vire o celular para o seu peito, bem de perto, e toque no botão. Ou mire no peito de um amigo e toque em "Calibrar" ao lado do nome dele. Assim o jogo aprende a cor exata da sua camiseta na luz da sua casa.</div>
     <label>Seu operador na Fase</label>
     <div class="seg" id="segOp"></div>
-    <label for="sens2">Sensibilidade do giro na Fase</label><div class="row" style="align-items:center"><input type="range" class="sens" id="sens2" min="1" max="5" step=".5" style="flex:1"><b class="sensv mono"></b></div>
+    <label>Jeito de mirar na Fase</label><div class="seg aimseg"><button data-v="dedo">Arrastando o dedo</button><button data-v="giro">Mexendo o celular</button></div>
+    <label for="sens2">Sensibilidade da mira na Fase</label><div class="row" style="align-items:center"><input type="range" class="sens" id="sens2" min="1" max="5" step=".5" style="flex:1"><b class="sensv mono"></b></div>
     <div id="hostOpts">
       <label>Onde jogar</label>
       <div class="seg" id="segMode"></div>
@@ -338,7 +340,7 @@ body.lowhp #hpbar i{background:linear-gradient(90deg,#ff2d3d,#ff8a1f)}
 </style>
 <section id="play" class="screen">
   <div id="zLayer"></div>
-  <div id="fCtl"><div id="joy"><i></i></div><div id="joyHint">◀ arraste aqui para andar · mire mexendo o celular · toque para atirar ▶</div></div>
+  <div id="fCtl"><div id="joy"><i></i></div><div id="joyHint">◀ arraste aqui para andar · arraste à direita para mirar · toque para atirar ▶</div></div>
   <div id="zL" class="zarrow">◀</div><div id="zR" class="zarrow">▶</div>
   <div id="muzzle"></div>
   <div id="smoke"></div>
@@ -428,7 +430,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 
 // ---------- local state ----------
 let store={};try{store=JSON.parse(localStorage.getItem('lt-ar')||'{}')}catch(e){}
-var FASE={on:false,last:false,op:'soldado',sens:2.5,gy:null,gp:0,avs:{},shots:0,x:0,z:14,yaw:0,pitch:0,bob:0,walkT:0,hurt:0,unl:['deagle'],boxes:[],map:null,mv:{x:0,y:0},look:null,joy:null,regenT:0};
+var FASE={on:false,last:false,op:'soldado',sens:2.5,aim:'dedo',gy:null,gp:0,avs:{},shots:0,x:0,z:14,yaw:0,pitch:0,bob:0,walkT:0,hurt:0,unl:['deagle'],boxes:[],map:null,mv:{x:0,y:0},look:null,joy:null,regenT:0};
 const FASE_ORDER=['deagle','escopeta','sub','ak47','sniper'];
 const OPS={
   soldado:{n:'Soldado',d:'Equilibrado. 3 placas.',c:'#2bf0ff',spd:1,pl:3},
@@ -733,6 +735,9 @@ $('bCalHead').onclick=()=>{
 $('bStart').onclick=()=>{if(G.settings.mode&&G.settings.mode!=='casa'){if(G.settings.mode==='pvp'&&Object.keys(G.players).length<2){$('lobbyErr').textContent='Um contra o outro precisa de pelo menos 2 jogadores.';return}$('lobbyErr').textContent='';hostStart();return}if(Object.keys(G.players).length<2){$('lobbyErr').textContent='Precisa de pelo menos 2 jogadores. Os amigos entram pelo código.';return}const nc=Object.values(G.players).filter(p=>!Array.isArray(p.ref)).map(p=>p.name);if(nc.length&&!$('bStart').dataset.ok){$('bStart').dataset.ok=1;$('lobbyErr').textContent='Falta calibrar a camiseta de: '+nc.join(', ')+'. Sem isso o tiro pode não contar. Toque de novo para começar mesmo assim.';return}$('lobbyErr').textContent='';hostStart()};
 $('bLeave').onclick=leave;
 $('segOp').onclick=e=>{const b=e.target.closest('button');if(!b)return;FASE.op=b.dataset.v;store.op=FASE.op;save();send({t:'upd',op:FASE.op})};
+function syncAim(){for(const sg of document.querySelectorAll('.aimseg'))for(const b of sg.children)b.setAttribute('aria-pressed',b.dataset.v===FASE.aim)}
+if(store.aim)FASE.aim=store.aim;if(store.sens)FASE.sens=+store.sens;syncAim();
+for(const sg of document.querySelectorAll('.aimseg'))sg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;FASE.aim=b.dataset.v;store.aim=FASE.aim;save();if(FASE.aim==='giro')askGyro();syncAim()});
 for(const r of document.querySelectorAll('.sens')){const sync=()=>{for(const q of document.querySelectorAll('.sens')){q.value=FASE.sens;q.nextElementSibling.textContent=FASE.sens+'x'}};
   r.addEventListener('input',()=>{FASE.sens=+r.value;store.sens=FASE.sens;save();sync()});sync()}
 
@@ -1063,7 +1068,7 @@ function zCam(){
   if(T.r.domElement.width!==Math.round(W*T.r.getPixelRatio())||T.r.domElement.height!==Math.round(H*T.r.getPixelRatio()))T.r.setSize(W,H,false);
   T.cam.aspect=W/H;T.cam.fov=FASE.on?(W>H?62:78):dispVfov();T.cam.zoom=ads?zoomLv:1;T.cam.updateProjectionMatrix();
   if(FASE.on){T.cam.position.set(FASE.x,1.62+FASE.bob,FASE.z);
-    if(Z.gyro&&Z.ori){const d=Math.PI/180,orient=(screen.orientation?.angle??window.orientation??0)*d;
+    if(FASE.aim==='giro'&&Z.gyro&&Z.ori){const d=Math.PI/180,orient=(screen.orientation?.angle??window.orientation??0)*d;
       T.eu.set(Z.ori.b*d,Z.ori.a*d,-Z.ori.g*d,'YXZ');T.cam.quaternion.setFromEuler(T.eu);T.cam.quaternion.multiply(T.q1);T.cam.quaternion.multiply(T.q0.setFromAxisAngle(T.zee,-orient));
       // o giro do celular é multiplicado pela sensibilidade: dá para virar tudo sentado
       const f=(T.fv=T.fv||new Z.T.THREE.Vector3()).set(0,0,-1).applyQuaternion(T.cam.quaternion),gy=Math.atan2(-f.x,-f.z),gp=Math.asin(Math.max(-1,Math.min(1,f.y)));
@@ -1277,7 +1282,7 @@ function fBuild(){
 }
 function fEnter(){
   if(!FASE.map)fBuild();
-  Object.assign(FASE,{on:true,last:!!net.solo,x:0,z:14,yaw:0,pitch:0,gy:null,bob:0,hurt:0,unl:G.mode==='fasepvp'?FASE_ORDER.slice():['deagle'],mv:{x:0,y:0},look:null,joy:null});if(store.sens)FASE.sens=+store.sens;
+  Object.assign(FASE,{on:true,last:!!net.solo,x:0,z:14,yaw:0,pitch:0,gy:null,bob:0,hurt:0,unl:G.mode==='fasepvp'?FASE_ORDER.slice():['deagle'],mv:{x:0,y:0},look:null,joy:null});if(store.sens)FASE.sens=+store.sens;if(store.aim)FASE.aim=store.aim;
   FASE.map.visible=true;Z.T.r.setPixelRatio(1);Z.T.cam.far=40;Z.T.scene.background=FASE.sky;Z.T.scene.fog=FASE.fog;document.body.classList.add('fase');
   for(const b of $('weps').children)b.classList.toggle('lock',!FASE.unl.includes(b.dataset.w));
   if(G.mode!=='fasepvp')wep='deagle';$('joyHint').style.display='';
@@ -1398,15 +1403,16 @@ function fUpdate(dt,now,p){
   const ctl=$('fCtl'),joy=$('joy'),knob=joy.firstElementChild;
   ctl.addEventListener('pointerdown',e=>{
     e.stopPropagation();if(!FASE.on)return;try{ctl.setPointerCapture(e.pointerId)}catch(_){}
-    if(e.clientX<innerWidth*.45&&!FASE.joy){FASE.joy={id:e.pointerId,x:e.clientX,y:e.clientY};joy.style.left=e.clientX+'px';joy.style.top=e.clientY+'px';joy.style.display='block';knob.style.transform='';$('joyHint').style.display='none'}
-    else if(!FASE.look)FASE.look={id:e.pointerId,x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,t:performance.now()};
+    if(e.clientX<innerWidth*.45){FASE.mv.x=FASE.mv.y=0;FASE.joy={id:e.pointerId,x:e.clientX,y:e.clientY};joy.style.left=e.clientX+'px';joy.style.top=e.clientY+'px';joy.style.display='block';knob.style.transform='';$('joyHint').style.display='none'}
+    else FASE.look={id:e.pointerId,x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,t:performance.now()};
   });
   ctl.addEventListener('pointermove',e=>{
     if(FASE.joy&&e.pointerId===FASE.joy.id){let dx=e.clientX-FASE.joy.x,dy=e.clientY-FASE.joy.y;const d=Math.hypot(dx,dy),R=50;if(d>R){dx*=R/d;dy*=R/d}knob.style.transform=`translate(${dx}px,${dy}px)`;FASE.mv.x=dx/R;FASE.mv.y=dy/R}
-    else if(FASE.look&&e.pointerId===FASE.look.id){const k=(ads?.0022/zoomLv:.0055);FASE.yaw-=(e.clientX-FASE.look.x)*k;if(!Z.gyro)FASE.pitch=Math.max(-1.2,Math.min(1.2,FASE.pitch-(e.clientY-FASE.look.y)*k));FASE.look.x=e.clientX;FASE.look.y=e.clientY}
+    else if(FASE.look&&e.pointerId===FASE.look.id){const k=.0016*FASE.sens*(ads?1.6/zoomLv:1);FASE.yaw-=(e.clientX-FASE.look.x)*k;if(FASE.aim!=='giro'||!Z.gyro)FASE.pitch=Math.max(-1.2,Math.min(1.2,FASE.pitch-(e.clientY-FASE.look.y)*k));FASE.look.x=e.clientX;FASE.look.y=e.clientY}
   });
   const up=e=>{if(FASE.joy&&e.pointerId===FASE.joy.id){FASE.joy=null;FASE.mv.x=FASE.mv.y=0;joy.style.display='none'}if(FASE.look&&e.pointerId===FASE.look.id){const L=FASE.look;FASE.look=null;if(e.type==='pointerup'&&Math.hypot(e.clientX-L.x0,e.clientY-L.y0)<14&&performance.now()-L.t<350){startTrigger();setTimeout(stopTrigger,WEAPONS[wep].auto?140:30)}}};
-  ctl.addEventListener('pointerup',up);ctl.addEventListener('pointercancel',up);
+  ctl.addEventListener('pointerup',up);ctl.addEventListener('pointercancel',up);ctl.addEventListener('lostpointercapture',up);
+  addEventListener('blur',()=>{FASE.joy=null;FASE.look=null;FASE.mv.x=FASE.mv.y=0;joy.style.display='none'});
 }
 function zStop(){if(FASE.on)fExit();Z.on=false;cancelAnimationFrame(Z.raf);zClear();$('zL').classList.remove('on');$('zR').classList.remove('on');const c=$('z3d');if(c)c.style.display='none'}
 
