@@ -179,7 +179,7 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
 #gunKick.kick{animation:kick var(--kd,.09s) ease-out}
 @keyframes kick{0%{transform:none}30%{transform:translate(var(--kx,0px),var(--ky,14px)) rotate(var(--kr,0deg)) scale(1.04)}100%{transform:none}}
 @media (orientation:portrait){#gunWrap{width:96vw;bottom:0}}
-#gun{position:relative}#gun .wi[data-w=deagle]{width:74%;margin:0 auto}#gunSvg{display:none!important}#gun .wi{display:none;width:100%;height:auto;filter:drop-shadow(0 -4px 18px rgba(0,0,0,.5))}#gun .wi.on{display:block}#gunSvg{display:block;width:100%}#gun.img #gunSvg{display:none}#gun .w{display:none}#gun .w.on{display:inline}
+#gun{position:relative}#gun .wi[data-w=deagle]{width:74%;margin:0 auto}#gun .wi[data-w=ak47]{width:125%;max-width:none;margin-left:-12.5%}#gunSvg{display:none!important}#gun .wi{display:none;width:100%;height:auto;filter:drop-shadow(0 -4px 18px rgba(0,0,0,.5))}#gun .wi.on{display:block}#gunSvg{display:block;width:100%}#gun.img #gunSvg{display:none}#gun .w{display:none}#gun .w.on{display:inline}
 #gun>.mf{position:absolute;left:var(--mx,50%);top:var(--my,0%);width:46%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,#fffbe0 0,#ffd23f 18%,rgba(255,122,26,.8) 38%,rgba(255,61,0,0) 70%);mix-blend-mode:screen;pointer-events:none}
 body[data-glow=ciano] #gun>.mf{background:radial-gradient(circle,#fff 0,#9ff8ff 18%,rgba(43,240,255,.8) 38%,rgba(0,140,255,0) 70%)}
 #gun .mf{opacity:0}#gunKick.kick .mf{animation:mf .07s}
@@ -664,7 +664,7 @@ const WEAPONS={
  deagle:{n:'Desert Eagle',b:'Deagle',shell:'b',mx:'50%',mag:7,rate:380,auto:false,dmg:45,reload:1800,zmax:2,sight:'iron',snd:'deagle',rl:'recarga_pistola',kick:{x:'0px',y:'22px',r:'-4deg',d:'.16s'}},
  escopeta:{n:'Escopeta 12',b:'12',shell:'r',shellAt:420,mx:'47.7%',mag:6,rate:950,auto:false,dmg:85,reload:2600,zmax:1.5,sight:'iron',snd:'escopeta',after:['pump',330],rl:'pump',falloff:true,tol:.09,kick:{x:'0px',y:'30px',r:'-3deg',d:'.2s'}},
  sniper:{n:'Rifle de longa distância',b:'Rifle',shell:'b',shellAt:520,mx:'54.8%',mag:5,rate:1400,auto:false,dmg:95,reload:2800,zmax:6,sight:'scope',snd:'sniper',after:['ferrolho',420],rl:'recarga_fuzil',head:2.2,kick:{x:'0px',y:'26px',r:'-2deg',d:'.22s'}},
- ak47:{n:'AK-47',b:'AK-47',mx:'52.5%',mag:30,rate:90,auto:true,dmg:22,reload:2500,zmax:2.5,sight:'iron',snd:'ak_tiro',loop:'ak_loop',fim:'ak_fim',rl:'recarga_fuzil',shell:'b',kick:{x:'3px',y:'14px',r:'1deg',d:'.08s'}},
+ ak47:{n:'AK-47',b:'AK-47',mx:'48%',mag:30,rate:90,auto:true,dmg:22,reload:2500,zmax:2.5,sight:'iron',snd:'ak_tiro',loop:'ak_loop',fim:'ak_fim',rl:'recarga_fuzil',shell:'b',kick:{x:'3px',y:'14px',r:'1deg',d:'.08s'}},
  sub:{n:'Submetralhadora',b:'Sub',mx:'50%',mag:32,rate:55,auto:true,dmg:13,reload:2000,zmax:2,sight:'iron',snd:'sub_tiro',loop:'sub_loop',fim:'sub_fim',rl:'recarga_pistola',shell:'s',kick:{x:'2px',y:'9px',r:'1deg',d:'.05s'}}};
 let wep=store.wep&&WEAPONS[store.wep]?store.wep:'ak47';
 const ammoBy=Object.fromEntries(Object.keys(WEAPONS).map(k=>[k,WEAPONS[k].mag]));
