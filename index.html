@@ -885,18 +885,25 @@ $('zoom').addEventListener('input',e=>{zoomLv=+e.target.value;applyZoom()});
 $('zoomBox').addEventListener('pointerdown',e=>e.stopPropagation());
 
 // quem é cada pessoa na câmera: camiseta (peito) + faixa (cabeça, opcional)
-function torsoPx(b){return samplePx(b.originX+b.width*.34,b.originY+b.height*.22,b.width*.32,b.height*.28)}
-function headPx(b){return samplePx(b.originX+b.width*.3,b.originY,b.width*.4,b.height*.12)}
+// onde fica a cabeça e onde começa a camiseta, mesmo com a pessoa cortada na parte de baixo da tela (de perto)
+function pGeo(b){const vh=video.videoHeight||720,clip=b.originY+b.height>=vh*.96,headH=clip?Math.min(b.height*.45,b.width*.5):Math.min(b.height*.16,b.width*.55);return {clip,headH}}
+function torsoPx(b){const g=pGeo(b),y0=b.originY+g.headH*1.25,y1=g.clip?Math.min(b.originY+b.height,y0+g.headH*2.2):b.originY+b.height*.5,h=y1-y0;if(h<4)return [];return samplePx(b.originX+b.width*.3,y0,b.width*.4,h)}
+function headPx(b){const g=pGeo(b);return samplePx(b.originX+b.width*.3,b.originY,b.width*.4,g.headH*.8)}
+const idMem=[];
 function whoIs(b,cands){
   if(!b||!cands.length)return null;if(cands.length===1)return cands[0];
   const withHead=cands.some(c=>Array.isArray(c.headRef));
   let hit=identify(torsoPx(b),cands);
   if(withHead){const hp=headPx(b);if(hp.length){const m=medLab(hp),ds=cands.filter(c=>Array.isArray(c.headRef)).map(c=>[dLab(m,c.headRef),c]).sort((a,b)=>a[0]-b[0]);
     if(ds.length&&ds[0][0]<30&&(!ds[1]||ds[1][0]-ds[0][0]>12))hit=ds[0][1]}}
+  // lembra quem é quem por 2 s: mirando na cabeça (camiseta fora da mira/da tela) ainda vale
+  const now=performance.now(),cx=b.originX+b.width/2;
+  if(hit){idMem.push({cx,w:b.width,id:hit.id,t:now});while(idMem.length>12||(idMem[0]&&now-idMem[0].t>2500))idMem.shift()}
+  else{for(let i=idMem.length-1;i>=0;i--){const m=idMem[i];if(now-m.t<2000&&Math.abs(cx-m.cx)<Math.max(b.width,m.w)*.6){hit=cands.find(c=>c.id===m.id)||null;if(hit)break}}}
   return hit;
 }
 const opponents=()=>(net.solo?COLORS.map(c=>({id:c.k,color:c.k,hue:null,name:c.n,alive:true})):Object.values(G.players).filter(q=>q.id!==net.myId)).filter(q=>net.solo||q.alive!==false);
-function zoneOf(b){const r=(aimVideo().y-b.originY)/b.height;return r<.17?'head':r>.62?'legs':'body'}
+function zoneOf(b){const g=pGeo(b),dy=aimVideo().y-b.originY;if(dy<g.headH*1.05)return 'head';if(g.clip)return 'body';return dy/b.height>.62?'legs':'body'}
 
 // efeitos de acerto
 function fxAt(x,y,text,cls){
