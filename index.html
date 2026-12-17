@@ -72,6 +72,9 @@ details li{margin:6px 0;color:#c8d0e4;font-size:15px}
       <button class="btn" id="bCreate">Criar sala</button>
       <button class="btn alt" id="bSolo">Treinar sozinho</button>
     </div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn hot" id="bZombie">🧟 Modo Zumbi</button>
+    </div>
     <label for="code">Entrar na sala de um amigo</label>
     <div class="row">
       <input id="code" inputmode="numeric" maxlength="4" placeholder="Código de 4 números" style="flex:2 1 160px">
@@ -232,8 +235,24 @@ body.lowhp #play::after{content:"";position:absolute;inset:0;pointer-events:none
 #iron svg{position:absolute;left:50%;top:50%;width:min(80vw,80vh);height:min(80vw,80vh);transform:translate(-50%,-50%)}
 #play.ads:not(.scope) #iron{opacity:1}#play.ads:not(.scope) #scope{opacity:0}
 #iron.kick svg{animation:skick .12s}
+#zLayer{position:absolute;inset:0;pointer-events:none;z-index:0;isolation:isolate;transform-origin:50% 50%;overflow:hidden}
+.zb{position:absolute;pointer-events:none}
+.zb img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;animation:zw var(--sp,.9s) ease-in-out infinite alternate;filter:drop-shadow(0 10px 12px rgba(0,0,0,.5))}
+.zb.atk img{animation:za .55s ease-in-out infinite alternate}
+.zb.stun img{animation:none;filter:brightness(1.6) saturate(.4)}
+.zb.hit img{animation:zh .15s}
+.zb.dead{transition:opacity .8s}.zb.dead img{animation:zd .8s ease-in forwards}.zb.dead .zbar{display:none}
+@keyframes zw{0%{transform:rotate(-3deg) translateY(0)}100%{transform:rotate(3deg) translateY(-2%)}}
+@keyframes za{0%{transform:scale(1) rotate(-2deg)}100%{transform:scale(1.06) rotate(2deg)}}
+@keyframes zh{50%{filter:brightness(2) sepia(1) hue-rotate(-40deg) saturate(4)}}
+@keyframes zd{to{transform:rotate(80deg) translateY(30%);opacity:0}}
+.zbar{position:absolute;left:25%;right:25%;top:-10px;height:6px;background:rgba(0,0,0,.6);border-radius:3px;overflow:hidden}.zbar b{display:block;height:100%;width:100%;background:#ff2d3d}
+.zarrow{position:absolute;top:50%;transform:translateY(-50%);font-size:44px;color:#ff2d55;text-shadow:0 0 12px #f00;opacity:0;pointer-events:none;animation:hb .8s infinite}
+.zarrow.on{opacity:1}#zL{left:6px}#zR{right:6px}
 </style>
 <section id="play" class="screen">
+  <div id="zLayer"></div>
+  <div id="zL" class="zarrow">◀</div><div id="zR" class="zarrow">▶</div>
   <div id="muzzle"></div>
   <div id="smoke"></div>
   <div id="bloodScr"></div>
@@ -436,7 +455,7 @@ let loopOn=false;
 function loop(){
   if(!loopOn)return;
   const playing=$('play').classList.contains('on');
-  if(playing&&detector){const bx=detect();locked=targetAtCenter(bx);lockedAt=performance.now();$('cross').classList.toggle('lock',!!locked);try{drawTags(bx)}catch(e){tags=[]}drawLock(locked)}else{tags=[];drawLock(null)}
+  if(playing&&detector&&G.mode!=='zumbi'){const bx=detect();locked=targetAtCenter(bx);lockedAt=performance.now();$('cross').classList.toggle('lock',!!locked);try{drawTags(bx)}catch(e){tags=[]}drawLock(locked)}else{tags=[];drawLock(null)}
   setTimeout(()=>requestAnimationFrame(loop),70);
 }
 
@@ -547,6 +566,7 @@ async function joinRoom(code){
   G.phase='lobby';
 }
 function leave(){
+  try{zStop()}catch(e){}
   try{net.peer?.destroy()}catch(e){}
   Object.assign(net,{peer:null,isHost:false,conns:new Map(),hostConn:null,myId:null,solo:false});
   G={phase:'menu',players:{},settings:{dur:300,hp:100},endsLocal:0};shown='menu';document.body.classList.remove('gray');
@@ -601,6 +621,7 @@ function busy(b,on,txt){b.disabled=on;if(on){b.dataset.t=b.textContent;b.textCon
 function errText(e){if(e?.name==='NotAllowedError')return 'Permita o uso da câmera para jogar (cadeado na barra de endereço).';return e?.message||String(e)}
 $('bCreate').onclick=async()=>{const b=$('bCreate');busy(b,true,'Criando…');try{await prep();await createRoom();show('lobby');renderLobby()}catch(e){$('menuErr').textContent=errText(e);leaveSilently()}busy(b,false)};
 $('bJoin').onclick=async()=>{const code=$('code').value.replace(/\D/g,'');if(code.length!==4){$('menuErr').textContent='Digite o código de 4 números.';return}const b=$('bJoin');busy(b,true,'Entrando…');try{await prep();await joinRoom(code);show('lobby');renderLobby()}catch(e){$('menuErr').textContent=errText(e);leaveSilently()}busy(b,false)};
+$('bZombie').onclick=async()=>{askGyro();try{await prep();zStart()}catch(e){$('menuErr').textContent=errText(e)}};
 $('bSolo').onclick=async()=>{try{await prep();net.solo=true;net.myId='solo';G={phase:'play',players:{solo:{id:'solo',name:me.name,color:me.color,hue:me.hue,hp:100,armor:150,spare:3,nades:{flash:9,smoke:9},kills:0,deaths:0,alive:true}},settings:{dur:0,hp:100,plates:3},endsLocal:0};enterPlay();toast('Treino: mire em alguém e atire',2500)}catch(e){$('menuErr').textContent=errText(e)}};
 function leaveSilently(){try{net.peer?.destroy()}catch(e){}Object.assign(net,{peer:null,isHost:false,conns:new Map(),hostConn:null,myId:null,solo:false})}
 $('code').addEventListener('keydown',e=>{if(e.key==='Enter')$('bJoin').click()});
@@ -677,7 +698,7 @@ function renderHud(){
   document.body.classList.toggle('lowhp',p.alive&&p.hp<=30);
   if(dead){stopTrigger();if(ads)setAds(false)}
 }
-setInterval(()=>{if(G.phase==='play'&&!net.solo)$('timer').textContent=fmt(G.endsLocal-Date.now());if(net.solo)$('timer').textContent='TREINO'},250);
+setInterval(()=>{if(G.phase==='play'&&!net.solo)$('timer').textContent=fmt(G.endsLocal-Date.now());if(net.solo&&G.mode!=='zumbi')$('timer').textContent='TREINO'},250);
 function setWep(k,silent){
   if(!WEAPONS[k])return;stopTrigger();wep=k;store.wep=k;save();
   for(const g of document.querySelectorAll('#gun .wi'))g.classList.toggle('on',g.dataset.w===k);
@@ -745,6 +766,7 @@ function shootOnce(){
   for(const id of ['scope','iron']){const sc=$(id);sc.classList.remove('kick');void sc.offsetWidth;sc.classList.add('kick')}
   const mz=$('muzzle');mz.classList.remove('on');void mz.offsetWidth;mz.classList.add('on');
   if(ammoBy[wep]===0)setTimeout(reload,300);renderHud();
+  if(G.mode==='zumbi'){zShoot(W);return true}
   let box=null;if(detector){box=(W.auto&&performance.now()-lockedAt<160)?locked:targetAtCenter(detect(),W.tol)}
   const cands=opponents();
   const mid=markerNearCenter(box);let hit=mid?cands.find(q=>markerOf(q)===mid):null;
@@ -768,12 +790,14 @@ for(const ev of ['pointerup','pointercancel','blur'])addEventListener(ev,()=>{if
 let nadeBusy=false;
 function throwNade(kind){
   const p=G.players[net.myId];if(G.phase!=='play'||!p||!p.alive||nadeBusy)return;
-  if(!net.solo&&!(p.nades?.[kind]>0)){toast('Acabou essa granada');return}
+  if((!net.solo||G.mode==='zumbi')&&!(p.nades?.[kind]>0)){toast('Acabou essa granada');return}
+  if(G.mode==='zumbi'){p.nades[kind]--;renderHud()}
   nadeBusy=true;audio();buildSounds();playS('pin',1);
   const g=$('nadeFly');g.className='on '+kind;
   setTimeout(()=>{
     nadeBusy=false;g.className='';
     playS(kind==='flash'?'flash':'fumaca',kind==='flash'?.9:.7);
+    if(G.mode==='zumbi'){const n=zNade(kind);if(kind==='smoke')smokeFx(3000,.45);toast(n?(kind==='flash'?'Atordoou ':'Atrasou ')+n+' zumbi(s)!':'A granada não pegou nenhum zumbi',1400);return}
     const W=innerWidth*.3;let targets=[];
     if(detector){const boxes=detect();const cands=opponents();for(const b of boxes){const r=v2s(b),cx=r.x+r.w/2;if(Math.abs(cx-innerWidth/2)<W){const who=whoIs(b,cands);if(who&&!targets.includes(who.color))targets.push(who.color)}}}
     if(kind==='smoke')smokeFx(3000,.55);
@@ -810,6 +834,105 @@ function drawLockSeg(){for(const b of $('segLock').children)b.setAttribute('aria
 $('segLock').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;store.lock=b.dataset.v;try{const o=JSON.parse(localStorage.getItem('lt-ar')||'{}');o.lock=store.lock;localStorage.setItem('lt-ar',JSON.stringify(o))}catch(e){}drawLockSeg()});
 drawLockSeg();
 
+// ---------- MODO ZUMBI (treino sozinho, zumbis em tamanho real pela câmera) ----------
+const Z={on:false,list:[],wave:0,toSpawn:0,nextSpawn:0,kills:0,last:0,yaw:0,pitch:0,gyro:false,pauseUntil:0,raf:0};
+const wrap=a=>((a%360)+540)%360-180;
+addEventListener('deviceorientation',e=>{if(e.alpha==null)return;Z.gyro=true;
+  const ang=(screen.orientation?.angle??window.orientation??0);
+  Z.yaw=ang===90?e.alpha-90:ang===270||ang===-90?e.alpha+90:e.alpha;
+  Z.pitch=(ang%180===0&&e.beta!=null)?e.beta-90:0;if(!(Math.abs(Z.pitch)<80))Z.pitch=0;
+});
+function askGyro(){try{if(typeof DeviceOrientationEvent!=='undefined'&&DeviceOrientationEvent.requestPermission)DeviceOrientationEvent.requestPermission().catch(()=>{})}catch(e){}}
+const vfov=()=>innerHeight>innerWidth?62:42;           // campo de visão vertical aproximado da câmera na tela
+function zStart(){
+  for(const z of Z.list)z.el.remove();
+  Object.assign(Z,{on:true,list:[],wave:0,kills:0,toSpawn:0,nextSpawn:0,last:performance.now(),pauseUntil:performance.now()+2500});
+  net.solo=true;net.myId='solo';
+  G={phase:'play',mode:'zumbi',players:{solo:{id:'solo',name:me.name,color:me.color,hp:100,armor:150,spare:3,nades:{flash:3,smoke:3},kills:0,deaths:0,alive:true}},settings:{dur:0,hp:100,plates:3},endsLocal:0};
+  shown='play';enterPlay();zNextWave();cancelAnimationFrame(Z.raf);Z.raf=requestAnimationFrame(zFrame);
+}
+function zNextWave(){Z.wave++;Z.toSpawn=4+(Z.wave-1)*2;Z.nextSpawn=performance.now()+(Z.wave===1?2500:3500);toast('ONDA '+Z.wave,2200);playS('zumbi2',.8)}
+function zSpawn(){
+  const spread=Z.gyro?(Z.wave<3?55:120):25;
+  const el=document.createElement('div');el.className='zb';el.innerHTML='<div class="zbar"><b></b></div><img src="zombie.webp" alt="">';
+  const v=Math.random();if(v<.33)el.querySelector('img').style.filter='hue-rotate(40deg) saturate(.8)';else if(v<.66)el.querySelector('img').style.filter='brightness(.8) sepia(.3)';
+  el.style.setProperty('--sp',(0.7+Math.random()*.5)+'s');
+  $('zLayer').appendChild(el);
+  const hp=100+15*(Z.wave-1);
+  Z.list.push({el,a:wrap(Z.yaw+(Math.random()*2-1)*spread),d:7+Math.random()*3,hp,max:hp,speed:Math.min(1.9,.55+.12*Z.wave)*(0.85+Math.random()*.3),state:'walk',atk:0,stun:0,slow:0,groan:performance.now()+1000+Math.random()*4000,rect:null});
+}
+function zFrame(now){
+  if(!Z.on)return;Z.raf=requestAnimationFrame(zFrame);
+  const dt=Math.min(.1,(now-Z.last)/1000);Z.last=now;
+  const me1=G.players.solo,W=innerWidth,H=innerHeight,ppd=H/vfov(),zoom=ads?zoomLv:1;
+  $('zLayer').style.transform=zoom>1?`scale(${zoom})`:'';
+  if(me1&&me1.alive&&now>Z.pauseUntil){
+    if(Z.toSpawn>0&&now>=Z.nextSpawn){zSpawn();Z.toSpawn--;Z.nextSpawn=now+Math.max(700,2300-150*Z.wave)}
+    if(Z.toSpawn===0&&!Z.list.some(z=>z.state!=='dead')){Z.pauseUntil=now+3000;setTimeout(()=>{if(Z.on)zNextWave()},2500);Z.toSpawn=-1}
+  }
+  let left=0,right=0;
+  for(const z of Z.list){
+    if(z.state==='dead')continue;
+    const stunned=now<z.stun,slow=now<z.slow?.45:1;
+    if(!stunned&&me1?.alive){
+      if(z.d>1.3){z.d-=z.speed*slow*dt;z.state='walk'}
+      else{z.state='attack';if(now>=z.atk){z.atk=now+1100;zBite(15)}}
+    }
+    if(now>z.groan){z.groan=now+3500+Math.random()*5000;playS(Math.random()<.5?'zumbi1':'zumbi2',Math.max(.15,Math.min(1,1.6/z.d)))}
+    const rel=Z.gyro?wrap(z.a-Z.yaw):z.a,ppm=H/(2*z.d*Math.tan(vfov()*Math.PI/360));
+    const h=1.75*ppm,w=h*.46,cx=W/2-rel*ppd,feet=H/2+1.35*ppm+(Z.gyro?Z.pitch*ppd:0);
+    const x=cx-w/2,y=feet-h;
+    z.rect={x,y,w,h};
+    z.el.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px;z-index:${Math.round(100-z.d*10)};--sp:${z.el.style.getPropertyValue('--sp')}`;
+    z.el.classList.toggle('stun',stunned);z.el.classList.toggle('atk',z.state==='attack');
+    z.el.querySelector('.zbar b').style.width=Math.max(0,z.hp/z.max*100)+'%';
+    if(cx<-w/2)left++;else if(cx>W+w/2)right++;
+  }
+  $('zL').classList.toggle('on',left>0);$('zR').classList.toggle('on',right>0);
+  const tgt=zAtCenter();$('cross').classList.toggle('lock',!!tgt);
+  $('timer').textContent='ONDA '+Z.wave;
+}
+function zAtCenter(tol){
+  const cx=innerWidth/2,cy=innerHeight/2,z0=ads?zoomLv:1,t=innerWidth*(tol||.02);let best=null;
+  for(const z of Z.list){if(z.state==='dead'||!z.rect)continue;
+    const r={x:cx+(z.rect.x-cx)*z0,y:cy+(z.rect.y-cy)*z0,w:z.rect.w*z0,h:z.rect.h*z0};
+    const ix=r.x+r.w*.18,iw=r.w*.64;   // corpo, sem as pontas dos braços
+    if(cx>=ix-t&&cx<=ix+iw+t&&cy>=r.y-t&&cy<=r.y+r.h+t){if(!best||z.d<best.z.d)best={z,r}}}
+  return best;
+}
+function zShoot(W){
+  const hit=zAtCenter(W.tol);if(!hit){if(!W.auto)toast('Errou',400);return}
+  const {z,r}=hit,rel=(innerHeight/2-r.y)/r.h,zone=rel<.17?'head':rel>.62?'legs':'body';
+  const dmg=calcDmg(W,zone,Math.min(1,r.h/innerHeight));z.hp-=dmg;
+  fxAt(innerWidth/2,innerHeight/2,(zone==='head'?'💀 ':'')+dmg,zone==='head'?'head':'');sfx.hit();
+  z.el.classList.remove('hit');void z.el.offsetWidth;z.el.classList.add('hit');
+  if(W.n.startsWith('Escopeta')||zone==='head')z.d=Math.min(z.d+.25,10);
+  if(z.hp<=0){z.state='dead';Z.kills++;G.players.solo.kills=Z.kills;z.el.classList.add('dead');playS(Math.random()<.5?'zmorte1':'zmorte2',.9);feed('Zumbi abatido'+(zone==='head'?' (na cabeça)':''));setTimeout(()=>{z.el.remove();Z.list=Z.list.filter(q=>q!==z)},900);renderHud()}
+}
+function zBite(d){
+  const p=G.players.solo;if(!p.alive)return;let left=d;
+  if(p.armor>0){const a=Math.min(p.armor,left);p.armor-=a;left-=a}
+  p.hp-=left;playS('mordida',1);sfx.hurt();buzz([120,40,120]);hurtFx(true);
+  if(p.hp<=0){p.hp=0;p.alive=false;sfx.dead();renderHud();zGameOver();return}
+  renderHud();
+}
+function zNade(kind){
+  const now=performance.now();let n=0;
+  for(const z of Z.list){if(z.state==='dead'||!z.rect)continue;const cx=z.rect.x+z.rect.w/2;if(Math.abs(cx-innerWidth/2)<innerWidth*.45){n++;if(kind==='flash')z.stun=now+3000;else z.slow=now+3000}}
+  return n;
+}
+function zGameOver(){
+  Z.on=false;cancelAnimationFrame(Z.raf);stopTrigger();
+  setTimeout(()=>{
+    G.phase='end';shown='end';show('end');try{wake?.release()}catch(e){}document.body.classList.remove('gray','lowhp');
+    $('endTitle').textContent='Os zumbis te pegaram!';$('endSub').textContent='Você chegou na onda '+Z.wave;
+    $('rank').innerHTML=`<div class="rk"><b>🧟</b><span></span><span>${esc(me.name)}</span><span>${Z.kills} zumbis</span></div>`;
+    $('bAgain').style.display='';$('endWait').style.display='none';
+    for(const z of Z.list)z.el.remove();Z.list=[];
+  },1800);
+}
+function zStop(){Z.on=false;cancelAnimationFrame(Z.raf);for(const z of Z.list)z.el.remove();Z.list=[];$('zL').classList.remove('on');$('zR').classList.remove('on');$('zLayer').style.transform=''}
+
 // ---------- vigia da câmera: se a imagem congelar, religa sozinho ----------
 let lastCT=-1,stuck=0,restarting=false;
 setInterval(async()=>{
@@ -842,9 +965,9 @@ function showEnd(){
   $('rank').innerHTML=ps.map((p,i)=>`<div class="rk"><b>${i+1}º</b><span class="dot" style="background:${CBY[p.color].hex};color:${CBY[p.color].hex}"></span><span>${esc(p.name)}${p.id===net.myId?' (você)':''}</span><span>${p.kills} abates · ${p.deaths} mortes</span></div>`).join('');
   $('bAgain').style.display=net.isHost?'':'none';$('endWait').style.display=net.isHost?'none':'';
 }
-$('bAgain').onclick=()=>{if(!net.isHost)return;G.phase='lobby';pushState()};
+$('bAgain').onclick=()=>{if(G.mode==='zumbi'){zStart();return}if(!net.isHost)return;G.phase='lobby';pushState()};
 
-window.__lt={get G(){return G},set G(v){G=v},net,hostHandle,clientHandle,hostStart,matchColor,dominantHue,hsv,COLORS,identify,medLab,lab,markerNearCenter,fxAt,hurtFx,flashFx,smokeFx};
+window.__lt={get G(){return G},set G(v){G=v},net,hostHandle,clientHandle,hostStart,matchColor,dominantHue,hsv,COLORS,identify,medLab,lab,markerNearCenter,fxAt,hurtFx,flashFx,smokeFx,Z};
 }
 </script>
 </body>
