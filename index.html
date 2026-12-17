@@ -209,7 +209,8 @@ body.gray #cam{filter:grayscale(1) brightness(.6)}
 @keyframes kick{0%{transform:none}30%{transform:translate(var(--kx,0px),var(--ky,14px)) rotate(var(--kr,0deg)) scale(1.04)}100%{transform:none}}
 @media (orientation:portrait){#gunWrap{width:96vw;bottom:0}}
 #gun{position:relative}#gun .wi[data-w=deagle]{width:74%;margin:0 auto}#gun .wi[data-w=ak47]{width:125%;max-width:none;margin-left:-12.5%}#gunSvg{display:none!important}#gun .wi{display:none;width:100%;height:auto;filter:drop-shadow(0 -4px 18px rgba(0,0,0,.5))}#gun .wi.on{display:block}#gunSvg{display:block;width:100%}#gun.img #gunSvg{display:none}#gun .w{display:none}#gun .w.on{display:inline}
-#gun>.mf{position:absolute;left:var(--mx,50%);top:var(--my,0%);width:13%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,#fff 0,#fff2b0 22%,#ffb23f 45%,rgba(255,90,10,.6) 62%,rgba(255,60,0,0) 75%);clip-path:polygon(50% 0,58% 38%,100% 50%,58% 62%,50% 100%,42% 62%,0 50%,42% 38%);pointer-events:none}
+#gun>.mf{position:absolute;left:var(--mx,50%);top:var(--my,0%);width:24%;aspect-ratio:1;transform:translate(-50%,-50%);background-size:100% 100%;mix-blend-mode:screen;pointer-events:none}
+.smk{position:absolute;left:0;top:0;border-radius:50%;pointer-events:none;z-index:3;background:radial-gradient(circle,rgba(215,215,220,.55) 0,rgba(190,190,195,.35) 40%,rgba(170,170,175,0) 70%)}
 #gun .mf{opacity:0}#gunKick.kick .mf{animation:mf .07s}
 @keyframes mf{0%{opacity:1}100%{opacity:0}}
 #gunWrap.swap{transform:translateX(-50%) translateY(70%)}
@@ -321,7 +322,7 @@ body.lowhp #hpbar i{background:linear-gradient(90deg,#ff2d3d,#ff8a1f)}
 #play.ads:not(.scope) #adsDot{opacity:1}
 #iron{display:none!important}
 #gunWrap{position:absolute;bottom:0;left:0;width:auto;transform:none!important;transition:transform .18s ease,opacity .18s;transform-origin:var(--ox,50%) 0}
-#play.ads #gunWrap{transform:scale(1.65)!important;bottom:0!important;opacity:1}
+#play.ads #gunWrap{transform:rotate(var(--adr,0deg)) scale(1.5)!important;bottom:0!important;opacity:1}
 #play.ads.scope #gunWrap{opacity:0!important}
 #gunWrap.swap{transform:translateY(60%)!important}
 #gun .wi{width:100%!important;margin:0!important}
@@ -865,7 +866,11 @@ function placeGun(){
   const im=document.querySelector(`#gun .wi[data-w="${wep}"]`),gw=$('gunWrap');if(!im||!im.naturalWidth)return;
   const W=innerWidth,H=innerHeight,ar=im.naturalWidth/im.naturalHeight,h=H/2,w=h*ar,mx=parseFloat(WEAPONS[wep].mx)/100;
   gw.style.width=w+'px';gw.style.left=(W/2-mx*w)+'px';gw.style.setProperty('--ox',(mx*100)+'%');
+  const c=gunCenter(im);if(c){const x=(im.offsetLeft+c[0]*im.offsetWidth)/gw.offsetWidth,dx=(x-mx)*w,dy=c[1]*h;gw.style.setProperty('--adr',Math.min(40,Math.atan2(dx,dy)*180/Math.PI*1.35).toFixed(1)+'deg')}
 }
+const GC={};
+function gunCenter(im){const k=im.dataset.w;if(GC[k])return GC[k];try{const n=96,c=document.createElement('canvas');c.width=n;c.height=Math.round(n*im.naturalHeight/im.naturalWidth);const g=c.getContext('2d');g.drawImage(im,0,0,c.width,c.height);const d=g.getImageData(0,0,c.width,c.height).data;let sx=0,sy=0,t=0;
+  for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){if(d[(y*c.width+x)*4+3]>128){sx+=x;sy+=y;t++}}if(!t)return null;return GC[k]=[sx/t/c.width,sy/t/c.height]}catch(e){return null}}
 addEventListener('resize',()=>setTimeout(placeGun,60));
 function setWep(k,silent){
   if(!WEAPONS[k])return;if(FASE&&FASE.on&&!FASE.unl.includes(k)){toast('Essa arma libera na rodada '+(FASE_ORDER.indexOf(k)+1),1200);return}stopTrigger();wep=k;store.wep=k;save();
@@ -930,11 +935,38 @@ function hurtFx(heavy){
 }
 
 
+// fogo do cano: labaredas desenhadas uma vez (6 formatos), sorteadas a cada tiro
+const MF=[];
+function buildMF(){
+  for(let v=0;v<6;v++){const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');g.translate(128,128);g.globalCompositeOperation='lighter';
+    const glow=g.createRadialGradient(0,0,0,0,0,110);glow.addColorStop(0,'rgba(255,200,120,.55)');glow.addColorStop(.4,'rgba(255,120,30,.18)');glow.addColorStop(1,'rgba(255,80,0,0)');g.fillStyle=glow;g.fillRect(-128,-128,256,256);
+    const n=4+Math.floor(Math.random()*3),a0=Math.random()*Math.PI;
+    for(let i=0;i<n;i++){const a=a0+i*Math.PI*2/n+(Math.random()-.5)*.5,L=50+Math.random()*70,W2=8+Math.random()*10;g.save();g.rotate(a);
+      const gr=g.createLinearGradient(0,0,L,0);gr.addColorStop(0,'rgba(255,255,235,1)');gr.addColorStop(.25,'rgba(255,225,120,.95)');gr.addColorStop(.6,'rgba(255,140,30,.7)');gr.addColorStop(1,'rgba(255,70,0,0)');g.fillStyle=gr;
+      g.beginPath();g.moveTo(0,-W2);g.quadraticCurveTo(L*.45,-W2*(.6+Math.random()*.6),L,(Math.random()-.5)*4);g.quadraticCurveTo(L*.45,W2*(.6+Math.random()*.6),0,W2);g.closePath();g.fill();g.restore()}
+    // fagulhas
+    for(let i=0;i<14;i++){const a=Math.random()*Math.PI*2,r=20+Math.random()*90;g.fillStyle=`rgba(255,${180+Math.random()*60|0},80,${.4+Math.random()*.5})`;g.fillRect(Math.cos(a)*r,Math.sin(a)*r,2,2)}
+    const core=g.createRadialGradient(0,0,0,0,0,30);core.addColorStop(0,'rgba(255,255,255,1)');core.addColorStop(.5,'rgba(255,240,190,.9)');core.addColorStop(1,'rgba(255,200,80,0)');g.fillStyle=core;g.beginPath();g.arc(0,0,30,0,7);g.fill();
+    MF.push('url('+c.toDataURL('image/png')+')')}
+}
+let smokeN=0,shotN=0;
+function muzzleFx(W){
+  if(!MF.length)buildMF();const mf=document.querySelector('#gun .mf');mf.style.backgroundImage=MF[Math.random()*MF.length|0];
+  const sc=(W.n.startsWith('Escopeta')?1.5:W.auto?.85:1.1)*(.85+Math.random()*.3),rot=Math.random()*360;
+  try{mf.animate([{opacity:1,transform:`translate(-50%,-50%) rotate(${rot}deg) scale(${sc})`},{opacity:.7,transform:`translate(-50%,-50%) rotate(${rot}deg) scale(${sc*1.1})`,offset:.4},{opacity:0,transform:`translate(-50%,-50%) rotate(${rot}deg) scale(${sc*.7})`}],{duration:55,easing:'linear'})}catch(e){}
+  // fumaça saindo do cano (na rajada, a cada 3 tiros)
+  shotN++;if(W.auto&&shotN%3)return;if(smokeN>6)return;
+  const r=mf.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,base=Math.max(30,r.width*(W.n.startsWith('Escopeta')?1.3:.8));
+  for(let i=0;i<(W.n.startsWith('Escopeta')?3:2);i++){const d=document.createElement('div');d.className='smk';const sz=base*(.6+Math.random()*.5);d.style.width=d.style.height=sz+'px';$('play').appendChild(d);smokeN++;
+    const dx=(Math.random()-.5)*40,dy=-(40+Math.random()*60),dur=900+Math.random()*600;
+    const an=d.animate([{transform:`translate(${cx-sz/2}px,${cy-sz/2}px) scale(.4)`,opacity:.9},{transform:`translate(${cx-sz/2+dx}px,${cy-sz/2+dy}px) scale(2.2)`,opacity:0}],{duration:dur,easing:'cubic-bezier(.2,.6,.4,1)',delay:30+i*60,fill:'both'});
+    an.onfinish=()=>{d.remove();smokeN--}}
+}
 // animações do tiro sem travar (Web Animations, sem recalcular a página)
 function kickAnim(W){
   const k=$('gunKick'),kx=parseFloat(W.kick.x),ky=parseFloat(W.kick.y),kr=parseFloat(W.kick.r),d=parseFloat(W.kick.d)*1000;
   try{k.animate([{transform:'none'},{transform:`translate(${kx}px,${ky}px) rotate(${kr}deg) scale(1.03)`,offset:.3},{transform:'none'}],{duration:d,easing:'ease-out'})}catch(e){}
-  const mf=document.querySelector('#gun .mf'),rot=Math.random()*90,sc=.8+Math.random()*.5;try{mf.animate([{opacity:1,transform:`translate(-50%,-50%) rotate(${rot}deg) scale(${sc})`},{opacity:0,transform:`translate(-50%,-50%) rotate(${rot}deg) scale(${sc*1.3})`}],{duration:45,easing:'ease-out'})}catch(e){}
+  muzzleFx(W);
   if(ads&&W.sight==='scope'){try{$('scope').animate([{transform:'translateY(0)'},{transform:'translateY(14px)'},{transform:'translateY(0)'}],{duration:160})}catch(e){}}
 }
 function updAmmo(){$('ammo').textContent=reloading?'…':ammoBy[wep]+'/'+WEAPONS[wep].mag}
