@@ -1,0 +1,22 @@
+{
+ "data": "2026-12-18",
+ "conta": "17841449079341071",
+ "09h": [
+  {"acao": "create_story", "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)", "pauta": "barracão sob medida: estrutura em montagem vista de baixo (faixa + botão BARRACÃO)", "destaque": "Barracões", "media_id": "18122309740807916"},
+  {"acao": "create_story", "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)", "pauta": "calha/rufo: rufo com pingadeira evita mancha na parede (topo, texto embaixo + ponto)", "destaque": "Calhas", "media_id": "18102732515105939"},
+  {"acao": "create_story", "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)", "pauta": "pergunta: qual eletrodo você mais usa, 6013 / 7018 / 6010 (lista + comenta)", "destaque": "Dicas", "media_id": "17917738227485990"},
+  {"acao": "create_story", "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)", "pauta": "manutenção de portão: motor forçando, cremalheira desalinhada e roldana gasta (faixa + ponto)", "destaque": "Portões", "media_id": "17915708949310324"}
+ ],
+ "15h": [],
+ "20h": [],
+ "post": {
+  "acao": "create_image_post",
+  "arquivo": "composto no navegador (ChatGPT + foto/ov_feed.png)",
+  "pauta": "feed: barracão pronto visto de baixo com o caminhão amarelo/munck vermelho da Metalize",
+  "is_ai_generated": true,
+  "media_id": "18097219067201920",
+  "story_do_post": {"destaque": "Barracões", "media_id": "17931888120442438"}
+ },
+ "publicado_09h": true,
+ "publicado_20h": true
+}

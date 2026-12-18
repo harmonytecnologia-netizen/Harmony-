@@ -40,3 +40,10 @@ data | hora | ação | pauta | media id
 2026-12-17 | 06h45 | story (foto ChatGPT) | barracão pra gado: cobertura de curral sob medida → Barracões | 18230024344340902
 2026-12-17 | 06h45 | obs | 1º story (calha) deu erro 'mídia não encontrada' na 1ª tentativa e saiu na 2ª. Quinta: sem feed. Destaques não adicionados (pendentes pelo app). | —
 2026-12-17 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (de novo a tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: calha dobradeira 18069130829798991 → Calhas; dica eletrodo 18118427111164836 → Dicas (criar); pergunta escada 17940952971147177 → Escadas; barracão pra gado 18230024344340902 → Barracões. Seguem pendentes os de 16/12. João avisado no celular.
+2026-12-18 | 06h30 | story (foto ChatGPT) | barracão sob medida: estrutura em montagem vista de baixo, botão BARRACÃO → Barracões | 18122309740807916
+2026-12-18 | 06h30 | story (foto ChatGPT) | calha/rufo: rufo com pingadeira evita mancha na parede → Calhas | 18102732515105939
+2026-12-18 | 06h30 | story (foto ChatGPT) | pergunta: qual eletrodo você mais usa (6013/7018/6010) → Dicas | 17917738227485990
+2026-12-18 | 06h30 | story (foto ChatGPT) | portão: motor forçando, cremalheira desalinhada e roldana gasta → Portões | 17915708949310324
+2026-12-18 | 06h30 | feed (foto ChatGPT, rótulo IA) | barracão pronto visto de baixo com o caminhão amarelo da Metalize | 18097219067201920
+2026-12-18 | 06h30 | story do feed | barracão pronto + caminhão → Barracões | 17931888120442438
+2026-12-18 | 06h30 | obs | Destaques não adicionados (Instagram deslogado no navegador do app nos dias anteriores; pendentes pelo app). | —
