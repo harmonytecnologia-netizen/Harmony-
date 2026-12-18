@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-21",
+ "obs": "Produção diária 18/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d21_*, r21_*; prompts_chatgpt/2026-12-18_lote.json; script planob/dia_2112_ia.py). 09h REDE home office; feed SEGURANÇA videoporteiro no celular; 15h enquete praia × serra; carrossel REDE/SEGURANÇA casa de praia \"4 checagens antes da temporada\"; 21h enquete música na ceia. 12h REEL padrão 06/12 SOM \"Sua TV de 85\\\" com som de celular?\" (animacoes/reel_tv_som/montar.py: closes ChatGPT, antes→depois da MESMA sala gerado como edição, parede inteira no quadro para as caixas laterais aparecerem; sem voz, sem efeitos; música Deified — The Grey Room / Density & Time com o grave voltando no corte para o \"depois\"; 13,2 s; −14,5 LUFS). 1º Reel da semana 21–27/12.",
+ "musica_reel": "12h: Deified — The Grey Room / Density & Time (YouTube Audio Library, Cinematic; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Tocou o portão? Atende da praia. 📲\n\nCom o videoporteiro integrado, o interfone chama no seu celular: você vê quem está no portão, conversa e abre de onde estiver — da areia, do trabalho ou de outra cidade. Entrega, diarista, visita: nada de casa vazia sem resposta. Precisa de rede firme até o portão, prevista no projeto.\n\nVocê atenderia pelo celular? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Seguranca #Videoporteiro #CasaInteligente #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 4600,
+   "legenda": "Sua TV de 85\" com som de celular? 🎬\n\nTela fina tem alto-falante minúsculo: o diálogo some e a explosão vira chiado. A solução não precisa aparecer: 3 caixas de embutir dentro do próprio painel (esquerda, centro e direita), atrás de tecido acústico, e o subwoofer escondido no rack. Tudo definido junto com a marcenaria.\n\nSalve para conferir no seu projeto.\nComenta: TV ou cinema?\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #Sonorizacao #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "4 checagens antes da temporada. 🌊\n\nA casa de praia vai encher? Confira antes:\n\n1. Wi-Fi até a piscina: ponto de acesso externo no beiral, sinal firme no deck.\n2. Rack com nobreak: caiu a luz, internet, câmeras e portão continuam.\n3. Câmeras no celular: teste o alerta e veja se nenhuma ficou sem sinal.\n4. Ar pelo app: ligue da estrada e chegue com o quarto fresco.\n\nSalve para conferir antes de descer. Qual falta aí? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#CasaDePraia #CasaInteligente #RedeWiFi #Seguranca #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
