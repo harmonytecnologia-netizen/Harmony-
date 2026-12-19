@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-22",
+ "obs": "Produção diária 19/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d22_*, r22_*; prompts_chatgpt/2026-12-19_lote.json; script planob/dia_2212_ia.py). 09h AUTOMAÇÃO portão pelo app; feed AUTOMAÇÃO teclado de cenas \"6 interruptores viram 1 teclado.\"; 15h enquete alarme × câmera; carrossel SOM por zonas \"3 ambientes, 3 músicas, 1 app.\"; 21h enquete fim de ano. 12h REEL padrão 06/12 SEGURANÇA \"3h da manhã. Alguém no jardim?\" (animacoes/reel_alarme_luz/montar.py: closes ChatGPT, antes→depois da MESMA fachada gerado como edição; sem voz, sem efeitos; música Shady — Density & Time com breakdown tenso no \"antes\" e o beat entrando no corte para a casa acesa em 3,7 s; 12,7 s; −13,2 LUFS). 2º Reel da semana 21–27/12.",
+ "musica_reel": "12h: Shady — Density & Time (YouTube Audio Library, Hip-Hop & Rap / Dark; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "6 interruptores viram 1 teclado. ✨\n\nNa entrada da sala, em vez de uma fileira de interruptores, um teclado de cenas: cada tecla muda a casa inteira de uma vez — \"Cheguei\" acende o caminho, \"Jantar\" baixa a luz da mesa, \"Cinema\" fecha a cortina, \"Boa noite\" apaga tudo. Parede limpa e casa que entende a rotina.\n\nQuantas teclas a sua sala teria? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #Iluminacao #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 4600,
+   "legenda": "3h da manhã. Alguém no jardim? 🚨\n\nO sensor de presença externo detecta o movimento e, na hora, a casa inteira acende: jardim, fachada, varanda e luzes de dentro. Ao mesmo tempo chega o alerta no seu celular com a câmera ao vivo. Casa acesa e com gente \"acordada\" deixa de ser alvo fácil — e você vê tudo antes de levantar.\n\nSalve para conferir no seu projeto.\nComenta: luz ou sirene?\n\nAmbiente conceito.\n\n#Seguranca #CasaInteligente #AutomacaoResidencial #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "3 ambientes, 3 músicas, 1 app. 🎶\n\nSom por zonas é isso: cada cômodo toca o que quiser, no volume que quiser.\n\n1. Cozinha: podcast baixinho no café da manhã.\n2. Varanda: playlist alta no churrasco, sem gritar.\n3. Suíte: silêncio ou som para dormir.\n4. No rack: um amplificador multizona e tudo pelo celular.\n\nCaixas de embutir no forro, nenhuma à vista.\n\nSalve para o seu projeto. Qual ambiente você ligaria primeiro? Comenta 👇\n\nAmbiente conceito.\n\n#SomAmbiente #Sonorizacao #CasaInteligente #AltoPadrao #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
