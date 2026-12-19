@@ -1,0 +1,50 @@
+{
+ "ov_1.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "BARRACÃO DE MÁQUINAS",
+  "texto": "Pé-direito e vão pensados pro tamanho da sua máquina. Sob medida, com pintura ou galvanizado.",
+  "botao": "Manda BARRACÃO no direct",
+  "botao_y": 1640,
+  "baixo": 1480,
+  "size": 60
+ },
+ "ov_2.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "CALHA EM DIA",
+  "texto": "Antes da chuva forte, limpe a calha. Folha e barro tampam a saída e a água transborda.",
+  "ponto": [
+   0.6,
+   0.74
+  ],
+  "size": 60
+ },
+ "ov_3.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "PERGUNTA RÁPIDA",
+  "texto": "Onde você mais precisa de uma cobertura metálica?",
+  "lista": [
+   "Garagem",
+   "Área de lazer",
+   "Entrada da casa"
+  ],
+  "lista_y": 1520,
+  "cta_txt": "Comenta aqui embaixo",
+  "cta_y": 1760,
+  "baixo": 1400,
+  "size": 64
+ },
+ "ov_4.png": {
+  "layout": "faixa",
+  "txt_y": 1290,
+  "titulo": "TORRE DE CAIXA D'ÁGUA",
+  "texto": "Caixa de 1.000 litros cheia pesa cerca de 1 tonelada. A torre tem que ser feita pra esse peso.",
+  "ponto": [
+   0.5,
+   0.305
+  ],
+  "size": 58
+ }
+}
