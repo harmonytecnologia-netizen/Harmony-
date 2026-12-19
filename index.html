@@ -1514,7 +1514,7 @@ function roundTick(now){
 }
 function roundBanner(txt,color){const b=$('rBanner');b.textContent=txt;b.style.color=color||'#fff';b.classList.remove('on');void b.offsetWidth;b.classList.add('on')}
 // ---------- granadas de verdade no cenário 3D ----------
-const NADE_V=15,FUSE_FLASH=1.6,SMOKE_TIME=3,FLASH_R=22,SMOKE_R=3.2;
+const NADE_V=15,FUSE_FLASH=1.6,SMOKE_TIME=14,FLASH_R=22,SMOKE_R=3.4;
 function nStep(n,dt){
   n.v[1]-=9.8*dt;let x=n.p[0]+n.v[0]*dt,y=n.p[1]+n.v[1]*dt,z=n.p[2]+n.v[2]*dt,bounce=false;
   for(const B of FASE.boxes){if(x>B.x0&&x<B.x1&&z>B.z0&&z<B.z1&&y<B.top&&y>B.y0){
@@ -1555,11 +1555,11 @@ function nTick(dt){
   }
   const now=performance.now();
   for(const s of FASE.smokes.slice()){const age=(now-s.t0)/1000,life=SMOKE_TIME+1.5;
-    const grow=Math.min(1,age/.8),fade=age>SMOKE_TIME?Math.max(0,1-(age-SMOKE_TIME)/1.5):1;s.r=SMOKE_R*grow*(fade>0?1:0);
+    const g0=Math.min(1,age/2.2),grow=1-(1-g0)*(1-g0),fade=age>SMOKE_TIME?Math.max(0,1-(age-SMOKE_TIME)/1.5):1;s.r=SMOKE_R*grow*(fade>0?1:0);
     for(const sp of s.g.children){sp.scale.setScalar(sp.userData.s*(.4+.6*grow));sp.material.opacity=fade;sp.material.rotation+=dt*.05*sp.userData.dir}
     if(age>life){Z.T.scene.remove(s.g);FASE.smokes=FASE.smokes.filter(q=>q!==s)}}
   // dentro da fumaça: tudo cinza
-  {const c=Z.T.cam.position;let k=0;for(const q of FASE.smokes){if(q.r<.3)continue;const d=Math.hypot(c.x-q.x,(c.y-q.y)*.6,c.z-q.z);k=Math.max(k,Math.min(1,(1-d/q.r)*2.2))}const el=$('smokeIn');const v=k.toFixed(2);if(el.style.opacity!==v)el.style.opacity=v}
+  {const c=Z.T.cam.position;let k=0;for(const q of FASE.smokes){if(q.r<.3)continue;const d=Math.hypot(c.x-q.x,(c.y-q.y)*.6,c.z-q.z),t=1-(d-q.r*.55)/(q.r*1.25);k=Math.max(k,Math.max(0,Math.min(1,t*t*(3-2*t))))}const el=$('smokeIn');const v=k.toFixed(2);if(el.style.opacity!==v)el.style.opacity=v}
   for(const f of FASE.bursts.slice()){const a=(now-f.t0)/220;f.s.material.opacity=Math.max(0,1-a);f.s.scale.setScalar(3+a*6);if(a>=1){Z.T.scene.remove(f.s);FASE.bursts=FASE.bursts.filter(q=>q!==f)}}
 }
 let smokeTex=null,glowTex=null;
@@ -1569,7 +1569,7 @@ function nBoom(n){
   const {THREE}=Z.T,[x,y,z]=n.p,cam=Z.T.cam.position,d=Math.hypot(x-cam.x,y-cam.y,z-cam.z);
   if(n.kind==='smoke'){
     playS('fumaca',Math.max(.15,Math.min(.9,4/(d+1))));
-    const g=new THREE.Group(),N=LITE?22:32;for(let i=0;i<N;i++){const c=new THREE.Color().setHSL(.6,.04,.72+Math.random()*.12);const m=new THREE.SpriteMaterial({map:texSmoke(),transparent:true,depthWrite:false,opacity:1,color:c});const sp=new THREE.Sprite(m);const a=Math.random()*Math.PI*2,r=Math.sqrt(Math.random())*SMOKE_R*.85;sp.position.set(x+Math.cos(a)*r,.3+Math.random()*2.6,z+Math.sin(a)*r);sp.userData={s:3+Math.random()*2.2,dir:Math.random()<.5?1:-1};sp.scale.setScalar(.5);g.add(sp)}
+    const g=new THREE.Group(),N=LITE?22:32;for(let i=0;i<N;i++){const c=new THREE.Color().setHSL(.6,.04,.72+Math.random()*.12);const m=new THREE.SpriteMaterial({map:texSmoke(),transparent:true,depthWrite:false,opacity:1,color:c});const sp=new THREE.Sprite(m);const a=Math.random()*Math.PI*2,r=Math.pow(Math.random(),.7)*SMOKE_R*.9;sp.position.set(x+Math.cos(a)*r,.25+Math.random()*2.4,z+Math.sin(a)*r);sp.userData={s:3.2+Math.random()*2.4,dir:Math.random()<.5?1:-1};sp.scale.setScalar(.5);g.add(sp)}
     Z.T.scene.add(g);FASE.smokes.push({x,y:1.3,z,r:0,t0:performance.now(),g});
   }else{
     playS('flash',Math.max(.2,Math.min(1,6/(d+1))));
