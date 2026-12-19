@@ -49,3 +49,8 @@ data | hora | ação | pauta | media id
 2026-12-18 | 06h30 | obs | Destaques não adicionados (Instagram deslogado no navegador do app nos dias anteriores; pendentes pelo app). | —
 2026-12-18 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (3º dia seguido a tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: barracão em montagem 18122309740807916 e story do feed 17931888120442438 → Barracões; rufo com pingadeira 18102732515105939 → Calhas; pergunta eletrodo 17917738227485990 → Dicas (criar); portão motor forçando 17915708949310324 → Portões. Seguem pendentes os de 16/12 e 17/12. João avisado no celular.
 2026-12-18 | 12h18 | destaques | NÃO FEITO: execução na nuvem sem acesso ao PC do João (navegador do app indisponível nesta rodada). Seguem pendentes: 18122309740807916 e 17931888120442438 → Barracões; 18102732515105939 → Calhas; 17917738227485990 → Dicas (criar); 17915708949310324 → Portões; mais os de 16/12 e 17/12. João avisado no celular.
+2026-12-19 | 06h20 | story (foto ChatGPT) | barracão de máquinas: pé-direito e vão pro tamanho da máquina, botão BARRACÃO → Barracões | 17927911932223263
+2026-12-19 | 06h20 | story (foto ChatGPT) | calha: limpe antes da chuva forte, folha e barro tampam a saída → Calhas | 18102774521388605
+2026-12-19 | 06h20 | story (foto ChatGPT) | pergunta: onde precisa de cobertura metálica (garagem/área de lazer/entrada) → Coberturas | 18081692957735713
+2026-12-19 | 06h20 | story (foto ChatGPT) | torre de caixa d'água: 1.000 L cheia ≈ 1 t → Nossos serviços | 18205810972381028
+2026-12-19 | 06h20 | obs | Sábado: sem feed. Destaques não adicionados (pendentes pelo app). | —

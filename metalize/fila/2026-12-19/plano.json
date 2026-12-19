@@ -1,0 +1,40 @@
+{
+ "data": "2026-12-19",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão de máquinas: pé-direito e vão pro tamanho da máquina (topo + botão BARRACÃO)",
+   "destaque": "Barracões",
+   "media_id": "17927911932223263"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: limpe antes da chuva forte, folha e barro tampam a saída (faixa + ponto no bocal)",
+   "destaque": "Calhas",
+   "media_id": "18102774521388605"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "pergunta: onde precisa de cobertura metálica — garagem / área de lazer / entrada (lista + comenta)",
+   "destaque": "Coberturas",
+   "media_id": "18081692957735713"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "torre de caixa d'água: 1.000 L cheia ≈ 1 t, torre feita pro peso (faixa embaixo + ponto na plataforma)",
+   "destaque": "Nossos serviços",
+   "media_id": "18205810972381028"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "post": null,
+ "obs": "sábado: sem feed",
+ "publicado_09h": true,
+ "publicado_20h": true
+}
