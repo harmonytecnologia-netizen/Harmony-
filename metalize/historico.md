@@ -54,3 +54,4 @@ data | hora | ação | pauta | media id
 2026-12-19 | 06h20 | story (foto ChatGPT) | pergunta: onde precisa de cobertura metálica (garagem/área de lazer/entrada) → Coberturas | 18081692957735713
 2026-12-19 | 06h20 | story (foto ChatGPT) | torre de caixa d'água: 1.000 L cheia ≈ 1 t → Nossos serviços | 18205810972381028
 2026-12-19 | 06h20 | obs | Sábado: sem feed. Destaques não adicionados (pendentes pelo app). | —
+2026-12-19 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (perfil aberto com botão 'Entrar'; 4º dia seguido). Pendentes de hoje: barracão de máquinas 17927911932223263 → Barracões; calha limpe antes da chuva 18102774521388605 → Calhas; pergunta cobertura 18081692957735713 → Coberturas; torre de caixa d'água 18205810972381028 → Nossos serviços. Seguem pendentes os de 16/12, 17/12 e 18/12. João avisado no celular.
