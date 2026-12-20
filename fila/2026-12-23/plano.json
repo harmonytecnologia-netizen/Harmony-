@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-23",
+ "obs": "Produção diária 20/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d23_*, r23_*; prompts_chatgpt/2026-12-20_lote.json; script planob/dia_2312_ia.py). 09h REDE Wi-Fi de convidados; feed AUTOMAÇÃO cena \"Ceia\"; 15h enquete TV maior × som melhor; carrossel AUTOMAÇÃO \"3 luzes que não cegam de madrugada.\"; 21h enquete ceia cedo × meia-noite. 12h REEL padrão 06/12 REDE \"A internet cai e ninguém sabe por quê?\" (animacoes/reel_rack_rede/montar.py, T0=1.1: closes ChatGPT, antes→depois do MESMO rack gerado como edição; sem voz, sem efeitos; música Neon Green (feat Dasha) — Golden Palms com a batida cheia entrando no corte para o rack organizado; 13,0 s; −14,3 LUFS). 3º Reel da semana 21–27/12.",
+ "musica_reel": "12h: Neon Green (feat Dasha) — Golden Palms (YouTube Audio Library, R&B & Soul / Bright; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "A ceia tem uma cena. 🎄\n\nUm toque no teclado e a sala de jantar entra no clima: o pendente baixa sobre a mesa, a sanca fica num quente suave, a cortina fecha e a música ambiente começa baixinha no forro. Sem ninguém levantar da mesa para mexer em interruptor ou volume. Depois do Natal, a mesma cena vira o \"Jantar\" do ano inteiro.\n\nNa sua ceia, a luz fica alta ou baixinha? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #Natal #Iluminacao #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 3200,
+   "legenda": "A internet cai e ninguém sabe por quê? 🔌\n\nMuitas vezes o problema mora no rack: cabo embolado, sem identificação, roteador espremido e nada de nobreak. Organizado, cada cabo tem nome no patch panel (o defeito aparece em 1 minuto), o equipamento respira e, se a luz cair, o nobreak segura a rede e as câmeras.\n\nSalve para conferir no seu rack.\nComenta: o seu é o antes ou o depois?\n\nAmbiente conceito.\n\n#RedeEstruturada #WiFi #CasaInteligente #AutomacaoResidencial #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "3 luzes que não cegam de madrugada. 🌙\n\nLevantar à noite e acender a luz do teto acorda todo mundo (e você também). O projeto certo resolve com luz baixa e quente, no lugar certo:\n\n1. Sob a cama: pisou no chão, o sensor liga um LED a 10% e apaga sozinho depois.\n2. No corredor: balizadores perto do chão marcam o caminho sem bater no olho.\n3. No banheiro: o espelho entra fraco e quente de madrugada, nada de luz branca.\n\nE uma tecla \"Madrugada\" na cabeceira faz tudo isso de uma vez.\n\nSalve para conferir na sua obra. Qual dessas a sua casa já tem? Comenta 1, 2 ou 3 👇\n\nAmbiente conceito.\n\n#AutomacaoResidencial #Iluminacao #CasaInteligente #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
