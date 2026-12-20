@@ -56,3 +56,8 @@ data | hora | ação | pauta | media id
 2026-12-19 | 06h20 | obs | Sábado: sem feed. Destaques não adicionados (pendentes pelo app). | —
 2026-12-19 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (perfil aberto com botão 'Entrar'; 4º dia seguido). Pendentes de hoje: barracão de máquinas 17927911932223263 → Barracões; calha limpe antes da chuva 18102774521388605 → Calhas; pergunta cobertura 18081692957735713 → Coberturas; torre de caixa d'água 18205810972381028 → Nossos serviços. Seguem pendentes os de 16/12, 17/12 e 18/12. João avisado no celular.
 2026-12-20 | 05h45 | preparação (sem publicar) | Drive: pasta "Metalize para postar" não encontrada de novo, nenhuma foto/vídeo real novo. Pautas novas: 12 stories (d31–d35, c40–c42, a41–a42, p28, t25) e 4 Reels no modelo do barracão (r06 calha que transborda 4 causas, r07 torre de caixa d'água com poste, r08 solda em galvanizado, r09 munck içamento seguro) | —
+2026-12-20 | 06h35 | story (foto ChatGPT) | barracão: lanternim, o ar quente sai por cima (topo + ponto no lanternim) → Barracões | 18082183091769942
+2026-12-20 | 06h35 | story (foto ChatGPT) | calha: 10 mm de chuva em 100 m² = 1.000 litros passando pela calha (faixa + ponto na calha) → Calhas | 17936502633164225
+2026-12-20 | 06h35 | story (foto ChatGPT) | aluguel de munck: quanto mais a lança estende, menos ergue, içamento planejado (topo + botão MUNCK) → Nossos serviços | 17903301177395444
+2026-12-20 | 06h35 | story (foto ChatGPT) | dica: solda em galvanizado, fumaça do zinco, ventilação e proteção respiratória (faixa + ponto no cordão) → Dicas | 18124336537952996
+2026-12-20 | 06h35 | obs | Domingo: sem feed. Destaques não adicionados (pendentes pelo app). | —

@@ -1,0 +1,40 @@
+{
+ "data": "2026-12-20",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão: lanternim, o ar quente sai por cima (topo + ponto no lanternim)",
+   "destaque": "Barracões",
+   "media_id": "18082183091769942"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: 10 mm de chuva em 100 m² = 1.000 litros passando pela calha (faixa + ponto na calha)",
+   "destaque": "Calhas",
+   "media_id": "17936502633164225"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "aluguel de munck: quanto mais a lança estende, menos ergue, içamento planejado (topo + botão MUNCK)",
+   "destaque": "Nossos serviços",
+   "media_id": "17903301177395444"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "dica: solda em galvanizado, fumaça do zinco, ventilação e proteção respiratória (faixa + ponto no cordão)",
+   "destaque": "Dicas",
+   "media_id": "18124336537952996"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "post": null,
+ "obs": "domingo: sem feed",
+ "publicado_09h": true,
+ "publicado_20h": true
+}
