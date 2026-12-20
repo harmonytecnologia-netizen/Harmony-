@@ -1,0 +1,45 @@
+{
+ "ov_1.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "LANTERNIM NO BARRACÃO",
+  "texto": "O ar quente sobe. A abertura no alto do telhado deixa ele sair e o barracão respira melhor.",
+  "ponto": [
+   0.57,
+   0.53
+  ],
+  "size": 60
+ },
+ "ov_2.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "10 MM DE CHUVA",
+  "texto": "Num telhado de 100 m², 10 mm de chuva somam 1.000 litros. Tudo isso passa pela calha.",
+  "ponto": [
+   0.37,
+   0.57
+  ],
+  "size": 60
+ },
+ "ov_3.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "ALUGUEL DE MUNCK",
+  "texto": "Quanto mais a lança estende, menos peso o munck ergue. Por isso o içamento se planeja antes.",
+  "botao": "Manda MUNCK no direct",
+  "botao_y": 680,
+  "baixo": 1950,
+  "size": 56
+ },
+ "ov_4.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "SOLDA EM GALVANIZADO",
+  "texto": "A fumaça do zinco faz mal. Solde com ventilação e proteção respiratória, e recomponha a proteção da peça depois.",
+  "ponto": [
+   0.55,
+   0.74
+  ],
+  "size": 56
+ }
+}
