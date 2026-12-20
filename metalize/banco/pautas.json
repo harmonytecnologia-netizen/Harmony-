@@ -1130,6 +1130,102 @@
    "titulo": "Portão pesado|ou barulhento?",
    "texto": "Manutenção de portão e configuração de controle. Chame a Metalize no direct.",
    "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: portão de correr metálico de casa em cidade do interior de MT, motor de portão em close"
+  },
+  {
+   "id": "d31",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "titulo": "Lanternim:|o calor sai por cima",
+   "texto": "O ar quente sobe. A abertura no alto do telhado deixa ele sair e o barracão respira melhor.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: barracão metálico grande visto de fora, lanternim elevado ao longo da cumeeira; ponto no lanternim"
+  },
+  {
+   "id": "d32",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "titulo": "Tudo começa|no chumbador",
+   "texto": "Base nivelada e chumbadores no lugar certo antes de subir a coluna. Coluna fora de prumo começa aqui.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close da base de uma coluna metálica sobre bloco de concreto, chumbadores e porcas aparentes, obra de barracão; ponto no chumbador"
+  },
+  {
+   "id": "c40",
+   "tipo": "curiosidade",
+   "destaque": "Calhas",
+   "titulo": "1 cm de chuva|= 1.000 litros",
+   "texto": "Num telhado de 100 m², 10 mm de chuva somam 1.000 litros. Tudo isso passa pela calha.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: chuva forte caindo em telhado metálico de casa, água correndo para a calha de beiral; ponto na calha"
+  },
+  {
+   "id": "d33",
+   "tipo": "detalhe",
+   "destaque": "Calhas",
+   "titulo": "Emenda bem|vedada",
+   "texto": "Onde a calha emenda, a água procura passagem. Sobreposição certa, rebite e selante fecham o caminho.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close de emenda de calha metálica com rebites e selante, beiral de casa; ponto na emenda"
+  },
+  {
+   "id": "a41",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "Solda em|galvanizado? Ventile",
+   "texto": "A fumaça do zinco faz mal. Trabalhe com ventilação e proteção respiratória, e recomponha a proteção depois.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close de mãos com luva de couro soldando um tubo galvanizado ao ar livre, com máscara de solda e fumaça leve; ponto no cordão"
+  },
+  {
+   "id": "a42",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "Dobra certa|começa na marca",
+   "texto": "Marque a linha de dobra nas duas pontas da chapa e confira antes de fechar a dobradeira.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close de chapa metálica na dobradeira manual de oficina, linha de dobra marcada a lápis; ponto na marca"
+  },
+  {
+   "id": "d34",
+   "tipo": "detalhe",
+   "destaque": "Portões",
+   "titulo": "Portão batendo|no fim?",
+   "texto": "Pode ser o fim de curso desregulado. Ajustar evita pancada no batente e desgaste do motor.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: portão de correr metálico residencial quase fechado, motor e batente em destaque; ponto no batente"
+  },
+  {
+   "id": "c41",
+   "tipo": "curiosidade",
+   "destaque": "Coberturas",
+   "titulo": "Menos calor e|menos barulho",
+   "texto": "O miolo da telha sanduíche também ajuda a abafar o barulho da chuva no telhado metálico.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: varanda coberta com telha sanduíche vista de baixo, chuva caindo do lado de fora"
+  },
+  {
+   "id": "c42",
+   "tipo": "curiosidade",
+   "destaque": "Nossos serviços",
+   "titulo": "Quanto mais longe,|menos o munck ergue",
+   "texto": "A capacidade do munck cai conforme a lança se estende. Por isso o içamento se planeja antes.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: caminhão amarelo antigo com munck vermelho e faixa METALIZE, patolas apoiadas no chão, lança estendida içando peça metálica; ponto na lança"
+  },
+  {
+   "id": "d35",
+   "tipo": "detalhe",
+   "destaque": "Escadas",
+   "titulo": "Degrau na|medida do passo",
+   "texto": "A conta de Blondel: 2 alturas + 1 piso entre 63 e 65 cm. Escada assim cansa menos.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: escada metálica reta com degraus de chapa, em residência de alto padrão, vista lateral; ponto no degrau"
+  },
+  {
+   "id": "p28",
+   "tipo": "pergunta",
+   "destaque": "Barracões",
+   "titulo": "Seu barracão|vai ter o quê?",
+   "texto": "Comenta aqui embaixo:|Fechamento lateral|Só cobertura|Meia parede",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: barracão metálico rural com fechamento lateral parcial em telha, terra vermelha na frente"
+  },
+  {
+   "id": "t25",
+   "tipo": "cta",
+   "destaque": "Nossos serviços",
+   "titulo": "Caixa d'água|lá no alto",
+   "texto": "Base com postes de concreto de até 8 metros, montada com munck. Fale com a Metalize no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: torre de caixa d'água em sítio, colunas de poste de concreto e plataforma metálica, caixa d'água azul em cima"
   }
  ],
  "carrosseis": [
@@ -1528,6 +1624,102 @@
     ]
    ],
    "final": "Manutenção de portão: WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r06",
+   "tema": "Calha que transborda: 4 causas",
+   "formato": "modelo barracão",
+   "etapas": [
+    [
+     "Sem caimento",
+     "Água parada no meio da calha não chega ao condutor."
+    ],
+    [
+     "Saída entupida",
+     "Folha e barro tampam o bocal. Limpe antes da chuva forte."
+    ],
+    [
+     "Condutor pequeno",
+     "Pouco tubo para muito telhado: a água volta e transborda."
+    ],
+    [
+     "Calha subdimensionada",
+     "Calha pequena para o tamanho do telhado não dá conta da chuva."
+    ]
+   ],
+   "final": "Calhas e rufos sob medida. WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r07",
+   "tema": "Torre de caixa d'água com poste de concreto",
+   "formato": "modelo barracão (com caminhão amarelo e munck vermelho)",
+   "etapas": [
+    [
+     "Base firme",
+     "Tudo começa no chão: base bem feita para os postes."
+    ],
+    [
+     "Postes no lugar",
+     "Postes de concreto de até 8 metros, içados com o munck."
+    ],
+    [
+     "Plataforma metálica",
+     "A estrutura que recebe a caixa, sob medida."
+    ],
+    [
+     "Caixa no alto",
+     "Água com pressão por gravidade."
+    ]
+   ],
+   "final": "Torre de caixa d'água e postes de concreto: WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r08",
+   "tema": "Solda em galvanizado: 4 cuidados",
+   "formato": "modelo barracão",
+   "etapas": [
+    [
+     "Ventilação",
+     "A fumaça do zinco faz mal: lugar aberto e proteção respiratória."
+    ],
+    [
+     "Limpe a área",
+     "Tire o zinco só onde vai soldar."
+    ],
+    [
+     "Solde",
+     "Cordão contínuo, sem pressa."
+    ],
+    [
+     "Recomponha",
+     "Depois, proteja de novo a área soldada com tinta rica em zinco."
+    ]
+   ],
+   "final": "Pintura e galvanizado na Metalize. Manda no direct."
+  },
+  {
+   "id": "r09",
+   "tema": "Munck: içamento seguro em 4 passos",
+   "formato": "modelo barracão (caminhão amarelo, munck vermelho, faixa METALIZE)",
+   "etapas": [
+    [
+     "Chão firme",
+     "Patolas abertas e apoiadas em chão firme e nivelado."
+    ],
+    [
+     "Tabela de carga",
+     "Quanto mais a lança estica, menos ela ergue."
+    ],
+    [
+     "Área isolada",
+     "Ninguém embaixo da carga."
+    ],
+    [
+     "Peça guiada",
+     "Corda guia controla a peça até encaixar."
+    ]
+   ],
+   "final": "Aluguel de munck: WhatsApp (66) 99632-0774."
   }
  ],
  "_ajuda_reels": "reels: pautas de Reel no modelo aprovado do barracão em etapas (fotos ultrarrealistas do ChatGPT, ponto amarelo, texto digitado). NADA 3D (João 15/12/2026). Campo 'foto' nos stories novos = descrição para gerar a foto no ChatGPT."
