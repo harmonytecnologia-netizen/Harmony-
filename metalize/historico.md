@@ -61,3 +61,4 @@ data | hora | ação | pauta | media id
 2026-12-20 | 06h35 | story (foto ChatGPT) | aluguel de munck: quanto mais a lança estende, menos ergue, içamento planejado (topo + botão MUNCK) → Nossos serviços | 17903301177395444
 2026-12-20 | 06h35 | story (foto ChatGPT) | dica: solda em galvanizado, fumaça do zinco, ventilação e proteção respiratória (faixa + ponto no cordão) → Dicas | 18124336537952996
 2026-12-20 | 06h35 | obs | Domingo: sem feed. Destaques não adicionados (pendentes pelo app). | —
+2026-12-20 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (5º dia seguido a tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: lanternim 18082183091769942 → Barracões; 1.000 litros na calha 17936502633164225 → Calhas; munck 17903301177395444 → Nossos serviços; solda em galvanizado 18124336537952996 → Dicas (criar). Seguem pendentes os de 16/12 a 19/12. João avisado no celular. | —
