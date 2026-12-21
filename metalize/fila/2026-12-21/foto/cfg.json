@@ -1,0 +1,6 @@
+{
+ "ov_1.png": {"layout": "topo", "txt_y": 330, "titulo": "O X DO BARRACÃO", "texto": "Essas barras cruzadas são o contraventamento. Elas travam a estrutura contra a força do vento.", "ponto": [0.53, 0.69], "size": 60},
+ "ov_2.png": {"layout": "faixa", "txt_y": 330, "titulo": "UMA DESCIDA SÓ RESOLVE?", "texto": "Telhado grande pede mais descidas. Com poucas, a calha enche e transborda mesmo limpa.", "ponto": [0.535, 0.427], "size": 58},
+ "ov_3.png": {"layout": "topo", "txt_y": 330, "titulo": "O CONTROLE NÃO ABRE?", "texto": "O que você confere primeiro no portão?", "lista": ["Pilha do controle", "Energia do motor", "Cadastro do controle"], "lista_y": 1480, "cta_txt": "Comenta aqui embaixo", "cta_y": 1720, "baixo": 1330, "size": 64},
+ "ov_4.png": {"layout": "faixa", "txt_y": 330, "titulo": "CORRIMÃO SOB MEDIDA", "texto": "Apoio firme do primeiro ao último degrau, no desenho da sua escada.", "botao": "Manda CORRIMÃO no direct", "botao_y": 1560, "baixo": 1400, "size": 60}
+}
