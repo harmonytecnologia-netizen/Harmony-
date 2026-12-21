@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-24",
+ "obs": "Produção diária 21/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d24_*, r24_*; prompts_chatgpt/2026-12-21_lote.json; script planob/dia_2412_ia.py). 12h REEL padrão 06/12 AUTOMAÇÃO \"Sol na TV às 4 da tarde?\" (animacoes/reel_cortina_sol/montar.py, T0=16.27; antes→depois da MESMA sala gerado como edição; sem voz, sem efeitos; 12,9 s; −14,1 LUFS). 4º Reel da semana 21–27/12.",
+ "musica_reel": "12h: On The Eve — The Grey Room / Density & Time (YouTube Audio Library, Dance & Electronic / Funky; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Quem está longe brinda junto. 🥂\n\nNesta noite, a família que não conseguiu vir pode aparecer na tela grande da sala, e não espremida num celular passando de mão em mão. Para funcionar bem, três detalhes: uma câmera discreta no topo da TV, cabo de rede no painel (a chamada não trava) e o som saindo das caixas da sala.\n\nQuem você colocaria na TV hoje? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#CasaInteligente #Natal #HomeTheater #RedeEstruturada #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 3400,
+   "legenda": "Sol na TV às 4 da tarde? ☀️\n\nNão é a TV que é fraca, é o reflexo. A persiana de tela solar motorizada filtra o sol, tira o brilho da tela e ainda deixa ver o mar. O motor fica escondido no cortineiro e ela desce por um toque, pelo app ou sozinha, no horário em que o sol bate. O segredo é prever o ponto de energia no cortineiro antes do gesso.\n\nSalve para conferir no seu projeto.\nComenta: sua sala pega sol de manhã ou à tarde?\n\nAmbiente conceito.\n\n#AutomacaoResidencial #PersianaMotorizada #CasaInteligente #HomeTheater #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "4 jeitos de sumir com a TV. 📺\n\nTela grande e sala limpa cabem no mesmo projeto:\n\n1. Atrás do espelho: ligou, a imagem aparece; desligou, é só espelho.\n2. Dentro do móvel: um elevador motorizado sobe a TV aos pés da cama.\n3. Painel de correr: o ripado desliza e revela a tela.\n4. No forro: a TV desce do gesso e volta depois do filme (pede reforço na laje, definido na obra).\n\nSalve para mostrar ao seu arquiteto. Qual você escolheria? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #DesignDeInteriores #CasaInteligente #AltoPadrao #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
