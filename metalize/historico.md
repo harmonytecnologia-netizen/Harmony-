@@ -62,3 +62,10 @@ data | hora | ação | pauta | media id
 2026-12-20 | 06h35 | story (foto ChatGPT) | dica: solda em galvanizado, fumaça do zinco, ventilação e proteção respiratória (faixa + ponto no cordão) → Dicas | 18124336537952996
 2026-12-20 | 06h35 | obs | Domingo: sem feed. Destaques não adicionados (pendentes pelo app). | —
 2026-12-20 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (5º dia seguido a tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: lanternim 18082183091769942 → Barracões; 1.000 litros na calha 17936502633164225 → Calhas; munck 17903301177395444 → Nossos serviços; solda em galvanizado 18124336537952996 → Dicas (criar). Seguem pendentes os de 16/12 a 19/12. João avisado no celular. | —
+2026-12-21 | 06h20 | story (foto ChatGPT) | barracão: contraventamento, o X que trava a estrutura contra o vento (topo + ponto no X) → Barracões | 18136776121867852
+2026-12-21 | 06h20 | story (foto ChatGPT) | calha: telhado grande pede mais descidas, com poucas a calha transborda (faixa + ponto no bocal) → Calhas | 18661926937022587
+2026-12-21 | 06h20 | story (foto ChatGPT) | pergunta: o controle do portão não abre, o que você confere primeiro (lista + comenta) → Portões | 18173875663475827
+2026-12-21 | 06h20 | story (foto ChatGPT) | corrimão sob medida (faixa + botão CORRIMÃO) → Escadas | 17901634833413422
+2026-12-21 | 06h20 | feed (foto ChatGPT, rótulo IA) | calha também é acabamento, beiral de casa alto padrão visto de baixo | 18125755033997129
+2026-12-21 | 06h20 | story do feed | calha também é acabamento → Calhas | 18661169494001390
+2026-12-21 | 06h20 | obs | 3º story deu erro 'mídia não encontrada' na 1ª tentativa (conferido que não tinha saído) e saiu na 2ª. Destaques não adicionados (pendentes pelo app). | —

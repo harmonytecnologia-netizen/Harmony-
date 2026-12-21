@@ -1,0 +1,49 @@
+{
+ "data": "2026-12-21",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão: contraventamento, o X que trava a estrutura contra o vento (topo + ponto no X)",
+   "destaque": "Barracões",
+   "media_id": "18136776121867852"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: telhado grande pede mais descidas, com poucas a calha transborda (faixa + ponto no bocal)",
+   "destaque": "Calhas",
+   "media_id": "18661926937022587"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "pergunta: o controle do portão não abre, o que você confere primeiro (lista + comenta)",
+   "destaque": "Portões",
+   "media_id": "18173875663475827"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "corrimão sob medida (faixa + botão CORRIMÃO)",
+   "destaque": "Escadas",
+   "media_id": "17901634833413422"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "post": {
+  "acao": "create_image_post",
+  "arquivo": "composto no navegador (ChatGPT + foto/ov_feed.png)",
+  "pauta": "feed: calha também é acabamento, beiral de casa alto padrão visto de baixo",
+  "is_ai_generated": true,
+  "media_id": "18125755033997129",
+  "story_do_post": {
+   "destaque": "Calhas",
+   "media_id": "18661169494001390"
+  }
+ },
+ "publicado_09h": true,
+ "publicado_20h": true
+}
