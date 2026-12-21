@@ -57,5 +57,10 @@
    "acao": "create_story",
    "arquivo": "story_21h_1.jpg"
   }
- ]
+ ],
+ "publicado_09h": true,
+ "publicado_15h": true,
+ "publicado_19h": true,
+ "publicado_21h": true,
+ "publicado_12h_parcial": "feed + story saíram; Reel e story do Reel NÃO (erro interno do Instagram, 2 tentativas)"
 }
