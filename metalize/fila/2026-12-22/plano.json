@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-22",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão: tudo começa no chumbador, base nivelada antes de subir a coluna (faixa + ponto no chumbador)",
+   "destaque": "Barracões",
+   "media_id": "17920877763490588"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: emenda bem vedada, sobreposição + rebite + selante (topo + ponto na emenda)",
+   "destaque": "Calhas",
+   "media_id": "18103553882670464"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "telha sanduíche: menos calor e menos barulho de chuva (faixa + botão TELHA)",
+   "destaque": "Coberturas",
+   "media_id": "18125595452073360"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "dica: dobra certa começa na marca, risque e confira no esquadro (topo + ponto na linha)",
+   "destaque": "Dicas",
+   "media_id": "18619226770065930"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "obs": "Terça: sem feed. 1º story deu 'mídia não encontrada' na 1ª tentativa e saiu na 2ª.",
+ "publicado_09h": true,
+ "publicado_20h": true
+}

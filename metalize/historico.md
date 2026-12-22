@@ -70,3 +70,8 @@ data | hora | ação | pauta | media id
 2026-12-21 | 06h20 | story do feed | calha também é acabamento → Calhas | 18661169494001390
 2026-12-21 | 06h20 | obs | 3º story deu erro 'mídia não encontrada' na 1ª tentativa (conferido que não tinha saído) e saiu na 2ª. Destaques não adicionados (pendentes pelo app). | —
 2026-12-21 | 07h45 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (6º dia seguido). O perfil salvo metalize.metalurgica aparece na tela de login, mas pede a senha; pedido de login enviado ao João expirou sem resposta. Pendentes de hoje: contraventamento 18136776121867852 → Barracões; descidas da calha 18661926937022587 e story do feed 18661169494001390 → Calhas; pergunta controle do portão 18173875663475827 → Portões; corrimão 17901634833413422 → Escadas. Seguem pendentes os de 16/12 a 20/12. João avisado no celular. | —
+2026-12-22 | 06h30 | story (foto ChatGPT) | barracão: tudo começa no chumbador, base nivelada antes de subir a coluna (faixa + ponto no chumbador) → Barracões | 17920877763490588
+2026-12-22 | 06h30 | story (foto ChatGPT) | calha: emenda bem vedada, sobreposição + rebite + selante (topo + ponto na emenda) → Calhas | 18103553882670464
+2026-12-22 | 06h30 | story (foto ChatGPT) | telha sanduíche: menos calor e menos barulho de chuva (faixa + botão TELHA) → Coberturas | 18125595452073360
+2026-12-22 | 06h30 | story (foto ChatGPT) | dica: dobra certa começa na marca, risque e confira no esquadro (topo + ponto na linha) → Dicas | 18619226770065930
+2026-12-22 | 06h30 | obs | Terça: sem feed. 1º story deu erro 'mídia não encontrada' na 1ª tentativa e saiu na 2ª. Destaques não adicionados (pendentes pelo app). | —
