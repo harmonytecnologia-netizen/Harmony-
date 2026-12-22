@@ -129,8 +129,7 @@ body.fasefx #zLayer::after{content:'';position:absolute;inset:0;pointer-events:n
   <div class="card">
     <h2 style="margin:0 0 4px">Fase 1 · Pátio de contêineres</h2>
     <p style="margin:0 0 14px;opacity:.8;font-size:14px">Cenário montado pela gente. Rodada 1 começa só com a Desert Eagle; cada rodada libera uma arma nova.</p>
-    <label>Escolha seu operador</label>
-    <div id="ops"></div>
+    <div id="ops" hidden></div>
     <label>Jeito de mirar na Fase</label><div class="seg aimseg"><button data-v="dedo">Arrastando o dedo</button><button data-v="giro">Mexendo o celular</button></div>
     <label for="sens1">Sensibilidade da mira</label><div class="row" style="align-items:center"><input type="range" class="sens" id="sens1" min="1" max="5" step=".5" style="flex:1"><b class="sensv mono"></b></div>
     <div class="row" style="margin-top:16px"><button class="btn alt" id="pBack">Voltar</button><button class="btn hot" id="pGo">Começar a fase</button></div>
@@ -160,8 +159,7 @@ body.fase #cam{visibility:hidden}
     <div class="chips" id="chips2"></div>
     <div class="row" style="margin-top:10px"><button class="btn alt" id="bCal">Calibrar minha camiseta</button><button class="btn alt" id="bCalHead">Calibrar faixa da cabeça</button></div>
     <div class="small" id="calInfo"><b>Todo mundo precisa calibrar.</b> Vire o celular para o seu peito, bem de perto, e toque no botão. Ou mire no peito de um amigo e toque em "Calibrar" ao lado do nome dele. Assim o jogo aprende a cor exata da sua camiseta na luz da sua casa.</div>
-    <label>Seu operador na Fase</label>
-    <div class="seg" id="segOp"></div>
+    <div class="seg" id="segOp" hidden></div>
     <label>Jeito de mirar na Fase</label><div class="seg aimseg"><button data-v="dedo">Arrastando o dedo</button><button data-v="giro">Mexendo o celular</button></div>
     <div id="teamBox" style="display:none"><label>Seu time</label><div class="seg" id="segTeam"></div></div>
     <label for="sens2">Sensibilidade da mira na Fase</label><div class="row" style="align-items:center"><input type="range" class="sens" id="sens2" min="1" max="5" step=".5" style="flex:1"><b class="sensv mono"></b></div>
@@ -366,7 +364,7 @@ body.fase #nadeLand{display:none}body:not(.fase) #nadeRing{display:none}
 #bAct.on{display:flex}#bAct span{font-size:30px;line-height:1}
 #bombSt{position:absolute;left:50%;top:max(92px,calc(env(safe-area-inset-top) + 92px));transform:translateX(-50%);padding:6px 12px;border-radius:12px;background:rgba(10,14,24,.7);font:700 14px "Chakra Petch",sans-serif;color:#ffd23f;display:none;z-index:6;white-space:nowrap}
 #bombSt.on{display:block}#bombSt.red{color:#ff5d4d;animation:pulse 1s infinite}
-#segMode,#segOp{display:flex;flex-wrap:wrap}#segMode button,#segOp button{flex:1 1 44%;min-width:0;font-size:14px;line-height:1.15;padding:10px 6px}
+#segMode{display:flex;flex-wrap:wrap}#segOp,#ops{display:none!important}#segMode button,#segOp button{flex:1 1 44%;min-width:0;font-size:14px;line-height:1.15;padding:10px 6px}
 #nadeArc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;z-index:4;filter:drop-shadow(0 1px 2px rgba(0,0,0,.7))}#nadeArc.on{opacity:1}
 #nadePath{animation:dash .6s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}
 #nadeFly{position:absolute;left:0;top:0;bottom:auto;width:30px;height:38px;opacity:0;z-index:6;background:radial-gradient(circle at 35% 30%,#8a9a6a,#3c4630);border-radius:40% 40% 45% 45%;animation:none!important;transform:none}
@@ -620,7 +618,7 @@ function freeColor(want,id){const used=new Set(Object.values(G.players).filter(p
 const okRef=r=>(Array.isArray(r)&&r.length===3&&r.every(Number.isFinite))?r.map(v=>Math.round(v*10)/10):null;
 function hostHandle(id,m){
   const P=G.players;
-  if(m.t==='hello'){P[id]={id,op:OPS[m.op]?m.op:'soldado',name:String(m.name||'Jogador').slice(0,14),color:freeColor(CBY[m.color]?m.color:'azul',id),hue:typeof m.hue==='number'?m.hue:null,ref:okRef(m.ref),headRef:okRef(m.headRef),hp:G.settings.hp,armor:maxArmor(),spare:3,nades:{flash:2,smoke:2},kills:0,deaths:0,alive:true,respawnAt:0,protectUntil:0};if(Object.keys(P).length>=4&&G.settings.mode==='pvp')G.settings.mode='times';pushState();for(const q in hostVoz)if(q!==id)for(const k in hostVoz[q])toOne(id,{t:'voz',from:q,key:k,d:hostVoz[q][k]});return}
+  if(m.t==='hello'){P[id]={id,op:'soldado',name:String(m.name||'Jogador').slice(0,14),color:freeColor(CBY[m.color]?m.color:'azul',id),hue:typeof m.hue==='number'?m.hue:null,ref:okRef(m.ref),headRef:okRef(m.headRef),hp:G.settings.hp,armor:maxArmor(),spare:3,nades:{flash:2,smoke:2},kills:0,deaths:0,alive:true,respawnAt:0,protectUntil:0};if(Object.keys(P).length>=4&&G.settings.mode==='pvp')G.settings.mode='times';pushState();for(const q in hostVoz)if(q!==id)for(const k in hostVoz[q])toOne(id,{t:'voz',from:q,key:k,d:hostVoz[q][k]});return}
   const p=P[id];if(!p)return;
   if(m.t==='pos'){p.pos=[+m.x||0,+m.z||0,+m.y||0,+m.p||0,Object.hasOwn(WEAPONS,m.w)?m.w:'deagle',m.f|0,Math.max(0,Math.min(8,+m.hh||0))];return}
   if(m.t==='zhit'){if(G.phase==='play'&&p.alive)zNetHit(id,m.id,+m.dmg||0,m.zone);return}
@@ -629,7 +627,7 @@ function hostHandle(id,m){
   if(m.t==='gnade'){const k=m.kind==='flash'?'flash':m.kind==='smoke'?'smoke':null;const ok=a=>Array.isArray(a)&&a.length===3&&a.every(Number.isFinite);if(!k||G.phase!=='play'||!p.alive||!(p.nades?.[k]>0)||!ok(m.p)||!ok(m.v))return;p.nades[k]--;broadcast({t:'gnade',from:id,kind:k,p:m.p,v:m.v.map(x=>Math.max(-30,Math.min(30,x)))});pushState();return}
   if(m.t==='voz'){if(typeof m.d==='string'&&m.d.length<170000&&CALL[m.key]){(hostVoz[id]=hostVoz[id]||{})[m.key]=m.d;broadcast({t:'voz',from:id,key:m.key,d:m.d})}return}
   if(m.t==='call'){if(CALL[m.key])broadcast({t:'call',from:id,key:m.key});return}
-  if(m.t==='upd'){if(m.team==='T'||m.team==='CT')p.want=m.team;else if(m.team==='x')p.want=null;if(m.op&&OPS[m.op])p.op=m.op;if(m.color&&CBY[m.color])p.color=freeColor(m.color,id);if('hue' in m)p.hue=typeof m.hue==='number'?m.hue:null;const tgt=(m.target&&P[m.target])?P[m.target]:p;if('ref' in m)tgt.ref=okRef(m.ref);if('headRef' in m)tgt.headRef=okRef(m.headRef);pushState();return}
+  if(m.t==='upd'){if(m.team==='T'||m.team==='CT')p.want=m.team;else if(m.team==='x')p.want=null;if(m.color&&CBY[m.color])p.color=freeColor(m.color,id);if('hue' in m)p.hue=typeof m.hue==='number'?m.hue:null;const tgt=(m.target&&P[m.target])?P[m.target]:p;if('ref' in m)tgt.ref=okRef(m.ref);if('headRef' in m)tgt.headRef=okRef(m.headRef);pushState();return}
   if(m.t==='shot'){
     if(G.phase!=='play'||!p.alive)return;
     const tg=m.to?(m.to!==id?P[m.to]:null):Object.values(P).find(q=>q.color===m.color&&q.id!==id);
@@ -770,7 +768,7 @@ function renderLobby(){
   if(!$('lobby').classList.contains('on'))return;
   $('lCode').textContent=net.code||'----';
   const ps=Object.values(G.players);
-  $('plist').innerHTML=ps.map(p=>`<div class="pl"><span class="dot" style="background:${CBY[p.color].hex};color:${CBY[p.color].hex}"></span>${esc(p.name)}<span class="tag">${p.id===net.myId?'você · ':''}${G.settings.mode==='times'?(p.want?TEAMS[p.want].n:'time: tanto faz'):G.settings.mode&&G.settings.mode!=='casa'?(OPS[p.op]||OPS.soldado).n:Array.isArray(p.ref)?'calibrada ✓':'⚠ falta calibrar'}${Array.isArray(p.headRef)?' · faixa ✓':''}</span>${p.id!==net.myId?`<button class="calp" data-id="${esc(p.id)}">Calibrar</button>`:''}</div>`).join('')||'<div class="small">Conectando…</div>';
+  $('plist').innerHTML=ps.map(p=>`<div class="pl"><span class="dot" style="background:${CBY[p.color].hex};color:${CBY[p.color].hex}"></span>${esc(p.name)}<span class="tag">${p.id===net.myId?'você · ':''}${G.settings.mode==='times'?(p.want?TEAMS[p.want].n:'time: tanto faz'):G.settings.mode&&G.settings.mode!=='casa'?'pronto':Array.isArray(p.ref)?'calibrada ✓':'⚠ falta calibrar'}${Array.isArray(p.headRef)?' · faixa ✓':''}</span>${p.id!==net.myId?`<button class="calp" data-id="${esc(p.id)}">Calibrar</button>`:''}</div>`).join('')||'<div class="small">Conectando…</div>';
   drawChips($('chips2'),new Set(ps.filter(p=>p.id!==net.myId).map(p=>p.color)));
   $('hostOpts').style.display=net.isHost?'':'none';$('bStart').style.display=net.isHost?'':'none';$('waitMsg').style.display=net.isHost?'none':'';
   const MODES=[['casa','Casa (câmera)'],['pvp','Fase Vila: todos contra todos'],['times','Fase Vila: Terroristas x Policiais (bomba)'],['coop','Fase: juntos x zumbis']];
@@ -1352,7 +1350,7 @@ const fPlates=()=>OPS[FASE.op].pl;
 function opSvg(c){return `<svg viewBox="0 0 64 72" aria-hidden="true"><ellipse cx="32" cy="69" rx="18" ry="3" fill="rgba(0,0,0,.4)"/><path d="M14 68 V44 Q14 32 32 32 Q50 32 50 44 V68Z" fill="#2a3346"/><path d="M22 34 H42 V56 H22Z" fill="${c}" opacity=".9"/><rect x="26" y="38" width="12" height="5" rx="1" fill="#1a2030"/><circle cx="32" cy="20" r="11" fill="#c99a76"/><path d="M19 19 Q19 6 32 6 Q45 6 45 19 L45 16 Q32 12 19 16Z" fill="#3a4a3a"/><rect x="23" y="17" width="18" height="5" rx="2" fill="#111" opacity=".85"/><path d="M19 17 Q32 9 45 17" stroke="${c}" stroke-width="2" fill="none"/></svg>`}
 function renderOps(){$('ops').innerHTML=Object.entries(OPS).map(([k,o])=>`<button class="op" data-k="${k}" aria-pressed="${FASE.op===k}">${opSvg(o.c)}<b>${o.n}</b><small>${o.d}</small></button>`).join('')}
 $('ops').addEventListener('click',e=>{const b=e.target.closest('.op');if(!b)return;FASE.op=b.dataset.k;store.op=FASE.op;save();renderOps()});
-$('bFase').onclick=()=>{askGyro();me.name=$('name').value.trim()||'Jogador';save();audio();if(store.op&&OPS[store.op])FASE.op=store.op;renderOps();show('pick')};
+$('bFase').onclick=()=>{askGyro();me.name=$('name').value.trim()||'Jogador';save();audio();FASE.op='soldado';show('pick')};
 $('pBack').onclick=()=>show('menu');
 $('pGo').onclick=()=>{askGyro();zStart(true)};
 
