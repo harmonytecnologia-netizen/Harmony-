@@ -5,34 +5,40 @@
  "09h": [
   {
    "acao": "create_story",
-   "arquivo": "story_09h_1.jpg"
+   "arquivo": "story_09h_1.jpg",
+   "media_id": "18037372778681174"
   }
  ],
  "12h": [
   {
    "acao": "create_image_post",
    "arquivo": "feed.jpg",
-   "legenda": "6 interruptores viram 1 teclado. ✨\n\nNa entrada da sala, em vez de uma fileira de interruptores, um teclado de cenas: cada tecla muda a casa inteira de uma vez — \"Cheguei\" acende o caminho, \"Jantar\" baixa a luz da mesa, \"Cinema\" fecha a cortina, \"Boa noite\" apaga tudo. Parede limpa e casa que entende a rotina.\n\nQuantas teclas a sua sala teria? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #Iluminacao #AltoPadrao #BalnearioCamboriu #MOVE"
+   "legenda": "6 interruptores viram 1 teclado. ✨\n\nNa entrada da sala, em vez de uma fileira de interruptores, um teclado de cenas: cada tecla muda a casa inteira de uma vez — \"Cheguei\" acende o caminho, \"Jantar\" baixa a luz da mesa, \"Cinema\" fecha a cortina, \"Boa noite\" apaga tudo. Parede limpa e casa que entende a rotina.\n\nQuantas teclas a sua sala teria? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #Iluminacao #AltoPadrao #BalnearioCamboriu #MOVE",
+   "media_id": "18000908442060833"
   },
   {
    "acao": "create_story",
-   "arquivo": "story_feed.jpg"
+   "arquivo": "story_feed.jpg",
+   "media_id": "17923889139538196"
   },
   {
    "acao": "create_video_post",
    "arquivo": "reel_12h.mp4",
    "thumb_offset": 4600,
-   "legenda": "3h da manhã. Alguém no jardim? 🚨\n\nO sensor de presença externo detecta o movimento e, na hora, a casa inteira acende: jardim, fachada, varanda e luzes de dentro. Ao mesmo tempo chega o alerta no seu celular com a câmera ao vivo. Casa acesa e com gente \"acordada\" deixa de ser alvo fácil — e você vê tudo antes de levantar.\n\nSalve para conferir no seu projeto.\nComenta: luz ou sirene?\n\nAmbiente conceito.\n\n#Seguranca #CasaInteligente #AutomacaoResidencial #AltoPadrao #LitoralSC #MOVE"
+   "legenda": "3h da manhã. Alguém no jardim? 🚨\n\nO sensor de presença externo detecta o movimento e, na hora, a casa inteira acende: jardim, fachada, varanda e luzes de dentro. Ao mesmo tempo chega o alerta no seu celular com a câmera ao vivo. Casa acesa e com gente \"acordada\" deixa de ser alvo fácil — e você vê tudo antes de levantar.\n\nSalve para conferir no seu projeto.\nComenta: luz ou sirene?\n\nAmbiente conceito.\n\n#Seguranca #CasaInteligente #AutomacaoResidencial #AltoPadrao #LitoralSC #MOVE",
+   "erro": "2026-12-22 rodízio: erro interno do servidor do Instagram (2 tentativas); não publicado — postar pelo app"
   },
   {
    "acao": "create_story",
-   "arquivo": "reel_12h.mp4"
+   "arquivo": "reel_12h.mp4",
+   "erro": "2026-12-22 rodízio: erro interno do servidor do Instagram (2 tentativas); não publicado — postar pelo app"
   }
  ],
  "15h": [
   {
    "acao": "create_story",
-   "arquivo": "story_15h_1.jpg"
+   "arquivo": "story_15h_1.jpg",
+   "media_id": "18040475804667993"
   }
  ],
  "19h": [
@@ -45,17 +51,25 @@
     "carrossel_4.jpg",
     "carrossel_5.jpg"
    ],
-   "legenda": "3 ambientes, 3 músicas, 1 app. 🎶\n\nSom por zonas é isso: cada cômodo toca o que quiser, no volume que quiser.\n\n1. Cozinha: podcast baixinho no café da manhã.\n2. Varanda: playlist alta no churrasco, sem gritar.\n3. Suíte: silêncio ou som para dormir.\n4. No rack: um amplificador multizona e tudo pelo celular.\n\nCaixas de embutir no forro, nenhuma à vista.\n\nSalve para o seu projeto. Qual ambiente você ligaria primeiro? Comenta 👇\n\nAmbiente conceito.\n\n#SomAmbiente #Sonorizacao #CasaInteligente #AltoPadrao #Itapema #MOVE"
+   "legenda": "3 ambientes, 3 músicas, 1 app. 🎶\n\nSom por zonas é isso: cada cômodo toca o que quiser, no volume que quiser.\n\n1. Cozinha: podcast baixinho no café da manhã.\n2. Varanda: playlist alta no churrasco, sem gritar.\n3. Suíte: silêncio ou som para dormir.\n4. No rack: um amplificador multizona e tudo pelo celular.\n\nCaixas de embutir no forro, nenhuma à vista.\n\nSalve para o seu projeto. Qual ambiente você ligaria primeiro? Comenta 👇\n\nAmbiente conceito.\n\n#SomAmbiente #Sonorizacao #CasaInteligente #AltoPadrao #Itapema #MOVE",
+   "media_id": "18122354909160794"
   },
   {
    "acao": "create_story",
-   "arquivo": "story_carrossel.jpg"
+   "arquivo": "story_carrossel.jpg",
+   "media_id": "18124177927975735"
   }
  ],
  "21h": [
   {
    "acao": "create_story",
-   "arquivo": "story_21h_1.jpg"
+   "arquivo": "story_21h_1.jpg",
+   "media_id": "18119061017336929"
   }
- ]
+ ],
+ "publicado_09h": true,
+ "publicado_15h": true,
+ "publicado_19h": true,
+ "publicado_21h": true,
+ "publicado_12h_parcial": "feed + story do feed saíram; Reel e story do Reel falharam (erro interno do servidor, 2 tentativas cada)"
 }
