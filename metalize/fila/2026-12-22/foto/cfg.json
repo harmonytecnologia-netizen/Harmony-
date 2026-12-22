@@ -1,0 +1,5 @@
+{
+ "ov_1.png": {"layout": "faixa", "txt_y": 330, "titulo": "TUDO COMEÇA NO CHUMBADOR", "texto": "Base nivelada e chumbadores no lugar certo antes de subir a coluna. Coluna fora de prumo começa aqui.", "ponto": [0.25, 0.615], "size": 56},
+ "ov_2.png": {"layout": "topo", "txt_y": 330, "titulo": "EMENDA BEM VEDADA", "texto": "Onde a calha emenda, a água procura passagem. Sobreposição certa, rebite e selante fecham o caminho.", "ponto": [0.50, 0.61], "size": 56},
+ "ov_3.png": {"layout": "faixa", "txt_y": 330, "titulo": "MENOS CALOR E MENOS BARULHO", "texto": "O miolo da telha sanduíche ajuda a segurar o calor e abafa o barulho da chuva no telhado.", "botao": "Manda TELHA no direct", "botao_y": 1560, "baixo": 1400, "size": 56}
+}
