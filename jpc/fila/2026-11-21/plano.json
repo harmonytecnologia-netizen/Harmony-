@@ -6,12 +6,14 @@
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_1.jpg",
-   "pauta": "g6s010"
+   "pauta": "g6s010",
+   "media_id": "18097936637209967"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_2.jpg",
-   "pauta": "g6s011"
+   "pauta": "g6s011",
+   "media_id": "18127098412943119"
   }
  ],
  "12h": [
@@ -19,11 +21,13 @@
    "acao": "create_image_post",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/feed.jpg",
    "legenda": "RECORDE! 🤯 A Rockstar informou que o GTA 6 vendeu US$ 3,79 bilhões no varejo só no primeiro dia — o maior lançamento da história do entretenimento, segundo eles.\n\nPra comparar: o GTA 5 fez cerca de US$ 800 milhões no 1º dia, em 2013.\n\nE o PC? Ainda sem data e sem requisito oficial. Você já jogou ou tá esperando o PC? 👇\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
-   "pauta": "g6f005"
+   "pauta": "g6f005",
+   "media_id": "18167200201500943"
   },
   {
    "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_feed.jpg"
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_feed.jpg",
+   "media_id": "18492106738119675"
   },
   {
    "acao": "create_video_post",
@@ -31,19 +35,22 @@
    "legenda": "🚨 GOLPE DO GTA 6 NO PC\n\nNão existe versão de PC anunciada. 'Download', 'beta' e 'requisito vazado' são isca pra vírus e roubo de conta.\n\nManda pro amigo que precisa ver isso 👇\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
    "thumb_offset": 1000,
    "musica": "survival_mode_blue_deer.mp3 (Biblioteca de áudio do YouTube) + narração Piper",
-   "pauta": "g6r002"
+   "pauta": "g6r002",
+   "media_id": "18117144065274133"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/reel.mp4",
-   "tipo": "video"
+   "tipo": "video",
+   "media_id": "18103926854655548"
   }
  ],
  "15h": [
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_3.jpg",
-   "pauta": "g6s012"
+   "pauta": "g6s012",
+   "media_id": "18114931946525006"
   }
  ],
  "19h": [
@@ -59,23 +66,32 @@
     "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/car_07.jpg"
    ],
    "legenda": "16 GB x 32 GB de RAM no GTA 6 👉 arrasta pro lado!\n\n💾 Salva pra consultar depois e manda pro amigo.\n\nQuer um PC pronto pro GTA 6 chegar ao PC? Manda GTA6 ou ORÇAMENTO no Direct. Enviamos para todo o Brasil 🚚\n\n#gta6 #gtavi #gta6brasil #pcgamer #setupgamer #montagemdepc",
-   "pauta": "g6c002"
+   "pauta": "g6c002",
+   "media_id": "18120603889830613"
   },
   {
    "acao": "create_story",
-   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_car.jpg"
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_car.jpg",
+   "media_id": "18127188617059416"
   }
  ],
  "21h": [
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_4.jpg",
-   "pauta": "g6s013"
+   "pauta": "g6s013",
+   "media_id": "18514540234103535"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/jpc/jpc/fila/2026-11-21/story_5.jpg",
-   "pauta": "g6s014"
+   "pauta": "g6s014",
+   "media_id": "18193252702411306"
   }
- ]
+ ],
+ "publicado_09h": true,
+ "publicado_12h": true,
+ "publicado_15h": true,
+ "publicado_19h": true,
+ "publicado_21h": true
 }
