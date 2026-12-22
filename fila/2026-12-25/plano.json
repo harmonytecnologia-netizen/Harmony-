@@ -1,0 +1,61 @@
+{
+ "data": "2026-12-25",
+ "obs": "Produção diária 22/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d25_*, r25_*; prompts_chatgpt/2026-12-22_lote.json; script planob/dia_2512_ia.py). 12h REEL padrão 06/12 SOM \"Diálogo do filme some na sala?\" (animacoes/reel_eco_cinema/montar.py, T0=7.2; antes→depois da MESMA sala gerado como edição; sem voz, sem efeitos; 12,9 s; −14 LUFS). 5º Reel da semana 21–27/12 (o de 21/12 não saiu por erro do Instagram).",
+ "musica_reel": "12h: Reviver — The Grey Room / Density & Time (YouTube Audio Library, Cinematic / Angry; 1º uso)",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Casa cheia, porta sem chave. 🎄\n\nNo Natal entra e sai gente o dia inteiro. Com a fechadura digital, cada visita recebe uma senha temporária pelo app: você sabe quem entrou e a que horas, e quando a festa acaba a senha expira sozinha. Nada de chave embaixo do tapete.\n\nNa sua casa, quem mais pede a chave? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#FechaduraDigital #SegurancaResidencial #CasaInteligente #Natal #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  },
+  {
+   "acao": "create_video_post",
+   "arquivo": "reel_12h.mp4",
+   "thumb_offset": 2400,
+   "legenda": "Diálogo do filme some na sala? 🎬\n\nMuitas vezes não é a caixa nem o receiver: é o eco. Parede lisa, piso frio e vidro devolvem o som atrasado, e a voz embola com a trilha. Painéis de tecido nas laterais absorvem o reflexo, um difusor no fundo espalha o som, e tapete e cortina fazem o resto. A voz fica nítida com o volume mais baixo.\n\nSalve para conferir na sua sala.\nComenta: sua sala tem eco, sim ou não?\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #TratamentoAcustico #Sonorizacao #AltoPadrao #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "reel_12h.mp4"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Ganhou TV nova? Antes do furo, 4 detalhes. 📺\n\n1. Altura: o centro da tela na altura dos olhos de quem está sentado.\n2. Ponto atrás do painel: tomada e cabo de rede numa caixa de passagem, nenhum fio pendurado.\n3. Rack ventilado: receiver e roteador fechados sem ar esquentam e travam.\n4. Som à altura: TV fina tem som fino. Caixas no forro ou soundbar com sub.\n\nSalve para conferir na hora de instalar. Qual desses a sua sala já tem? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#HomeTheater #CasaInteligente #RedeEstruturada #DesignDeInteriores #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
