@@ -1,0 +1,15 @@
+{
+ "ov_1.png": {"layout": "topo", "txt_y": 330, "titulo": "TELHADO PRECISA DE CAIMENTO",
+  "texto": "Fabricantes de telha metálica pedem no mínimo 5% de inclinação: 5 cm a cada metro. Menos que isso, a água empoça.",
+  "ponto": [0.52, 0.48], "size": 54},
+ "ov_2.png": {"layout": "faixa", "txt_y": 330, "titulo": "QUAL CALHA COMBINA COM VOCÊ?",
+  "texto": "Tem calha que aparece e vira acabamento. E tem calha que some na platibanda.", "size": 56,
+  "lista": ["De beiral, aparente", "Escondida na platibanda", "Ainda não tenho calha"], "lista_y": 1300,
+  "cta_txt": "Comenta aqui embaixo", "cta_y": 1580, "baixo": 1150},
+ "ov_3.png": {"layout": "faixa", "txt_y": 330, "titulo": "SOLDA LONGA? ALTERNE",
+  "texto": "Comece perto do centro e vá alternando para as pontas. O calor se divide e a peça empena menos.",
+  "ponto": [0.194, 0.71], "size": 56},
+ "ov_4.png": {"layout": "topo", "txt_y": 1330, "titulo": "A GUIA DE CIMA SEGURA O PORTÃO",
+  "texto": "No portão de correr, quem carrega o peso são as roldanas. A guia superior só impede ele de tombar e balançar.",
+  "ponto": [0.80, 0.456], "size": 50}
+}
