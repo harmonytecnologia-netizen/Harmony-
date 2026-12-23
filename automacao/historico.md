@@ -405,3 +405,6 @@
 | 2026-12-22 | 19h (≈12h, rodízio) | carrossel 5 | SOM por zonas "3 ambientes, 3 músicas, 1 app." | — | 18122354909160794 |
 | 2026-12-22 | 19h (≈12h, rodízio) | story do carrossel | story_carrossel.jpg | — | 18124177927975735 |
 | 2026-12-22 | 21h (≈12h, rodízio) | story | enquete fim de ano (story_21h_1.jpg) | — | 18119061017336929 |
+
+- 2026-12-23 07h40 (Brasília) — PRODUÇÃO DIÁRIA (PC ligado). Pedido do João de 18/11 (trocar trilhas "MOVE Original" e efeitos básicos): já cumprido em 19/11 e regra permanente no README; Reels pendentes na fila (23/12 Neon Green, 24/12 On The Eve, 25/12 Reviver) não usam MOVE_original nem efeitos plim/clique — nada a trocar. Fila 23, 24 e 25/12 já completa; produzido 26/12.
+- 2026-12-23 (fila 26/12, sábado) — 09h "Hoje a cena é preguiça." (AUTOMAÇÃO cena Preguiça: blackout, luz baixa, ar; d26_st09); 12h feed REDE "Mais presentes, mesmo Wi-Fi?" (access point no forro depois do Natal, d26_feed) + story; 15h enquete "Virada na praia ou em casa?" (d26_st15); 19h carrossel 5 AUTOMAÇÃO/SOM "4 cenas para a virada do ano." (recepção, jantar, fogos, fim de festa; d26_c1–c5) + story; 21h enquete "Música da virada: samba ou eletrônica?" (d26_st21). **Sem Reel**: semana 21–27/12 já tem 5 na fila (regra 4–5/semana). Prompts em prompts_chatgpt/2026-12-23_lote.json; script planob/dia_2612_ia.py.

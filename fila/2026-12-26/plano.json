@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-26",
+ "obs": "Produção diária 23/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d26_*; prompts_chatgpt/2026-12-23_lote.json; script planob/dia_2612_ia.py). Sem Reel: semana 21–27/12 já tem 5 Reels na fila (21 e 22 falharam por erro do Instagram).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Mais presentes, mesmo Wi-Fi? 🎁\n\nCelular novo, tablet, TV, caixa de som, videogame das crianças: depois do Natal a rede da casa ganha uma dezena de aparelhos de uma vez. Se o sinal vem de um roteador só, num canto, a internet trava justamente onde a família está. Access point discreto no forro, ligado por cabo, entrega sinal forte em cada ambiente, sem antena à vista.\n\nQuantos aparelhos ganharam Wi-Fi na sua casa este Natal? Comenta o número 👇 Salve e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#WiFi #RedeEstruturada #CasaInteligente #AltoPadrao #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Réveillon em casa? A casa conduz a festa. 🥂\n\n1. Recepção: hall aceso e música baixinha quando os convidados chegam.\n2. Jantar: pendente a 40% sobre a mesa e som ambiente no volume da conversa.\n3. Fogos: faltando 1 minuto, a sala escurece e a cortina abre para o mar.\n4. Fim de festa: um toque apaga tudo, fecha o portão e arma o alarme.\n\nSalve para programar antes do dia 31. Qual cena você quer na sua casa? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#AutomacaoResidencial #Reveillon #CasaInteligente #SomAmbiente #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
