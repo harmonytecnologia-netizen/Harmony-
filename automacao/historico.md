@@ -408,3 +408,13 @@
 
 - 2026-12-23 07h40 (Brasília) — PRODUÇÃO DIÁRIA (PC ligado). Pedido do João de 18/11 (trocar trilhas "MOVE Original" e efeitos básicos): já cumprido em 19/11 e regra permanente no README; Reels pendentes na fila (23/12 Neon Green, 24/12 On The Eve, 25/12 Reviver) não usam MOVE_original nem efeitos plim/clique — nada a trocar. Fila 23, 24 e 25/12 já completa; produzido 26/12.
 - 2026-12-23 (fila 26/12, sábado) — 09h "Hoje a cena é preguiça." (AUTOMAÇÃO cena Preguiça: blackout, luz baixa, ar; d26_st09); 12h feed REDE "Mais presentes, mesmo Wi-Fi?" (access point no forro depois do Natal, d26_feed) + story; 15h enquete "Virada na praia ou em casa?" (d26_st15); 19h carrossel 5 AUTOMAÇÃO/SOM "4 cenas para a virada do ano." (recepção, jantar, fogos, fim de festa; d26_c1–c5) + story; 21h enquete "Música da virada: samba ou eletrônica?" (d26_st21). **Sem Reel**: semana 21–27/12 já tem 5 na fila (regra 4–5/semana). Prompts em prompts_chatgpt/2026-12-23_lote.json; script planob/dia_2612_ia.py.
+
+| 2026-12-23 | 09h (≈12h, rodízio) | story | REDE Wi-Fi de convidados (story_09h_1.jpg) | — | 17981182761168618 |
+| 2026-12-23 | 12h (≈12h, rodízio) | feed imagem | AUTOMAÇÃO cena "Ceia" — "A ceia tem uma cena." (feed.jpg) | — | 18110961107343252 |
+| 2026-12-23 | 12h (≈12h, rodízio) | story do feed | story_feed.jpg | — | 18206736694377344 |
+| 2026-12-23 | 12h (≈12h, rodízio) | Reel | REDE "A internet cai e ninguém sabe por quê?" (reel_12h.mp4) — **NÃO SAIU**: "erro interno do servidor" do Instagram nas 2 tentativas (mesmo problema de vídeo na MOVE de 16, 18 e 22/12); João avisado para postar pelo app | Neon Green (feat Dasha) — Golden Palms | — |
+| 2026-12-23 | 12h (≈12h, rodízio) | story do Reel | reel_12h.mp4 — **NÃO SAIU** (mesmo erro, 2 tentativas) | — | — |
+| 2026-12-23 | 15h (≈12h, rodízio) | story | enquete TV maior × som melhor (story_15h_1.jpg) | — | 18115803527352730 |
+| 2026-12-23 | 19h (≈12h, rodízio) | carrossel 5 | AUTOMAÇÃO "3 luzes que não cegam de madrugada." | — | 18125294143962355 |
+| 2026-12-23 | 19h (≈12h, rodízio) | story do carrossel | story_carrossel.jpg | — | 18082316372770209 |
+| 2026-12-23 | 21h (≈12h, rodízio) | story | enquete ceia cedo × meia-noite (story_21h_1.jpg) | — | 18122575514603300 |
