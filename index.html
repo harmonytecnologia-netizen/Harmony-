@@ -120,7 +120,7 @@ h1,h2,.big{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900
  <a class="go hot" id="onout" target="_blank" rel="noopener" hidden>Lutar com amigo <small>abre a versão online</small></a>
  <button class="go" data-m="quick">Luta rápida <small>contra o jogo</small></button>
  <button class="go" data-m="champ">Campeonato <small id="chs">5 lutas até o cinturão</small></button>
- <div class="two"><button class="go low" data-m="train">Treino</button><button class="go low" data-m="duo" style="font-size:19px">2 no mesmo celular</button></div>
+ <button class="go low" data-m="train">Treino <small>aprenda os golpes</small></button>
  </nav>
 </div>
 <div class="scr" id="pick" hidden><div>
@@ -328,7 +328,7 @@ const pick=(f,limb,dir)=>{const s=limb[1]=='L'?1:-1,close=dist<.86||f.st=='clinc
  if(f.st=='clinch')return['knee',s];return[{tap:close?'knee':'mid',up:'high',down:'low',side:s>0?'teep':'spin'}[dir],s]};
 
 /* ---------- LUTADOR ---------- */
-let ME=0;const hi=i=>ME?1-i:i,names=()=>{$('n'+hi(0)).textContent=F[0].d.n;$('n'+hi(1)).textContent=F[1].d.n};let dist=2,G=null,time=0,slow=1,stop=0,shake=0;
+let ME=0;const hi=i=>ME?1-i:i,names=()=>{$('n'+hi(0)).textContent=F[0].d.n;$('n'+hi(1)).textContent=F[1].d.n;setTimeout(()=>camera(0,true))};let dist=2,G=null,time=0,slow=1,stop=0,shake=0;
 class Fighter{
  constructor(i){this.i=i;this.m=null;this.p={...IDLE};this.t={...IDLE};this.P=newPose();this.B=newPose();this.F0=newPose();this.J=X.main.map(()=>V());this.src='';this.ft=9;this.fd=.1;this.sT=0;this.fw=[V(),V()];this.fs=[null,null];this.w={};for(const k of['head','chest','belly','legL','legR','neck','fL','fR','hL','hR'])this.w[k]=V();
   this.sp={tp:[0,0],tr:[0,0],ty:[0,0],hy:[0,0],hp:[0,0],hw:[0,0]};this.c={x:0,y:0,g:false};this.reset()}
@@ -744,7 +744,7 @@ addEventListener('orientationchange',()=>setTimeout(size,200));
 function loop(n){requestAnimationFrame(loop);if(window.__hold)return;const dt=Math.min(.034,(n-last)/1000||0);last=n;tick(dt);ren.render(scene,cam)}
 window.jaula={NET,host,join,gstep,tick,F,get G(){return G},strike,takedown,clinch,dodge,submit,ground,startFight,demo,press,lift,render(){ren.render(scene,cam)},camera,set sel(v){sel=v},set mode(v){mode=v}};
 $('online').onclick=()=>{snd.on();show('room')};$('rback').onclick=()=>show('menu');$('rnew').onclick=()=>{snd.on();full();host()};
-size();demo();camera(0,true);{const q=new URLSearchParams(location.search).get('sala')?.replace(/\D/g,'').slice(0,4);if(q?.length==4){G.phase='pause';panel('Desafio aceito?','Seu amigo está te esperando na sala '+q+'.','<p>Vire o celular de lado e toque para entrar.</p>',[['Entrar na luta',()=>{full();join(q)},'hot'],['Menu',demo,'low']])}}$('load').remove();requestAnimationFrame(loop);
+size();demo();camera(0,true);{const q=new URLSearchParams(location.search).get('sala')?.replace(/\D/g,'').slice(0,4);if(q?.length==4){panel('Desafio aceito?','Seu amigo está te esperando na sala '+q+'.','<p>Vire o celular de lado e toque para entrar.</p>',[['Entrar na luta',()=>{full();join(q)},'hot'],['Menu',demo,'low']])}}$('load').remove();requestAnimationFrame(loop);
 // guarda o andamento do campeonato entre versões da página
 window.claude?.hot?.snapshot?.(()=>({champ,dif}));
 document.fonts?.ready.then(()=>0);
