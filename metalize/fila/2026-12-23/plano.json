@@ -1,0 +1,47 @@
+{
+ "data": "2026-12-23",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "d36 barracão: telhado precisa de caimento, mínimo 5% (5 cm por metro) (topo + ponto no telhado)",
+   "destaque": "Barracões",
+   "media_id": "18083560409430868"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "p29 pergunta: qual calha combina com você (beiral aparente / platibanda / ainda não tenho) (faixa + lista + comenta)",
+   "destaque": "Calhas",
+   "media_id": "17871408150694009"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "a44 dica: solda longa, alterne do centro para as pontas, peça empena menos (faixa + ponto no cordão)",
+   "destaque": "Dicas",
+   "media_id": "18135279403894851"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "d41 portão: a guia de cima segura o portão em pé, peso fica nas roldanas (texto embaixo + ponto no rolete)",
+   "destaque": "Portões",
+   "media_id": "18186050317433369"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "post": {
+  "acao": "create_image_post",
+  "arquivo": "composto no navegador (ChatGPT + foto/ov_feed.png)",
+  "pauta": "feed: barracão sobe peça por peça, caminhão amarelo com munck içando a tesoura (rótulo IA)",
+  "destaque": "Barracões",
+  "media_id": "18082868210738210",
+  "story_do_post": "18102430199542690"
+ },
+ "obs": "Quarta: feed + story do feed. Destaques não adicionados (pendentes pelo app).",
+ "publicado_09h": true,
+ "publicado_20h": true
+}

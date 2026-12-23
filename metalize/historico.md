@@ -77,3 +77,10 @@ data | hora | ação | pauta | media id
 2026-12-22 | 06h30 | obs | Terça: sem feed. 1º story deu erro 'mídia não encontrada' na 1ª tentativa e saiu na 2ª. Destaques não adicionados (pendentes pelo app). | —
 2026-12-22 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (7º dia seguido; tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: chumbador 17920877763490588 → Barracões; emenda vedada 18103553882670464 → Calhas; telha sanduíche 18125595452073360 → Coberturas; dobra começa na marca 18619226770065930 → Dicas (criar). Seguem pendentes os de 16/12 a 21/12. João avisado no celular. | —
 2026-12-23 | 05h45 | preparação (sem publicar) | Drive: pasta "Metalize para postar" não encontrada de novo (busca por título, pasta e imagens/vídeos recentes), nenhuma foto/vídeo real novo. Pautas novas: 12 stories (d36–d37, c43, p29, a43–a44, d40–d43, t26–t27) e 4 Reels no modelo do barracão (r10 barracão na ordem de montagem, r11 calha na dobradeira em 4 etapas, r12 portão de correr 4 peças, r13 telha sanduíche 4 cuidados) | —
+2026-12-23 | 06h30 | story (foto ChatGPT) | barracão: telhado precisa de caimento, mínimo 5% = 5 cm por metro (topo + ponto no telhado) → Barracões | 18083560409430868
+2026-12-23 | 06h30 | story (foto ChatGPT) | pergunta: qual calha combina com você (beiral aparente / platibanda / ainda não tenho) (faixa + lista + comenta) → Calhas | 17871408150694009
+2026-12-23 | 06h30 | story (foto ChatGPT) | dica: solda longa, alterne do centro para as pontas (faixa + ponto no cordão) → Dicas | 18135279403894851
+2026-12-23 | 06h30 | story (foto ChatGPT) | portão: a guia de cima segura o portão em pé, peso nas roldanas (texto embaixo + ponto no rolete) → Portões | 18186050317433369
+2026-12-23 | 06h30 | feed (foto ChatGPT, rótulo IA) | barracão sobe peça por peça: caminhão amarelo com munck içando a tesoura | 18082868210738210
+2026-12-23 | 06h30 | story do feed | barracão sobe peça por peça → Barracões | 18102430199542690
+2026-12-23 | 06h30 | obs | Quarta: feed publicado. Destaques não adicionados (pendentes pelo app). | —
