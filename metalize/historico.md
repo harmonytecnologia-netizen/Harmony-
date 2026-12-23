@@ -84,3 +84,4 @@ data | hora | ação | pauta | media id
 2026-12-23 | 06h30 | feed (foto ChatGPT, rótulo IA) | barracão sobe peça por peça: caminhão amarelo com munck içando a tesoura | 18082868210738210
 2026-12-23 | 06h30 | story do feed | barracão sobe peça por peça → Barracões | 18102430199542690
 2026-12-23 | 06h30 | obs | Quarta: feed publicado. Destaques não adicionados (pendentes pelo app). | —
+2026-12-23 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (8º dia seguido; tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: caimento do telhado 18083560409430868 e story do feed 18102430199542690 → Barracões; pergunta qual calha 17871408150694009 → Calhas; solda longa do centro para as pontas 18135279403894851 → Dicas (criar); guia de cima do portão 18186050317433369 → Portões. Seguem pendentes os de 16/12 a 22/12. João avisado no celular. | —
