@@ -1226,6 +1226,109 @@
    "titulo": "Caixa d'água|lá no alto",
    "texto": "Base com postes de concreto de até 8 metros, montada com munck. Fale com a Metalize no direct.",
    "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: torre de caixa d'água em sítio, colunas de poste de concreto e plataforma metálica, caixa d'água azul em cima"
+  },
+  {
+   "id": "d36",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "titulo": "Telhado com|caimento de 5%",
+   "texto": "Fabricantes de telha metálica pedem no mínimo 5% de inclinação: 5 cm a cada metro. Menos que isso, a água empoça.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: telhado de barracão metálico visto de lado, mostrando a inclinação da cobertura em telha trapezoidal, céu de fim de tarde",
+   "fonte": "Catálogo Eternit telhas metálicas: inclinação mínima 5% (trapezoidal e sanduíche)"
+  },
+  {
+   "id": "d37",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "titulo": "A terça|segura a telha",
+   "texto": "As terças são os perfis que correm de uma tesoura à outra. É nelas que a telha é parafusada.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: vista de baixo da estrutura de barracão em montagem: tesouras metálicas e terças paralelas, algumas telhas já colocadas"
+  },
+  {
+   "id": "c43",
+   "tipo": "curiosidade",
+   "destaque": "Calhas",
+   "titulo": "Calha, rufo|e pingadeira",
+   "texto": "Calha recolhe a água do telhado. Rufo veda o encontro do telhado com a parede. Pingadeira afasta a água da parede no topo do muro.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: casa térrea com calha de beiral, rufo no encontro do telhado com a parede e pingadeira no muro, close nas peças metálicas"
+  },
+  {
+   "id": "p29",
+   "tipo": "pergunta",
+   "destaque": "Calhas",
+   "titulo": "Qual calha|combina com você?",
+   "texto": "Comenta aqui embaixo:|De beiral, aparente|Escondida na platibanda|Ainda não tenho calha",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: fachada de casa alto padrão com calha de beiral metálica aparente, vista de baixo"
+  },
+  {
+   "id": "a43",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "Ponteie antes|de soldar",
+   "texto": "Os pontos de solda seguram o alinhamento e a abertura da junta. Confira o esquadro e só depois faça o cordão.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close de mãos com luva de couro ponteando duas barras metálicas em esquadro na bancada da oficina, faísca pequena",
+   "fonte": "cursa.app — controle de distorções em estruturas soldadas"
+  },
+  {
+   "id": "a44",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "Solda longa?|Alterne",
+   "texto": "Comece perto do centro e vá alternando para as pontas. O calor se divide e a peça empena menos.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: viga metálica longa na bancada com cordões de solda curtos e espaçados ao longo dela, oficina com luz lateral",
+   "fonte": "cursa.app — sequência alternada reduz deformação"
+  },
+  {
+   "id": "d40",
+   "tipo": "detalhe",
+   "destaque": "Coberturas",
+   "titulo": "Telha sanduíche|não se corta com disco",
+   "texto": "Fabricante indica serra dentada ou tico-tico, não esmerilhadeira. A faísca quente queima a pintura e vira ponto de ferrugem.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close do corte de uma telha sanduíche feito com serra tico-tico, mostrando as duas chapas e o miolo de espuma no corte",
+   "fonte": "Manual de instalação Kingspan Isoeste Isotelha: não recomenda esmerilhadeira nem serra abrasiva"
+  },
+  {
+   "id": "d41",
+   "tipo": "detalhe",
+   "destaque": "Portões",
+   "titulo": "A guia de cima|segura o portão em pé",
+   "texto": "No portão de correr, quem carrega o peso são as roldanas. A guia superior só impede o portão de tombar e balançar.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: portão de correr metálico em casa, close da guia superior com roletes no alto da coluna",
+   "fonte": "cursa.app — instalação de portões de correr"
+  },
+  {
+   "id": "d42",
+   "tipo": "detalhe",
+   "destaque": "Portões",
+   "titulo": "Batente no|lugar certo",
+   "texto": "Os batentes definem onde o portão para, protegem as roldanas e não deixam ele sair do trilho.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close do batente de fim de curso no trilho de um portão de correr, roldana encostando nele",
+   "fonte": "cursa.app — instalação de portões de correr"
+  },
+  {
+   "id": "d43",
+   "tipo": "curiosidade",
+   "destaque": "Escadas",
+   "titulo": "Guarda-corpo:|no mínimo 1,10 m",
+   "texto": "A NBR 14718 pede proteção de pelo menos 1,10 m de altura em sacadas, mezaninos e escadas abertas.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: mezanino metálico com guarda-corpo e escada metálica dentro de um barracão, luz entrando pela lateral",
+   "fonte": "CBIC — revisão da ABNT NBR 14718 (2019): altura ≥ 1,10 m"
+  },
+  {
+   "id": "t26",
+   "tipo": "cta",
+   "destaque": "Barracões",
+   "titulo": "Barracão|do seu tamanho",
+   "texto": "Para máquina, gado ou depósito: barracões sob medida. Manda BARRACÃO no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: barracão metálico pronto em fazenda, visto de baixo, com o caminhão amarelo antigo da Metalize (munck vermelho, faixa METALIZE) estacionado na frente"
+  },
+  {
+   "id": "t27",
+   "tipo": "cta",
+   "destaque": "Calhas",
+   "titulo": "Calha dobrada|sob medida",
+   "texto": "Calhas e rufos sob medida para casa e barracão. WhatsApp (66) 99632-0774.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: chapa galvanizada saindo da dobradeira em formato de calha, oficina metalúrgica, sem rosto"
   }
  ],
  "carrosseis": [
@@ -1720,6 +1823,112 @@
     ]
    ],
    "final": "Aluguel de munck: WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r10",
+   "tema": "Barracão: a ordem certa de montagem",
+   "formato": "modelo barracão (caminhão amarelo, munck vermelho, faixa METALIZE)",
+   "etapas": [
+    [
+     "Base",
+     "Chumbadores no lugar e base nivelada."
+    ],
+    [
+     "Colunas",
+     "Sobem no prumo, uma a uma."
+    ],
+    [
+     "Tesouras",
+     "O munck iça e a equipe encaixa."
+    ],
+    [
+     "Contraventamento",
+     "O X trava a estrutura contra o vento."
+    ],
+    [
+     "Terças e telhas",
+     "As terças recebem a telha parafusada."
+    ],
+    [
+     "Calhas",
+     "Calha e rufo fecham o serviço."
+    ]
+   ],
+   "final": "Barracões sob medida. Manda BARRACÃO no direct."
+  },
+  {
+   "id": "r11",
+   "tema": "Calha sob medida em 4 etapas na dobradeira",
+   "formato": "modelo barracão",
+   "etapas": [
+    [
+     "Medir",
+     "Medida tirada no telhado, não no chute."
+    ],
+    [
+     "Riscar",
+     "Linha de dobra marcada nas duas pontas da chapa."
+    ],
+    [
+     "Dobrar",
+     "Dobradeira fecha cada aba no ângulo certo."
+    ],
+    [
+     "Instalar",
+     "Calha com caimento até a descida."
+    ]
+   ],
+   "final": "Calhas e rufos sob medida. WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r12",
+   "tema": "Portão de correr: 4 peças que seguram tudo",
+   "formato": "modelo barracão",
+   "etapas": [
+    [
+     "Trilho",
+     "Limpo e reto: sujeira vira lixa na roldana."
+    ],
+    [
+     "Roldanas",
+     "São elas que carregam o peso do portão."
+    ],
+    [
+     "Guia superior",
+     "Não carrega peso: mantém o portão em pé."
+    ],
+    [
+     "Batentes",
+     "Definem onde o portão para e protegem as roldanas."
+    ]
+   ],
+   "final": "Manutenção de portão e configuração de controle. Chama no direct.",
+   "fonte": "cursa.app — instalação de portões de correr"
+  },
+  {
+   "id": "r13",
+   "tema": "Telha sanduíche: 4 cuidados na instalação",
+   "formato": "modelo barracão",
+   "etapas": [
+    [
+     "Caimento",
+     "Fabricantes pedem no mínimo 5% de inclinação."
+    ],
+    [
+     "Corte",
+     "Serra dentada ou tico-tico, nada de disco abrasivo."
+    ],
+    [
+     "Vedação",
+     "Emendas com vedante e fixação certa."
+    ],
+    [
+     "Limpeza",
+     "Limalha tirada de cima da telha no fim."
+    ]
+   ],
+   "final": "Telha isotérmica na Metalize. Manda TELHA no direct.",
+   "fonte": "Catálogo Eternit (5%); manual Kingspan Isoeste Isotelha (corte, vedação, limpeza)"
   }
  ],
  "_ajuda_reels": "reels: pautas de Reel no modelo aprovado do barracão em etapas (fotos ultrarrealistas do ChatGPT, ponto amarelo, texto digitado). NADA 3D (João 15/12/2026). Campo 'foto' nos stories novos = descrição para gerar a foto no ChatGPT."
