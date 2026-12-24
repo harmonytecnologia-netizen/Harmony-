@@ -22,7 +22,7 @@ F[0].set(TROV);F[1].set(TRAV);await new Promise(r=>setTimeout(r,400));
  c.position.y=.085;const t=new THREE.Mesh(new THREE.TorusGeometry(.07,.017,12,30),w);t.rotation.x=Math.PI/2;t.scale.y=1.12;const b=new THREE.Mesh(new THREE.SphereGeometry(.02,12,10),w);b.position.set(.118,.124,-.055);g.add(c,t,b);g.traverse(o=>o.castShadow=true);
  const hi=X.names.indexOf('Head'),ti=X.names.indexOf('HeadTop_End'),q=new THREE.Quaternion(X.rq[hi*4],X.rq[hi*4+1],X.rq[hi*4+2],X.rq[hi*4+3]).invert();
  const off=V(X.rp[ti*3]-X.rp[hi*3],X.rp[ti*3+1]-X.rp[hi*3+1],X.rp[ti*3+2]-X.rp[hi*3+2]);window.HOFF=[off.x,off.y,off.z];
- off.y-=.062;off.z-=.028;g.quaternion.copy(q);g.position.copy(off.applyQuaternion(q));g.scale.setScalar(1.02);F[0].m.bones[hi].add(g);window.gorro=g}
+ off.y-=.07;off.z-=.052;g.quaternion.copy(q).multiply(new THREE.Quaternion().setFromAxisAngle(V(1,0,0),-.3));g.position.copy(off.applyQuaternion(q));g.scale.set(1.08,1.02,1.12);F[0].m.bones[hi].add(g);window.gorro=g}
 let WALK=null;const src0=E.source;
 E.setSrc(f=>{if(f.i==0&&WALK!=null){return['w:andar',P=>{const p={...E.IDLE},ph=WALK*Math.PI*2;p.py=p.ty=0;p.hf=.5;
   for(const[k,o]of[['l',0],['r',.5]]){let u=(WALK+o)%1,z,y=.08,pt=0;if(u<.5){z=lerp(.36,-.36,u*2);pt=u>.38?(u-.38)*3:0}else{const v=(u-.5)*2;z=lerp(-.36,.36,sm(v));y=.08+Math.sin(v*Math.PI)*.15;pt=(1-v)*.4}p[k+'fz']=z;p[k+'fy']=y+pt*.12;p[k+'p']=pt;p[k+'fx']=k=='l'?.09:-.09;
@@ -116,7 +116,7 @@ window.quadro=function(n){
    for(let i=0;i<10;i++){const r=i*Math.PI/5+Math.floor(t*10)*Math.PI/5;g.fillStyle=`rgba(255,255,255,${.12+i*.085})`;g.beginPath();g.arc(540+Math.cos(r)*105,1010+Math.sin(r)*105,19,0,7);g.fill()}txt('CARREGANDO...',540,1210,64,{f:'Pop'})}
   hits.forEach(h=>{const q=t-h.t;if(q<.09){g.fillStyle=`rgba(255,255,255,${.55-q*5})`;g.fillRect(0,0,W,H)}if(q>=0&&q<.5&&h.s)txt(h.s,h.x,h.y-q*60,170,{f:'Bangers',c:h.c,r:-.12,s:pop(q)*1,a:q>.35?1-(q-.35)/.15:1})});
   if(s>=3&&!(s==3&&u<2.6))hud(t,t<t7+1.7?['FPS: TRAVANDO','#ff5b5b']:['FPS: LISINHO','#5bffa0']);
-  if(s==2){txt('DO ZERO AO',540,1330,96,{f:'Anton',s:pop(u-.1)});txt('PC GAMER',540,1445,140,{c:'#ffe14f',s:pop(u-.25)});if(u>.45){g.fillStyle='#ff4fd8';g.fillRect(320,1530,440,66);txt('EPISÓDIO 1: A RUA',540,1563,42,{f:'Pop',st:0})}}
+  if(s==2){txt('DO ZERO AO',540,1300,96,{f:'Anton',s:pop(u-.1)});txt('PC GAMER',540,1445,140,{c:'#ffe14f',s:pop(u-.25)});if(u>.45){g.fillStyle='#ff4fd8';g.fillRect(320,1530,440,66);txt('EPISÓDIO 1: A RUA',540,1563,42,{f:'Pop',st:0})}}
   if(s==3&&u>.95&&u<2.75){const k=sm(clamp((u-.95)/.2,0,1));g.save();g.translate((1-k)*900,0);g.fillStyle='#2a3bd0ee';g.beginPath();g.moveTo(150,1330);g.lineTo(1080,1290);g.lineTo(1080,1510);g.lineTo(90,1550);g.fill();txt('TRAVÃO',620,1385,150,{f:'Bangers',r:-.04});txt('Golpe especial: congelar a tela',615,1490,42,{f:'Pop',r:-.04,st:8,c:'#ffe14f'});g.restore()}
   if(s==3&&u>3.25)txt('LUTEM!',540,1010,230,{f:'Bangers',c:'#ffe14f',s:pop(u-3.25),r:-.05});
   if(s==5&&u>1.0){const k=pop(u-1.0);ram(540,1290,430*Math.min(1.2,k),-.0,1);txt('1 PENTE SÓ',540,1440,104,{c:'#ff5b5b',s:k})}
@@ -124,7 +124,7 @@ window.quadro=function(n){
   if(s==7&&t>t8+2.8)txt('K.O.',540,1330,320,{f:'Bangers',c:'#ff3b3b',s:pop(t-t8-2.8),r:-.06,st:46});
  }
  if(s==8){const k=u/3.5;bg(I.presente,1.02+.16*sm(clamp(k,0,1)),.5,.42,.5,.42);snow(t,.9,['#ffe14f','#ff4fd8','#22d3ee','#fff']);const q=g.createLinearGradient(0,200,0,560);q.addColorStop(0,'#07040fcc');q.addColorStop(1,'#07040f00');g.fillStyle=q;g.fillRect(0,0,W,560);if(u<.12){g.fillStyle=`rgba(255,240,200,${1-u*8})`;g.fillRect(0,0,W,H)}
-  txt('ITEM RARO!',540,1370,120,{f:'Bangers',c:'#ffe14f',s:pop(u-.2),r:-.04});if(u>1.4)txt('16 GB (2 x 8 GB)',540,1480,84,{s:pop(u-1.4),c:'#22d3ee'})}
+  txt('ITEM RARO!',540,1335,120,{f:'Bangers',c:'#ffe14f',s:pop(u-.2),r:-.04});if(u>1.4)txt('16 GB (2 x 8 GB)',540,1480,84,{s:pop(u-1.4),c:'#22d3ee'})}
  if(s==9){once('fim',1,()=>{a.st='win';a.act=null;a.sT=0;a.x=0;a.z=0;a.yaw=.25});b.m.g.visible=false;gorro.visible=true;E.time=t;a.yaw=.25;FEET=1700;E.pose(a,dt);setcam(0,5.6);bg(I.ringue,1.15,.52,.55,.5,.55);paint3d();vig();snow(t,.8,['#ffe14f','#ff4fd8','#22d3ee','#fff']);
   // mochila de pecas
   g.fillStyle='#07040fe6';g.beginPath();g.roundRect(70,1190,940,330,34);g.fill();g.strokeStyle='#8b5cff';g.lineWidth=5;g.stroke();
