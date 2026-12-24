@@ -1,0 +1,42 @@
+{
+ "ov_1.png": {
+  "layout": "topo",
+  "txt_y": 1330,
+  "titulo": "A TERÇA SEGURA A TELHA",
+  "texto": "As terças são os perfis que correm de uma tesoura à outra. É nelas que a telha é parafusada.",
+  "ponto": [
+   0.25,
+   0.42
+  ],
+  "size": 54
+ },
+ "ov_2.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "CALHA, RUFO E PINGADEIRA",
+  "texto": "Calha recolhe a água do telhado. Rufo veda o encontro do telhado com a parede. Pingadeira afasta a água do muro.",
+  "size": 50
+ },
+ "ov_3.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "PONTEIE ANTES DE SOLDAR",
+  "texto": "Os pontos seguram o alinhamento e a abertura da junta. Confira o esquadro e só depois faça o cordão.",
+  "ponto": [
+   0.572,
+   0.81
+  ],
+  "size": 50
+ },
+ "ov_4.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "GUARDA-CORPO: MÍNIMO 1,10 M",
+  "texto": "A NBR 14718 pede proteção de pelo menos 1,10 m de altura em sacadas, mezaninos e escadas abertas.",
+  "ponto": [
+   0.7,
+   0.42
+  ],
+  "size": 52
+ }
+}
