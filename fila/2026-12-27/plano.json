@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-27",
+ "obs": "Produção diária 24/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d27_*; prompts_chatgpt/2026-12-24_lote.json; script planob/dia_2712_ia.py). Sem Reel: semana 21–27/12 já tem 5 Reels na fila (regra 4–5/semana).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Viajou na virada? A casa continua acesa. 🌙\n\nCasa toda apagada por dias é o sinal que ninguém deveria dar. Com a simulação de presença, a automação acende o abajur da sala, a sanca e a luz do jardim em horários que mudam a cada noite, e a cortina abre e fecha como se alguém estivesse em casa. Tudo acompanhado pelo celular, de onde você estiver.\n\nVocê viaja no Réveillon ou fica em casa? Comenta 👇 Salve para programar antes de sair e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Seguranca #AutomacaoResidencial #CasaInteligente #AltoPadrao #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "3 rotinas que a casa faz sozinha em 2027. ✨\n\n1. Irrigação no horário: o jardim é regado às 5h e a rega pula os dias de chuva.\n2. Ar no ponto: o quarto já está fresco quando você chega, pela cena de chegada ou pelo app.\n3. Persiana com o sol: a tela solar desce quando o sol bate e protege móveis, piso e TV.\n\nProgramou uma vez, funciona o ano inteiro. Salve para o projeto de 2027. Qual delas você quer primeiro? Comenta 1, 2 ou 3 👇\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #SmartHome #AltoPadrao #LitoralSC #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
