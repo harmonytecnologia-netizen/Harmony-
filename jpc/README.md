@@ -1,3 +1,5 @@
+# ⚠️ LER PRIMEIRO: `DIVERSIDADE.md` (João, 24/12/2026). Nunca repetir formato; série "Do zero ao PC gamer"; olhar a data. Vale acima de tudo abaixo (inclusive JPC Ensina todo dia e modo só GTA 6). Estúdio dos bonecos: `estudio3d/README.md`. Filas antigas arquivadas em `fila_arquivo/`: NÃO publicar.
+
 # VÍDEOS: máx. 3 por dia — 12h JPC Ensina (tutorial prático: configuração/desempenho, vírus, limpeza, hardware na mão, defeitos e quando chamar técnico; capa obrigatória) + 2 cortes GTA 6 às 15h e 20h (24/11/2026)
 - JPC Ensina: pautas em `banco/ensina_pautas.py` (25 pautas, 5 grupos em rodízio, sem repetir tema em 14 dias); gerador `scripts/ensina.py` (narração Piper por passo sincronizada com os cartões numerados, caminho do menu em "janela", fundos reais/Pexels, música da biblioteca baixinha, CTA TÉCNICO) + `capa.jpg` 1080x1920. No plano.json o item create_video_post leva "capa" (sem thumb_offset). Cortes de GTA 6 NÃO entram no plano.json (outra tarefa publica às 15h e 20h).
 - Refazer só o Reel de um dia já pronto: `python3 jpc/scripts/produzir.py --refazer12h AAAA-MM-DD` (o modo padrão já faz isso nos dias sem JPC Ensina; hoje só antes das 12h).
