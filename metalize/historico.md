@@ -91,3 +91,4 @@ data | hora | ação | pauta | media id
 2026-12-24 | 06h40 | story (foto ChatGPT) | dica: ponteie antes de soldar, esquadro e depois cordão (topo + ponto no ponteamento) → Dicas | 18446606026178627
 2026-12-24 | 06h40 | story (foto ChatGPT) | guarda-corpo mínimo 1,10 m (NBR 14718), mezanino com escada (faixa + ponto no guarda-corpo) → Escadas | 18671515825005744
 2026-12-24 | 06h40 | obs | Quinta: sem feed. Destaques não adicionados (pendentes pelo app). | —
+2026-12-24 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (9º dia seguido; tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: terça segura a telha 18126160927968851 → Barracões; calha, rufo e pingadeira 18184869442430833 → Calhas; ponteie antes de soldar 18446606026178627 → Dicas (criar); guarda-corpo 1,10 m 18671515825005744 → Escadas. Seguem pendentes os de 16/12 a 23/12. João avisado no celular. | —
