@@ -21,6 +21,10 @@ C. Narrador esportivo narrando a montagem de um PC REAL (biblioteca/reais) como 
 D. Historinha em pixel art. E. Corte de GTA 6 autorizado. F. Entrevista com o vilão ("Travão, por que você trava?").
 G. Quiz "quem ganha essa luta?" com resposta no fim. H. Bastidor/erro de gravação dos bonecos.
 
+## João aprovou (24/12/2026)
+Gostou do episódio 1 e pediu diversidade PARA SEMPRE: ideias diferentes a cada vídeo, sem cair na mesmice. O episódio 1 é referência de QUALIDADE, não de molde: não copiar a mesma sequência (rua > apanha > recebe peça > vira).
+Plano da semana: seg/qua/sex sai Reel novo; nos outros dias, 1 peça leve de formato diferente. Depois do ep. 6, criar outra temporada com outro lutador do elenco (Cipó, Muralha, Víbora, Ferrugem, Cometa) e outra missão.
+
 ## Registro (preencher a cada vídeo)
 | data | formato | cenário | vilão | gancho | estrutura | música |
 |---|---|---|---|---|---|---|
