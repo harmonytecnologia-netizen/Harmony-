@@ -3,6 +3,9 @@
 # ⛔ REGRA MÁXIMA (João, 15/12/2026): NADA 3D NA METALIZE
 NUNCA publicar story, feed, carrossel ou Reel com fundo 3D/render (fundos/3d_*.jpg, animacoes/fundos3d.py, Blender) nem gerado pelo `scripts/produzir.py`. Só fotos ULTRARREALISTAS do ChatGPT do João (ou fotos reais) no padrão aprovado de 12/12. Se não der para gerar as fotos (PC desligado, ChatGPT fora), NÃO publique nada da fila antiga: deixe sem post e avise o João no celular. Em 15/12 a automação caiu na fila 3D e o João mandou apagar.
 
+# REGRA DE DIVERSIDADE (João, 24/12/2026 — PERMANENTE; continua valendo NADA 3D)
+Nunca repetir o mesmo processo. Reel novo diferente dos 5 últimos em formato, gancho, estrutura e música; nunca o mesmo formato 2 vezes seguidas (o modelo "barracão em etapas" passa a ser UM dos formatos, não o único). Rodízio: (1) historinha com o caminhão amarelo (ex.: Natal 24/12); (2) etapas com ponto e texto digitado; (3) erro x certo; (4) tela dividida serviço/solda; (5) clima do dia (chuva, sol, colheita) testando a peça; (6) quiz "qual peça falta?"; (7) obra real. Sempre olhar a DATA (Natal até 25/12, virada, chuva de janeiro, colheita). Fotos com vida (chuva, faísca, luz piscando): `reels/natal_fontes/vivo.py`.
+
 ## Pipeline SEM DOWNLOAD (15/12/2026) — o download do navegador do app trava num diálogo "Salvar"
 1. Gere o overlay (degradê + logo + texto + ponto/botão/lista) aqui: `python3 metalize/scripts/overlay_story.py cfg.json metalize/fila/<data>/v2` (ponto = fração [u,v] da foto) e faça push (links raw 200).
 2. No navegador do app (aba do chatgpt.com), gere as fotos e guarde os blobs no IndexedDB do chatgpt.com: `fetch(img.src).then(r=>r.blob())` -> `indexedDB.open('mtz',1)` store 'f'. (A página do ChatGPT bloqueia fetch para fora por CSP.)
