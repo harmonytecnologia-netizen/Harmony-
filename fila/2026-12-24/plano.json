@@ -5,34 +5,40 @@
  "09h": [
   {
    "acao": "create_story",
-   "arquivo": "story_09h_1.jpg"
+   "arquivo": "story_09h_1.jpg",
+   "media_id": "17910385728353616"
   }
  ],
  "12h": [
   {
    "acao": "create_image_post",
    "arquivo": "feed.jpg",
-   "legenda": "Quem está longe brinda junto. 🥂\n\nNesta noite, a família que não conseguiu vir pode aparecer na tela grande da sala, e não espremida num celular passando de mão em mão. Para funcionar bem, três detalhes: uma câmera discreta no topo da TV, cabo de rede no painel (a chamada não trava) e o som saindo das caixas da sala.\n\nQuem você colocaria na TV hoje? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#CasaInteligente #Natal #HomeTheater #RedeEstruturada #AltoPadrao #BalnearioCamboriu #MOVE"
+   "legenda": "Quem está longe brinda junto. 🥂\n\nNesta noite, a família que não conseguiu vir pode aparecer na tela grande da sala, e não espremida num celular passando de mão em mão. Para funcionar bem, três detalhes: uma câmera discreta no topo da TV, cabo de rede no painel (a chamada não trava) e o som saindo das caixas da sala.\n\nQuem você colocaria na TV hoje? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#CasaInteligente #Natal #HomeTheater #RedeEstruturada #AltoPadrao #BalnearioCamboriu #MOVE",
+   "media_id": "18002367144114516"
   },
   {
    "acao": "create_story",
-   "arquivo": "story_feed.jpg"
+   "arquivo": "story_feed.jpg",
+   "media_id": "18584011747074586"
   },
   {
    "acao": "create_video_post",
    "arquivo": "reel_12h.mp4",
    "thumb_offset": 3400,
-   "legenda": "Sol na TV às 4 da tarde? ☀️\n\nNão é a TV que é fraca, é o reflexo. A persiana de tela solar motorizada filtra o sol, tira o brilho da tela e ainda deixa ver o mar. O motor fica escondido no cortineiro e ela desce por um toque, pelo app ou sozinha, no horário em que o sol bate. O segredo é prever o ponto de energia no cortineiro antes do gesso.\n\nSalve para conferir no seu projeto.\nComenta: sua sala pega sol de manhã ou à tarde?\n\nAmbiente conceito.\n\n#AutomacaoResidencial #PersianaMotorizada #CasaInteligente #HomeTheater #AltoPadrao #LitoralSC #MOVE"
+   "legenda": "Sol na TV às 4 da tarde? ☀️\n\nNão é a TV que é fraca, é o reflexo. A persiana de tela solar motorizada filtra o sol, tira o brilho da tela e ainda deixa ver o mar. O motor fica escondido no cortineiro e ela desce por um toque, pelo app ou sozinha, no horário em que o sol bate. O segredo é prever o ponto de energia no cortineiro antes do gesso.\n\nSalve para conferir no seu projeto.\nComenta: sua sala pega sol de manhã ou à tarde?\n\nAmbiente conceito.\n\n#AutomacaoResidencial #PersianaMotorizada #CasaInteligente #HomeTheater #AltoPadrao #LitoralSC #MOVE",
+   "erro": "2026-12-24 erro interno do servidor do Instagram (2 tentativas)"
   },
   {
    "acao": "create_story",
-   "arquivo": "reel_12h.mp4"
+   "arquivo": "reel_12h.mp4",
+   "erro": "2026-12-24 erro interno do servidor do Instagram (2 tentativas)"
   }
  ],
  "15h": [
   {
    "acao": "create_story",
-   "arquivo": "story_15h_1.jpg"
+   "arquivo": "story_15h_1.jpg",
+   "media_id": "17909341284674321"
   }
  ],
  "19h": [
@@ -45,17 +51,25 @@
     "carrossel_4.jpg",
     "carrossel_5.jpg"
    ],
-   "legenda": "4 jeitos de sumir com a TV. 📺\n\nTela grande e sala limpa cabem no mesmo projeto:\n\n1. Atrás do espelho: ligou, a imagem aparece; desligou, é só espelho.\n2. Dentro do móvel: um elevador motorizado sobe a TV aos pés da cama.\n3. Painel de correr: o ripado desliza e revela a tela.\n4. No forro: a TV desce do gesso e volta depois do filme (pede reforço na laje, definido na obra).\n\nSalve para mostrar ao seu arquiteto. Qual você escolheria? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #DesignDeInteriores #CasaInteligente #AltoPadrao #Itapema #MOVE"
+   "legenda": "4 jeitos de sumir com a TV. 📺\n\nTela grande e sala limpa cabem no mesmo projeto:\n\n1. Atrás do espelho: ligou, a imagem aparece; desligou, é só espelho.\n2. Dentro do móvel: um elevador motorizado sobe a TV aos pés da cama.\n3. Painel de correr: o ripado desliza e revela a tela.\n4. No forro: a TV desce do gesso e volta depois do filme (pede reforço na laje, definido na obra).\n\nSalve para mostrar ao seu arquiteto. Qual você escolheria? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#HomeTheater #CinemaEmCasa #DesignDeInteriores #CasaInteligente #AltoPadrao #Itapema #MOVE",
+   "media_id": "17989461579135356"
   },
   {
    "acao": "create_story",
-   "arquivo": "story_carrossel.jpg"
+   "arquivo": "story_carrossel.jpg",
+   "media_id": "18081109895465541"
   }
  ],
  "21h": [
   {
    "acao": "create_story",
-   "arquivo": "story_21h_1.jpg"
+   "arquivo": "story_21h_1.jpg",
+   "media_id": "18118409920870152"
   }
- ]
+ ],
+ "publicado_09h": true,
+ "publicado_15h": true,
+ "publicado_19h": true,
+ "publicado_21h": true,
+ "obs_12h": "24/12 rodízio: feed + story do feed publicados; Reel e story do Reel falharam (erro interno do Instagram, vídeo) — postar pelo app."
 }

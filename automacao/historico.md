@@ -421,3 +421,12 @@
 
 - 2026-12-24 07h40 (Brasília) — PRODUÇÃO DIÁRIA (PC ligado). Pedido do João de 18/11 (trocar trilhas "MOVE Original" e efeitos básicos): já cumprido em 19/11 e regra permanente no README; Reels pendentes na fila (24/12 On The Eve, 25/12 Reviver) não usam MOVE_original nem efeitos plim/clique — nada a trocar. Fila 24, 25 e 26/12 já completa; produzido 27/12.
 - 2026-12-24 (fila 27/12, domingo) — 09h "Domingo de piscina com trilha." (SOM caixa externa no jardim, d27_st09); 12h feed SEGURANÇA "Viajou na virada? A casa fica acesa." (simulação de presença, fachada à noite, d27_feed) + story; 15h enquete "Chuva no domingo: filme ou soneca?" (d27_st15); 19h carrossel 5 AUTOMAÇÃO "3 rotinas que a casa faz sozinha." (irrigação às 5h, ar no ponto, persiana com o sol, tudo no mesmo app; d27_c1–c5) + story; 21h enquete "Em 2027: som ou automação?" (d27_st21). **Sem Reel**: semana 21–27/12 já tem 5 na fila (regra 4–5/semana). Prompts em prompts_chatgpt/2026-12-24_lote.json; script planob/dia_2712_ia.py.
+| 2026-12-24 | 09h (≈12h, rodízio) | story | story_09h_1.jpg | — | 17910385728353616 |
+| 2026-12-24 | 12h (≈12h, rodízio) | feed | "Quem está longe brinda junto." (feed.jpg) | — | 18002367144114516 |
+| 2026-12-24 | 12h (≈12h, rodízio) | story do feed | story_feed.jpg | — | 18584011747074586 |
+| 2026-12-24 | 12h (≈12h, rodízio) | REEL — FALHOU | "Sol na TV às 4 da tarde?" (reel_12h.mp4) — erro interno do Instagram (2x); João avisado para postar pelo app | On The Eve — The Grey Room / Density & Time | — |
+| 2026-12-24 | 12h (≈12h, rodízio) | story do Reel — FALHOU | reel_12h.mp4 — erro interno do Instagram (2x) | — | — |
+| 2026-12-24 | 15h (≈12h, rodízio) | story | story_15h_1.jpg | — | 17909341284674321 |
+| 2026-12-24 | 19h (≈12h, rodízio) | carrossel 5 | "4 jeitos de sumir com a TV." | — | 17989461579135356 |
+| 2026-12-24 | 19h (≈12h, rodízio) | story do carrossel | story_carrossel.jpg | — | 18081109895465541 |
+| 2026-12-24 | 21h (≈12h, rodízio) | story | story_21h_1.jpg | — | 18118409920870152 |
