@@ -1,5 +1,10 @@
 # Automação de conteúdo — MOVE (@move.s.a)
 
+## REGRA DE DIVERSIDADE (João, 24/12/2026 — PERMANENTE, acima das regras de formato)
+O João reclamou: "faz uma coisa e continua fazendo a mesma coisa, não diversifica". Todo Reel novo tem que mudar o PROCESSO, não só o tema: comparar com os 5 últimos do historico.md e ser diferente em pelo menos 4 de 5 itens (formato, personagem, gancho, estrutura, música). Nunca o mesmo formato 2 vezes seguidas ("antes→depois da mesma sala" já saturou: máx. 1 por semana).
+Formatos em rodízio: (1) personagem atravessa a casa (ex.: Papai Noel, 24/12: câmera → fechadura → luz → cinema → boa noite); (2) visão da câmera de segurança com alerta; (3) um dia da casa em 15 s; (4) duas casas lado a lado; (5) obra real com áudio real; (6) a casa narrando em 1ª pessoa por texto; (7) mistério "o que está errado aqui?"; (8) contagem regressiva; (9) antes→depois.
+Sempre olhar a DATA (Natal até 25/12, virada, férias/temporada no litoral, Carnaval...). Foto com vida: usar `animacoes/reel_natal_noel/vivo.py` (luz que acende em caminho, telão que se mexe, câmera com detecção, luzinhas piscando), nunca foto parada com zoom.
+
 Manual que a rotina diária segue. Tudo aqui foi definido com o João.
 
 ## Conta e publicação
