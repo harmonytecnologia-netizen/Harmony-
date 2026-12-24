@@ -431,3 +431,4 @@
 | 2026-12-24 | 19h (≈12h, rodízio) | story do carrossel | story_carrossel.jpg | — | 18081109895465541 |
 | 2026-12-24 | 21h (≈12h, rodízio) | story | story_21h_1.jpg | — | 18118409920870152 |
 | 2026-12-24 | ~14h (Brasília) | Reel PRONTO, NÃO publicado | Papai Noel na casa inteligente (animacoes/reel_natal_noel/reel.mp4 + capa.jpg), Stake Out — Alex Jones / Xander Jones (1º uso); aguardando o ok do João | — | — |
+| 2026-12-24 | ~14h45 (Brasília) | REEL — FALHOU | Papai Noel na casa inteligente: erro interno do Instagram por link raw (com capa) E pelo upload do Windsor com arquivo recodificado (bt709, 44,1 kHz, GOP 30, sem capa). Conclusão: não é o arquivo nem a hospedagem; é a conta MOVE com vídeo pela API. Navegador do app: perfil move.s.a entra sem senha, mas a página bloqueia buscar arquivo externo. João avisado para postar pelo app; testar reautorizar o Instagram da MOVE no Windsor | Stake Out | — |
