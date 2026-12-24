@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-24",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "d37 barracão: a terça segura a telha, perfis de uma tesoura à outra (texto embaixo + ponto na terça)",
+   "destaque": "Barracões",
+   "media_id": "18126160927968851"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "c43 calha, rufo e pingadeira: para que serve cada um (faixa, sem ponto)",
+   "destaque": "Calhas",
+   "media_id": "18184869442430833"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "a43 dica: ponteie antes de soldar, confira o esquadro e depois o cordão (topo + ponto no ponteamento)",
+   "destaque": "Dicas",
+   "media_id": "18446606026178627"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "d43 guarda-corpo: mínimo 1,10 m pela NBR 14718 (faixa + ponto no guarda-corpo do mezanino)",
+   "destaque": "Escadas",
+   "media_id": "18671515825005744"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "obs": "Quinta (véspera de Natal): sem feed. Destaques não adicionados (pendentes pelo app).",
+ "publicado_09h": true,
+ "publicado_20h": true
+}

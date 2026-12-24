@@ -86,3 +86,8 @@ data | hora | ação | pauta | media id
 2026-12-23 | 06h30 | obs | Quarta: feed publicado. Destaques não adicionados (pendentes pelo app). | —
 2026-12-23 | 07h35 | destaques | NÃO FEITO: Instagram deslogado no navegador do app Claude (8º dia seguido; tela 'Continuar como yr_decoracoes', outra conta — não usada). Pendentes de hoje: caimento do telhado 18083560409430868 e story do feed 18102430199542690 → Barracões; pergunta qual calha 17871408150694009 → Calhas; solda longa do centro para as pontas 18135279403894851 → Dicas (criar); guia de cima do portão 18186050317433369 → Portões. Seguem pendentes os de 16/12 a 22/12. João avisado no celular. | —
 2026-12-23 | ~12h00 | rodízio Windsor | Nada pendente na fila de hoje (stories 09h e feed já publicados pela tarefa das 6h; 15h/20h vazios). Rodízio Metalize → MOVE → JPC → Metalize feito; Windsor deixado só na Metalize. | —
+2026-12-24 | 06h40 | story (foto ChatGPT) | barracão: a terça segura a telha (texto embaixo + ponto na terça) → Barracões | 18126160927968851
+2026-12-24 | 06h40 | story (foto ChatGPT) | calha, rufo e pingadeira: para que serve cada um (faixa) → Calhas | 18184869442430833
+2026-12-24 | 06h40 | story (foto ChatGPT) | dica: ponteie antes de soldar, esquadro e depois cordão (topo + ponto no ponteamento) → Dicas | 18446606026178627
+2026-12-24 | 06h40 | story (foto ChatGPT) | guarda-corpo mínimo 1,10 m (NBR 14718), mezanino com escada (faixa + ponto no guarda-corpo) → Escadas | 18671515825005744
+2026-12-24 | 06h40 | obs | Quinta: sem feed. Destaques não adicionados (pendentes pelo app). | —
