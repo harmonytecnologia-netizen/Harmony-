@@ -25,15 +25,15 @@ END=layer(endc)
 def quadro(t):
     s=max(i for i in range(6) if t>=T[i]-1e-6);u=t-T[s];k=u/D[s]
     if s==5:
-        f,_=view(I['arvore'],1.1);f=twinkle(f,t);f=scale(cv2.resize(cv2.GaussianBlur(cv2.resize(f,(W//4,H//4)),(0,0),6),(W,H)),.25);return over(f,END,min(1,u/.4),0,False)
+        f,M=view(I['arvore'],1.1);f=twinkle(f,t,M,'arvore',I['arvore']);f=scale(cv2.resize(cv2.GaussianBlur(cv2.resize(f,(W//4,H//4)),(0,0),6),(W,H)),.25);return over(f,END,min(1,u/.4),0,False)
     im=I[N[s]];z,px,py=[(1+.15*sm(k),.45,.95),(1+.14*k,.35,.8),(1.16-.16*sm(k),.7,.7),(1+.1*k,.4,.35),(1.02+.12*sm(k),.5,.2+.25*k)][s]
     f,M=view(im,z,px,py)
     if s==1:f=sparks(f,t,pt(M,im,(.435,.655)))
     if s==3:
         xx=np.arange(W)[None,:];x0=pt(M,im,(.30,0))[0];mk=np.repeat((np.clip((x0+90-xx)/90,0,1)*255).astype(np.uint8),H,0);f=rain(f,t,mk,.75)
     if s==4: # a arvore acende
-        e=sm((u-.75)/.25);h=twinkle(f,t) if e>0 else f;f=cv2.addWeighted(scale(f,.17),1-e,glow(h,.5),e,0)
-    elif s!=1:f=twinkle(f,t,s+3)
+        e=sm((u-.75)/.25);h=twinkle(f,t,M,'arvore',im) if e>0 else f;f=cv2.addWeighted(scale(f,.17),1-e,glow(h,.5),e,0)
+    elif s!=1:f=twinkle(f,t,M,N[s],im)
     f=cv2.multiply(f,G,dtype=cv2.CV_8U)
     n=min(int(max(0,u-.1)*CPS),sum(map(len,S[s][0])));
     if (s,n) not in C:C[(s,n)]=typ(s,n)

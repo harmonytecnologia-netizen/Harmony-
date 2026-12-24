@@ -13,12 +13,22 @@ def pt(M,im,p):return (M[0,0]*p[0]*im.shape[1]+M[0,2],M[1,1]*p[1]*im.shape[0]+M[
 def scale(im,a):return cv2.convertScaleAbs(im,alpha=a)
 def glow(im,k):
     q=cv2.resize(im,(W//4,H//4));m=cv2.inRange(cv2.cvtColor(q,cv2.COLOR_BGR2HSV),(8,60,190),(40,255,255));q=cv2.bitwise_and(q,q,mask=m);q=cv2.GaussianBlur(q,(0,0),9);return cv2.add(im,scale(cv2.resize(q,(W,H)),k))
-def twinkle(im,t,seed=1):
-    """luzinhas quentes piscam em grupos"""
-    hsv=cv2.cvtColor(im,cv2.COLOR_BGR2HSV);m=cv2.inRange(hsv,(8,60,190),(38,255,255));g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY);th=cv2.subtract(g,cv2.blur(g,(31,31)));m=cv2.bitwise_and(m,cv2.inRange(th,38,255));m=cv2.GaussianBlur(cv2.dilate(m,np.ones((5,5),np.uint8)),(0,0),3)
-    r=np.random.RandomState(seed);ph=cv2.resize(r.rand(48,27).astype(np.float32),(W,H),interpolation=cv2.INTER_NEAREST)
-    w=(np.sin((t*1.1+ph)*2*np.pi)*.5+.5);k=cv2.multiply(m.astype(np.float32),w.astype(np.float32),scale=1/255)
-    k3=cv2.merge([k,k,k]);d=cv2.multiply(im.astype(np.float32),k3,scale=.55);return cv2.subtract(im,cv2.convertScaleAbs(d))
+_B={}
+def bulbos(n,im):
+    """acha as lampadinhas na foto uma vez so"""
+    if n in _B:return _B[n]
+    hsv=cv2.cvtColor(im,cv2.COLOR_BGR2HSV);g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY);th=cv2.morphologyEx(g,cv2.MORPH_TOPHAT,np.ones((19,19),np.uint8))
+    m=cv2.bitwise_and(cv2.inRange(hsv,(8,30,225),(40,255,255)),cv2.inRange(th,75,255));c,_,st,ce=cv2.connectedComponentsWithStats(m)
+    _B[n]=[tuple(ce[i]) for i in range(1,c) if 5<=st[i,4]<=260 and max(st[i,2],st[i,3])<26];return _B[n]
+_s=np.zeros((91,91,3),np.float32);_yy,_xx=np.mgrid[-45:46,-45:46];_r=np.sqrt(_xx**2+_yy**2)
+_k=np.exp(-(_r/7)**2)*.9+np.exp(-(_r/19)**2)*.35;SP=np.dstack([_k*70,_k*125,_k*170])
+def twinkle(im,t,M,n,src):
+    """so soma brilho em cada lampadinha: nao escurece nem mancha a foto"""
+    o=np.zeros((H+100,W+100,3),np.float32)
+    for i,(x,y) in enumerate(bulbos(n,src)):
+        X=int(M[0,0]*x+M[0,2])+50;Y=int(M[1,1]*y+M[1,2])+50
+        if 45<=X<W+54 and 45<=Y<H+54:o[Y-45:Y+46,X-45:X+46]+=SP*max(0,math.sin((t*.9+(i*.618)%1)*2*math.pi))
+    return cv2.add(im,np.clip(o[50:-50,50:-50],0,255).astype(np.uint8))
 drops=[(random.Random(i).random()*1500-200,random.Random(i+999).random()*H,1500+random.Random(i+5).random()*900,30+random.Random(i+7).random()*60) for i in range(260)]
 def rain(im,t,mask=None,a=.42):
     o=np.zeros_like(im)
