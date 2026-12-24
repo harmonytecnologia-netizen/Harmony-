@@ -430,3 +430,4 @@
 | 2026-12-24 | 19h (≈12h, rodízio) | carrossel 5 | "4 jeitos de sumir com a TV." | — | 17989461579135356 |
 | 2026-12-24 | 19h (≈12h, rodízio) | story do carrossel | story_carrossel.jpg | — | 18081109895465541 |
 | 2026-12-24 | 21h (≈12h, rodízio) | story | story_21h_1.jpg | — | 18118409920870152 |
+| 2026-12-24 | ~14h (Brasília) | Reel PRONTO, NÃO publicado | Papai Noel na casa inteligente (animacoes/reel_natal_noel/reel.mp4 + capa.jpg), Stake Out — Alex Jones / Xander Jones (1º uso); aguardando o ok do João | — | — |
