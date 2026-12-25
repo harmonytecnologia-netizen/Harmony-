@@ -448,3 +448,5 @@
 | 2026-12-25 | 19h (≈12h02, rodízio) | carrossel 5 | "Ganhou TV nova? Antes do furo, 4 detalhes." | — | 18008029293035911 |
 | 2026-12-25 | 19h (≈12h02, rodízio) | story do carrossel | story_carrossel.jpg | — | 17920408998521299 |
 | 2026-12-25 | 21h (≈12h02, rodízio) | story | story_21h_1.jpg | — | 18125426900106100 |
+
+- 2026-12-25 — Reel "O erro escondido na sua parede" (corte_erro_narrado) APROVADO pelo João; postar pelo app em 26/12. Próximos do teste em pautas "uau" (ver README), ordem proposta: 30/12 caixa invisível, 03/01 sensor que percebe respiração, 06/01 sala de cinema secreta.
