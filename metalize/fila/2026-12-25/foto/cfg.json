@@ -1,0 +1,6 @@
+{
+ "ov_1.png": {"layout": "topo", "txt_y": 330, "titulo": "FELIZ NATAL!", "texto": "Obrigado por confiar na Metalize em 2026. Em 2027, seu barracão começa com uma conversa.", "size": 52, "botao": "Manda BARRACÃO no direct", "botao_y": 1580, "baixo": 1250},
+ "ov_2.png": {"layout": "faixa", "txt_y": 1400, "titulo": "CONDUTOR BEM PRESO", "texto": "Abraçadeiras seguram a descida rente à parede. Cano solto balança com o vento e a emenda abre.", "ponto": [0.614, 0.649], "size": 50},
+ "ov_3.png": {"layout": "topo", "txt_y": 330, "titulo": "E EM 2027?", "texto": "Qual serviço você quer tirar do papel no ano que vem?", "size": 58, "lista": ["Barracão", "Calha nova", "Portão", "Cobertura"], "lista_y": 1200, "cta_txt": "Comenta aqui embaixo", "cta_y": 1530},
+ "ov_4.png": {"layout": "faixa", "txt_y": 330, "titulo": "CAIXA D'ÁGUA NO ALTO", "texto": "Quanto mais alta a caixa, mais pressão na torneira. Poste de concreto até 8 m vira base firme.", "ponto": [0.747, 0.706], "size": 52}
+}
