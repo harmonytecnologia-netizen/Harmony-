@@ -1,5 +1,13 @@
 # Automação de conteúdo — MOVE (@move.s.a)
 
+
+## PADRÃO "CASA EM CORTE" NARRADO (João, 25/12/2026 — vale para a série; substitui aqui a proibição de voz de IA)
+O João achou "muito básico" o Reel de 21 s sem fala. Nesta série: 60 a 80 s, VOZ contando uma história, texto persuasivo com chamada pra ação, igual ao @comoeconstruido.
+- Estrutura: gancho com o erro no 1º segundo → morador vive o problema → tenta e falha → desmonta e mostra a causa → jeito certo montando peça por peça → resultado → CTA (salvar + comentar PROJETO). Cena nova a cada 2–4 s, setas amarelas, legenda palavra por palavra.
+- Voz: "ler em voz alta" do ChatGPT do João (captura pelo SourceBuffer, ver corte_erro_narrado). Não copiar voz de pessoas do YouTube.
+- Sons REAIS: aba Sound effects da Biblioteca de áudio do YouTube (martelo, marreta, furadeira, pedra, passos, estática de tweeter). Tocar a prévia dá o link direto, sem abrir janela de download.
+- Base: animacoes/corte_erro_narrado (cena2.py; 2 amostras, ~3 s/quadro na nuvem). Mudar história, enquadramento e música a cada episódio.
+
 ## REGRA DE DIVERSIDADE (João, 24/12/2026 — PERMANENTE, acima das regras de formato)
 O João reclamou: "faz uma coisa e continua fazendo a mesma coisa, não diversifica". Todo Reel novo tem que mudar o PROCESSO, não só o tema: comparar com os 5 últimos do historico.md e ser diferente em pelo menos 4 de 5 itens (formato, personagem, gancho, estrutura, música). Nunca o mesmo formato 2 vezes seguidas ("antes→depois da mesma sala" já saturou: máx. 1 por semana).
 Formatos em rodízio: (1) personagem atravessa a casa (ex.: Papai Noel, 24/12: câmera → fechadura → luz → cinema → boa noite); (2) visão da câmera de segurança com alerta; (3) um dia da casa em 15 s; (4) duas casas lado a lado; (5) obra real com áudio real; (6) a casa narrando em 1ª pessoa por texto; (7) mistério "o que está errado aqui?"; (8) contagem regressiva; (9) antes→depois.
