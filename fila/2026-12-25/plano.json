@@ -57,5 +57,11 @@
    "acao": "create_story",
    "arquivo": "story_21h_1.jpg"
   }
- ]
+ ],
+ "publicado_09h": true,
+ "publicado_15h": true,
+ "publicado_19h": true,
+ "publicado_21h": true,
+ "publicado_12h": false,
+ "obs_publicacao": "Rodízio 25/12: 09h, 15h, 19h, 21h e feed+story do 12h saíram; Reel 12h e story do Reel FALHARAM (erro interno do Instagram, 2x cada). Feed 17963488785020455, story feed 17919358029474046."
 }

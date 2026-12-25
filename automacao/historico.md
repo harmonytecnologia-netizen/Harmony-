@@ -439,3 +439,12 @@
 - 2026-12-25 (fila 28/12, segunda, temporada) — 09h "Foi pra praia? A porta avisa." (SEGURANÇA sensor de abertura na porta de vidro, d28_st09); 12h feed CINEMA "Cinema na beira da piscina." (telão retrátil no beiral, d28_feed) + story; 15h enquete "Praia de manhã ou fim de tarde?" (d28_st15); 19h carrossel 5 SOM "4 cuidados com o som na maresia." (caixa de área externa, conexão em caixa vedada, amplificador dentro, cabo no eletroduto; d28_c1–c5) + story; 21h enquete "Pôr do sol: na areia ou no alto?" (d28_st21). **Sem Reel**: semana 28/12–03/01 tem 30/12 e 03/01 reservados ao teste "casa em corte" (postados pelo João) e vídeo pela API segue com erro interno na MOVE (5 Reels seguidos falharam). Prompts em prompts_chatgpt/2026-12-25_lote.json; script planob/dia_2812_ia.py.
 
 - 2026-12-25 — Teste "casa em corte": o João REPROVOU a versão de 21 s sem fala (corte_erro_gesso; NÃO publicar). Refeito: corte_erro_narrado/reel.mp4, 76,5 s, narração masculina, morador + instalador, sons reais, CTA "comenta PROJETO"; música At All Costs — The Grey Room / Golden Palms. Aguardando aprovação do João para postar pelo app.
+| 2026-12-25 | 09h (≈12h02, rodízio) | story | story_09h_1.jpg | — | 17960053245039366 |
+| 2026-12-25 | 12h (≈12h02, rodízio) | feed | "Casa cheia, porta sem chave." (fechadura digital, Natal) | — | 17963488785020455 |
+| 2026-12-25 | 12h (≈12h02, rodízio) | story do feed | story_feed.jpg | — | 17919358029474046 |
+| 2026-12-25 | 12h (≈12h02, rodízio) | REEL — FALHOU | "Diálogo do filme some na sala?" (reel_12h.mp4) — erro interno do Instagram (2x); João avisado para postar pelo app | Reviver — The Grey Room / Density & Time | — |
+| 2026-12-25 | 12h (≈12h02, rodízio) | story do Reel — FALHOU | reel_12h.mp4 — erro interno do Instagram (2x) | — | — |
+| 2026-12-25 | 15h (≈12h02, rodízio) | story | story_15h_1.jpg | — | 18033093212869981 |
+| 2026-12-25 | 19h (≈12h02, rodízio) | carrossel 5 | "Ganhou TV nova? Antes do furo, 4 detalhes." | — | 18008029293035911 |
+| 2026-12-25 | 19h (≈12h02, rodízio) | story do carrossel | story_carrossel.jpg | — | 17920408998521299 |
+| 2026-12-25 | 21h (≈12h02, rodízio) | story | story_21h_1.jpg | — | 18125426900106100 |
