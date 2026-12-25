@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-28",
+ "obs": "Produção diária 25/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d28_*; prompts_chatgpt/2026-12-25_lote.json; script planob/dia_2812_ia.py). Sem Reel: semana 28/12–03/01 tem 30/12 e 03/01 reservados ao teste 'casa em corte' (postados pelo João) e o vídeo pela API segue com erro interno na MOVE; dia sem Reel não é falha (README).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Cinema na beira da piscina. 🎬\n\nNa temporada a noite é lá fora. Um telão retrátil escondido no beiral desce na hora do filme e some de dia, sem tirar a vista do mar. Projetor protegido, som externo no paisagismo e luz da piscina baixando junto numa cena só.\n\nNa sua casa, o filme seria na sala ou na piscina? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#CinemaEmCasa #HomeTheater #AreaGourmet #CasaDePraia #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "4 cuidados com o som na maresia. 🌊\n\n1. Caixa de área externa: gabinete vedado e grade que não enferruja. Caixa de sala na varanda dura um verão.\n2. Conexão protegida: emendas em caixa de passagem vedada, nada exposto ao sereno.\n3. Amplificador dentro de casa, no rack ventilado, longe do sal.\n4. Cabo de bitola certa dentro de eletroduto até cada caixa.\n\nSalve para conferir na sua casa de praia. Qual desses a sua já tem? Comenta 1, 2, 3 ou 4 👇 E mande a planta no direct.\n\nAmbiente conceito.\n\n#SomAmbiente #Sonorizacao #CasaDePraia #AreaExterna #AltoPadrao #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
