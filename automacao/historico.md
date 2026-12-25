@@ -450,3 +450,5 @@
 | 2026-12-25 | 21h (≈12h02, rodízio) | story | story_21h_1.jpg | — | 18125426900106100 |
 
 - 2026-12-25 — Reel "O erro escondido na sua parede" (corte_erro_narrado) APROVADO pelo João; postar pelo app em 26/12. Próximos do teste em pautas "uau" (ver README), ordem proposta: 30/12 caixa invisível, 03/01 sensor que percebe respiração, 06/01 sala de cinema secreta.
+
+- 2026-12-25 — Reel 1 da série em corte: postagem pelo Instagram web no PC (conta MOVE logada) para na escolha do arquivo: o seletor do Windows só o João consegue usar. Vídeo e capa em Videos/MOVE para postar. Ainda NÃO postado.

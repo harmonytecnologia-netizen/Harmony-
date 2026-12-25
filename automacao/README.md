@@ -7,6 +7,7 @@ O João achou "muito básico" o Reel de 21 s sem fala. Nesta série: 60 a 80 s, 
 - Voz: "ler em voz alta" do ChatGPT do João (captura pelo SourceBuffer, ver corte_erro_narrado). Não copiar voz de pessoas do YouTube.
 - Sons REAIS: aba Sound effects da Biblioteca de áudio do YouTube (martelo, marreta, furadeira, pedra, passos, estática de tweeter). Tocar a prévia dá o link direto, sem abrir janela de download.
 - **APROVADO pelo João em 25/12/2026** (formato, voz e duração). Pediu para melhorar: desenvoltura da voz (mais emoção) e acabamento dos bonecos/objetos (pode usar a Tripo dele). Tema tem que dar "uau, eu não sabia, olha o segredo": tecnologia escondida, revelada em corte. Objetivo: curtidas, crescimento, renda e clientes.
+- João (25/12): o tema pode sair um pouco da MOVE (tecnologia e construção curiosas), desde que gere público, conteúdo e dinheiro. Todo Reel é analisado depois de postado: automacao/analise_reels.md.
 - Banco de pautas "uau" (propostas em 25/12): caixa de som invisível sob o gesso; sensor que percebe respiração (mmWave); vidro que fica fosco (PDLC); sala de cinema secreta; som que some em um ponto da sala; som atrás da tela; cinema que não vaza som; casa que finge ter gente; TV que some no móvel; um dia na casa que se liga sozinha.
 - Base: animacoes/corte_erro_narrado (cena2.py; 2 amostras, ~3 s/quadro na nuvem). Mudar história, enquadramento e música a cada episódio.
 
