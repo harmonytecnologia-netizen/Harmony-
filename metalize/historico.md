@@ -103,3 +103,4 @@ data | hora | ação | pauta | media id
 2026-12-25 | 06h20 | story do feed | cobertura área de lazer → Coberturas | 18481758331191920
 2026-12-25 | 06h20 | obs | Sexta: feed publicado. Destaques não adicionados (pendentes pelo app). | —
 2026-12-25 | 07h35 | destaques | NÃO FEITO: o navegador do app Claude está logado na conta da MOVE (move.s.a), não na Metalize — nada foi mexido na MOVE nem trocada a conta. Pendentes de hoje: Natal barracão 17918796432394650 → Barracões; condutor com abraçadeiras 17959580757348730 → Calhas; pergunta 2027 18119594312133522 e poste de concreto 18461839015130734 → Nossos serviços; story do feed cobertura área de lazer 18481758331191920 → Coberturas. Seguem pendentes os de 16/12 a 24/12. João avisado no celular. | —
+- 2026-12-25 ~12h02 (Brasília) — rodízio diário Windsor: nada pendente na Metalize (09h e feed já publicados pela tarefa das 6h11; 15h/20h vazios). Windsor trocado para MOVE e devolvido à Metalize (confirmado).
