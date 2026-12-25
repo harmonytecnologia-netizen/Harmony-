@@ -102,3 +102,4 @@ data | hora | ação | pauta | media id
 2026-12-25 | 06h20 | feed (foto ChatGPT, rótulo IA) | cobertura metálica que vira área de lazer, vista de baixo | 18131011945900528
 2026-12-25 | 06h20 | story do feed | cobertura área de lazer → Coberturas | 18481758331191920
 2026-12-25 | 06h20 | obs | Sexta: feed publicado. Destaques não adicionados (pendentes pelo app). | —
+2026-12-25 | 07h35 | destaques | NÃO FEITO: o navegador do app Claude está logado na conta da MOVE (move.s.a), não na Metalize — nada foi mexido na MOVE nem trocada a conta. Pendentes de hoje: Natal barracão 17918796432394650 → Barracões; condutor com abraçadeiras 17959580757348730 → Calhas; pergunta 2027 18119594312133522 e poste de concreto 18461839015130734 → Nossos serviços; story do feed cobertura área de lazer 18481758331191920 → Coberturas. Seguem pendentes os de 16/12 a 24/12. João avisado no celular. | —
