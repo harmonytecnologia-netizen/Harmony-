@@ -1,0 +1,47 @@
+{
+ "data": "2026-12-25",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "Natal: barracão pronto com luzinhas + caminhão amarelo, 'Feliz Natal' + botão BARRACÃO (topo + botão)",
+   "destaque": "Barracões",
+   "media_id": "17918796432394650"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: condutor bem preso com abraçadeiras, cano solto balança e abre a emenda (faixa embaixo + ponto na abraçadeira)",
+   "destaque": "Calhas",
+   "media_id": "17959580757348730"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "pergunta: qual serviço tirar do papel em 2027 (barracão/calha/portão/cobertura) (topo + lista + comenta)",
+   "destaque": "Nossos serviços",
+   "media_id": "18119594312133522"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "poste de concreto até 8 m como base de caixa d'água, mais altura = mais pressão (faixa no topo + ponto no poste)",
+   "destaque": "Nossos serviços",
+   "media_id": "18461839015130734"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "post": {
+  "acao": "create_image_post",
+  "arquivo": "composto no navegador (ChatGPT + foto/ov_feed.png)",
+  "pauta": "feed: cobertura metálica que vira área de lazer, vista de baixo no pôr do sol (rótulo IA)",
+  "destaque": "Coberturas",
+  "media_id": "18131011945900528",
+  "story_do_post": "18481758331191920"
+ },
+ "obs": "Sexta (Natal): feed + story do feed. Destaques não adicionados (pendentes pelo app).",
+ "publicado_09h": true,
+ "publicado_20h": true
+}

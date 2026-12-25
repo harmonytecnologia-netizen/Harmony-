@@ -95,3 +95,10 @@ data | hora | ação | pauta | media id
 - 2026-12-24 ~12h20 (Brasília) — rodízio Windsor: Metalize sem pendência (stories 09h já publicados pela tarefa das 6h11; sem feed na véspera de Natal). Windsor trocado Metalize → MOVE → JPC e devolvido à Metalize (confirmado).
 2026-12-24 | ~14h (Brasília) | Reel (chat) | Natal: caminhão amarelo, árvore na solda, estrela no munck, calha na chuva, barracão (formato novo: historinha com luzes piscando, chuva e faísca; Free Advice — Chris von Sneidern; rótulo IA; capa 2026-12-24_natal.jpg) | 17939537349143581 | story do Reel NÃO publicado (barrado pelo modo automático)
 2026-12-24 | ~14h30 (Brasília) | story do Reel | Natal | 18112991351205489
+2026-12-25 | 06h20 | story (foto ChatGPT) | Natal: barracão com luzinhas + caminhão amarelo, Feliz Natal (topo + botão BARRACÃO) → Barracões | 17918796432394650
+2026-12-25 | 06h20 | story (foto ChatGPT) | calha: condutor bem preso com abraçadeiras (faixa embaixo + ponto na abraçadeira) → Calhas | 17959580757348730
+2026-12-25 | 06h20 | story (foto ChatGPT) | pergunta: qual serviço tirar do papel em 2027 (lista + comenta) → Nossos serviços | 18119594312133522
+2026-12-25 | 06h20 | story (foto ChatGPT) | poste de concreto até 8 m como base de caixa d'água (faixa + ponto no poste) → Nossos serviços | 18461839015130734
+2026-12-25 | 06h20 | feed (foto ChatGPT, rótulo IA) | cobertura metálica que vira área de lazer, vista de baixo | 18131011945900528
+2026-12-25 | 06h20 | story do feed | cobertura área de lazer → Coberturas | 18481758331191920
+2026-12-25 | 06h20 | obs | Sexta: feed publicado. Destaques não adicionados (pendentes pelo app). | —
