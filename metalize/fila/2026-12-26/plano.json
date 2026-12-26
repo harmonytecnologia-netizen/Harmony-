@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-26",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão: coluna protegida, pintura ou galvanizado contra a ferrugem perto do chão (texto embaixo + ponto na base da coluna)",
+   "destaque": "Barracões",
+   "media_id": "18133301287871311"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: barracão geminado, a calha do meio recebe a água dos dois telhados e precisa ser maior (faixa no topo + ponto na calha central)",
+   "destaque": "Calhas",
+   "media_id": "18157076941560410"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "pergunta pra quem solda: primeira coisa antes de abrir o arco (limpo a peça/amperagem/eletrodo/vou direto) (topo + lista + comenta)",
+   "destaque": "Dicas",
+   "media_id": "18667291705055462"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "lixeira metálica elevada sob medida na frente de casa (faixa + botão LIXEIRA)",
+   "destaque": "Lixeiras",
+   "media_id": "18480140776137784"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "obs": "Sábado: sem feed. Destaques não adicionados (pendentes pelo app).",
+ "publicado_09h": true,
+ "publicado_20h": true
+}
