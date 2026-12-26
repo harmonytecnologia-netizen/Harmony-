@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-29",
+ "obs": "Produção diária 26/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d29_*; prompts_chatgpt/2026-12-26_lote.json; script planob/dia_2912_ia.py). Sem Reel: vídeo pela API segue com erro interno na MOVE e 30/12 está reservado ao teste 'casa em corte' (postado pelo João no app).",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Acordar com o mar entrando devagar no quarto. 🌅\n\nNa cena \"Bom dia\", a cortina motorizada abre sozinha no horário que você escolher, a luz natural acorda o ambiente aos poucos e nenhum fio aparece: o trilho fica embutido no forro de gesso. Dá pra ajustar pelo app ou por um toque no teclado ao lado da cama.\n\nVocê acordaria com a cortina abrindo em que horário? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CortinaMotorizada #CasaInteligente #AltoPadrao #BalnearioCamboriu #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Vai viajar na virada? Faz estas 4 checagens antes de fechar a porta. 🧳\n\n1. Fechadura digital com senha temporária só para o caseiro, que expira depois.\n2. Câmera com alerta no celular: movimento à noite, você vê ao vivo na hora.\n3. Nobreak no rack: se a luz cair, internet, gravador e câmeras seguem ligados.\n4. Sensor de vazamento embaixo da pia: pingou, o celular avisa antes do estrago.\n\nSalve para conferir antes de sair. Qual dessas a sua casa já tem? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#SegurancaResidencial #FechaduraDigital #CasaInteligente #Reveillon #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
