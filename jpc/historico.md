@@ -372,3 +372,4 @@
 | 2026-12-24 | ~14h (Brasília) | Reel PRONTO, NÃO publicado | Do zero ao PC gamer ep. 1 (reels/do-zero-ep1/reel.mp4 + capa.jpg), Circuit Rush — The Mini Vandals; aguardando o ok do João | — | — |
 | 2026-12-24 | ~14h40 (Brasília) | Reel PUBLICADO (ok do João) | Do zero ao PC gamer ep. 1 | Circuit Rush — The Mini Vandals | 18161159599528278 (story 18121087703117765) |
 | 2026-12-25 | ~12h02 (Brasília) | rodízio diário Windsor | JPC sem fila: não existe jpc/fila (filas antigas arquivadas em fila_arquivo/, proibido republicar — DIVERSIDADE.md 24/12). Nada publicado; Windsor não foi trocado para a JPC. | — | — |
+| 2026-12-26 | ~12h15 (Brasília) | rodízio diário Windsor | JPC sem fila: não existe jpc/fila (filas antigas em fila_arquivo/, proibido republicar). Nada publicado; Windsor não foi trocado para a JPC (MOVE → Metalize direto). | — | — |
