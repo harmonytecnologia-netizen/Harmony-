@@ -105,8 +105,8 @@ data | hora | ação | pauta | media id
 2026-12-25 | 07h35 | destaques | NÃO FEITO: o navegador do app Claude está logado na conta da MOVE (move.s.a), não na Metalize — nada foi mexido na MOVE nem trocada a conta. Pendentes de hoje: Natal barracão 17918796432394650 → Barracões; condutor com abraçadeiras 17959580757348730 → Calhas; pergunta 2027 18119594312133522 e poste de concreto 18461839015130734 → Nossos serviços; story do feed cobertura área de lazer 18481758331191920 → Coberturas. Seguem pendentes os de 16/12 a 24/12. João avisado no celular. | —
 - 2026-12-25 ~12h02 (Brasília) — rodízio diário Windsor: nada pendente na Metalize (09h e feed já publicados pela tarefa das 6h11; 15h/20h vazios). Windsor trocado para MOVE e devolvido à Metalize (confirmado).
 
-2026-12-26 | 06h40 | story (foto ChatGPT) | barracão: coluna protegida, pintura ou galvanizado contra a ferrugem perto do chão (texto embaixo + ponto na base da coluna) → Barracões | 18133301287871311
-2026-12-26 | 06h40 | story (foto ChatGPT) | calha: barracão geminado, a calha do meio recebe a água dos dois telhados e precisa ser maior (faixa no topo + ponto na calha central) → Calhas | 18157076941560410
-2026-12-26 | 06h40 | story (foto ChatGPT) | pergunta pra quem solda: primeira coisa antes de abrir o arco (limpo a peça/amperagem/eletrodo/vou direto) (topo + lista + comenta) → Dicas | 18667291705055462
-2026-12-26 | 06h40 | story (foto ChatGPT) | lixeira metálica elevada sob medida na frente de casa (faixa + botão LIXEIRA) → Lixeiras | 18480140776137784
-2026-12-26 | 06h40 | obs | Sábado: sem feed. Destaques não adicionados (pendentes pelo app). | —
+2026-12-26 | 06h25 | story (foto ChatGPT) | barracão: coluna protegida, pintura ou galvanizado contra a ferrugem perto do chão (texto embaixo + ponto na base da coluna) → Barracões | 18133301287871311
+2026-12-26 | 06h25 | story (foto ChatGPT) | calha: barracão geminado, a calha do meio recebe a água dos dois telhados e precisa ser maior (faixa no topo + ponto na calha central) → Calhas | 18157076941560410
+2026-12-26 | 06h25 | story (foto ChatGPT) | pergunta pra quem solda: primeira coisa antes de abrir o arco (limpo a peça/amperagem/eletrodo/vou direto) (topo + lista + comenta) → Dicas | 18667291705055462
+2026-12-26 | 06h25 | story (foto ChatGPT) | lixeira metálica elevada sob medida na frente de casa (faixa + botão LIXEIRA) → Lixeiras | 18480140776137784
+2026-12-26 | 06h25 | obs | Sábado: sem feed. Destaques não adicionados (pendentes pelo app). | —
