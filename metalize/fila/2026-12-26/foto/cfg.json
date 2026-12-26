@@ -1,0 +1,50 @@
+{
+ "ov_1.png": {
+  "layout": "topo",
+  "txt_y": 1400,
+  "titulo": "COLUNA PROTEGIDA",
+  "texto": "Pintura ou galvanizado protegem o aço da ferrugem, ainda mais perto do chão, onde bate água e barro.",
+  "ponto": [
+   0.52,
+   0.6
+  ],
+  "size": 50
+ },
+ "ov_2.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "BARRACÃO GEMINADO",
+  "texto": "A calha do meio recebe a água dos dois telhados. Por isso ela precisa ser maior que a da beirada.",
+  "ponto": [
+   0.5,
+   0.5
+  ],
+  "size": 52
+ },
+ "ov_3.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "PERGUNTA PRA QUEM SOLDA",
+  "texto": "Qual é a primeira coisa que você faz antes de abrir o arco?",
+  "size": 58,
+  "lista": [
+   "Limpo a peça",
+   "Ajusto a amperagem",
+   "Confiro o eletrodo",
+   "Vou direto"
+  ],
+  "lista_y": 1200,
+  "cta_txt": "Comenta aqui embaixo",
+  "cta_y": 1530
+ },
+ "ov_4.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "LIXEIRA ELEVADA",
+  "texto": "Lixeira metálica sob medida na frente de casa: lixo longe do chão, dos bichos e da enxurrada.",
+  "size": 52,
+  "botao": "Manda LIXEIRA no direct",
+  "botao_y": 1580,
+  "baixo": 1250
+ }
+}
