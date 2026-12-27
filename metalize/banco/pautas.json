@@ -1329,6 +1329,92 @@
    "titulo": "Calha dobrada|sob medida",
    "texto": "Calhas e rufos sob medida para casa e barracão. WhatsApp (66) 99632-0774.",
    "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: chapa galvanizada saindo da dobradeira em formato de calha, oficina metalúrgica, sem rosto"
+  },
+  {
+   "id": "c44",
+   "tipo": "curiosidade",
+   "destaque": "Calhas",
+   "titulo": "Calha tem norma:|NBR 10844",
+   "texto": "A norma de águas pluviais orienta o tamanho da calha e dos condutores pela área do telhado e pela chuva da região.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: calha metálica larga no beiral de um barracão, vista de baixo, condutor descendo na coluna",
+   "fonte": "ArchDaily — Como pré-dimensionar uma calha; USP — Águas Pluviais (NBR 10844)"
+  },
+  {
+   "id": "c45",
+   "tipo": "curiosidade",
+   "destaque": "Calhas",
+   "titulo": "Chuva forte|de verão",
+   "texto": "Em Mato Grosso, as chuvas mais fortes vêm entre dezembro e fevereiro. Calha limpa e com caimento antes do temporal.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: nuvem de temporal chegando sobre barracão metálico, calha e condutor em primeiro plano, primeiras gotas",
+   "fonte": "Climatempo — climatologia de Mato Grosso; Embrapa Agrossilvipastoril — boletins de chuva MT"
+  },
+  {
+   "id": "a45",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "Lente na|tonalidade certa",
+   "texto": "Quanto maior a amperagem, mais escura a lente da máscara. Siga a tabela do fabricante.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close de máscara de solda escurecida apoiada na bancada da oficina, eletrodos ao lado, luz do arco refletindo",
+   "fonte": "3M Speedglas — ficha técnica (tonalidade x corrente); Fronius — pôster de treinamento MMA"
+  },
+  {
+   "id": "a46",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "titulo": "A corrente certa|está na caixa",
+   "texto": "Cada diâmetro de eletrodo tem uma faixa de corrente na embalagem. Comece no meio da faixa e ajuste pelo cordão.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: close de mão com luva regulando o botão de amperagem de uma máquina de solda, caixa de eletrodos ao lado",
+   "fonte": "Embalagens/fichas de eletrodo E6013 (ESAB, Magma): faixa de corrente por diâmetro"
+  },
+  {
+   "id": "d44",
+   "tipo": "detalhe",
+   "destaque": "Portões",
+   "titulo": "Controle falhando|de longe?",
+   "texto": "Bateria fraca encurta o alcance do controle. Antes de mexer no motor, troque a bateria.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: mão segurando controle remoto de portão aberto mostrando a bateria, portão metálico de correr ao fundo",
+   "fonte": "Garen — manual do controle TX Pro"
+  },
+  {
+   "id": "d45",
+   "tipo": "detalhe",
+   "destaque": "Nossos serviços",
+   "titulo": "Patola aberta|antes de içar",
+   "texto": "O munck só ergue carga com as patolas abertas e apoiadas em chão firme.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: caminhão amarelo antigo da Metalize (munck vermelho, faixa METALIZE) com patolas abertas apoiadas em calços de madeira, close da patola",
+   "fonte": "Check-list pré-içamento (Rumolog); IPAF — orientação sobre condições do solo"
+  },
+  {
+   "id": "p30",
+   "tipo": "pergunta",
+   "destaque": "Barracões",
+   "titulo": "Qual a maior máquina|que vai entrar?",
+   "texto": "Colheitadeira / Trator / Caminhão / Ainda não sei — comenta aqui embaixo.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: portão grande aberto de barracão metálico vazio em fazenda, visto de dentro para fora"
+  },
+  {
+   "id": "p31",
+   "tipo": "pergunta",
+   "destaque": "Calhas",
+   "titulo": "A chuva já|testou sua calha?",
+   "texto": "Transbordou / Pingou na emenda / Tudo certo — comenta aqui embaixo.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: calha de casa recebendo chuva forte, água escorrendo pelo condutor, céu carregado"
+  },
+  {
+   "id": "t28",
+   "tipo": "cta",
+   "destaque": "Portões",
+   "titulo": "Portão parado|não espera",
+   "texto": "Manutenção de portão e configuração de controle. Chama no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: portão metálico de correr em frente de casa, close do motor e da cremalheira"
+  },
+  {
+   "id": "t29",
+   "tipo": "cta",
+   "destaque": "Coberturas",
+   "titulo": "Telha isotérmica|para o calor de MT",
+   "texto": "Telha sanduíche no barracão ou em casa. Manda TELHA no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado, fim de tarde), sem rosto: pilha de telhas sanduíche com o miolo de espuma aparecendo no corte, barracão em montagem ao fundo"
   }
  ],
  "carrosseis": [
@@ -1929,6 +2015,102 @@
    ],
    "final": "Telha isotérmica na Metalize. Manda TELHA no direct.",
    "fonte": "Catálogo Eternit (5%); manual Kingspan Isoeste Isotelha (corte, vedação, limpeza)"
+  },
+  {
+   "id": "r14",
+   "tema": "Rufo sem pingadeira x com pingadeira",
+   "formato": "erro x certo (mesma parede, duas versões)",
+   "etapas": [
+    [
+     "Erro",
+     "Sem pingadeira, a água escorre pela parede."
+    ],
+    [
+     "Resultado",
+     "Mancha, mofo e pintura descascando."
+    ],
+    [
+     "Certo",
+     "A pingadeira afasta a gota da parede."
+    ],
+    [
+     "Depois",
+     "Parede limpa, chuva após chuva."
+    ]
+   ],
+   "final": "Calhas e rufos sob medida. WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r15",
+   "tema": "Quiz: qual peça falta nesse barracão?",
+   "formato": "quiz 'qual peça falta?' (responde antes do final)",
+   "etapas": [
+    [
+     "Olha bem",
+     "Coluna, tesoura, terça... falta uma."
+    ],
+    [
+     "Dica",
+     "Ela trabalha quando o vento bate."
+    ],
+    [
+     "Resposta",
+     "O contraventamento em X."
+    ],
+    [
+     "Por quê",
+     "Trava a estrutura contra o vento."
+    ]
+   ],
+   "final": "Barracões sob medida. Manda BARRACÃO no direct."
+  },
+  {
+   "id": "r16",
+   "tema": "Temporal de verão testando o barracão",
+   "formato": "clima do dia (chuva forte, gotas e raio com vivo.py)",
+   "etapas": [
+    [
+     "Chegou a chuva",
+     "Nuvem carregada sobre o barracão."
+    ],
+    [
+     "Telhado",
+     "Caimento leva a água para a calha."
+    ],
+    [
+     "Calha",
+     "Recebe tudo sem transbordar."
+    ],
+    [
+     "Condutor",
+     "Água sai longe da base da coluna."
+    ]
+   ],
+   "final": "Barracões e calhas sob medida. WhatsApp (66) 99632-0774."
+  },
+  {
+   "id": "r17",
+   "tema": "Portão de correr: da solda ao portão pronto",
+   "formato": "tela dividida (oficina soldando | portão instalado)",
+   "etapas": [
+    [
+     "Quadro",
+     "Esquadro conferido antes do cordão final."
+    ],
+    [
+     "Reforço",
+     "Diagonal que não deixa o portão arriar."
+    ],
+    [
+     "Roldanas",
+     "Elas carregam o peso no trilho."
+    ],
+    [
+     "Pronto",
+     "Portão correndo leve na frente da casa."
+    ]
+   ],
+   "final": "Portões sob medida e manutenção. Chama no direct."
   }
  ],
  "_ajuda_reels": "reels: pautas de Reel no modelo aprovado do barracão em etapas (fotos ultrarrealistas do ChatGPT, ponto amarelo, texto digitado). NADA 3D (João 15/12/2026). Campo 'foto' nos stories novos = descrição para gerar a foto no ChatGPT."
