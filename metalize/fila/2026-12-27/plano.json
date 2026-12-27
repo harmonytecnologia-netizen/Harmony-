@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-27",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão: pergunta qual a maior máquina que vai entrar (colheitadeira/trator/caminhão/ainda não sei) (topo + lista + comenta)",
+   "destaque": "Barracões",
+   "media_id": "18115035544900735"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2b.png)",
+   "pauta": "calha: chuva forte de verão, dezembro a fevereiro é o auge das chuvas em MT, calha limpa e com caimento (faixa + ponto na calha)",
+   "destaque": "Calhas",
+   "media_id": "18093134357302080"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "dica de solda: quanto maior a amperagem, mais escura a lente da máscara, siga a tabela do fabricante (texto embaixo + ponto na lente)",
+   "destaque": "Dicas",
+   "media_id": "18103999841222621"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "aluguel de munck: patolas abertas e apoiadas em chão firme antes de içar, caminhão amarelo (faixa + botão MUNCK)",
+   "destaque": "Nossos serviços",
+   "media_id": "17946669249401651"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "obs": "Domingo: sem feed. Destaques não adicionados (pendentes pelo app).",
+ "publicado_09h": true,
+ "publicado_20h": true
+}
