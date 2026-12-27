@@ -1,0 +1,50 @@
+{
+ "ov_1.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "PERGUNTA PRA QUEM VAI CONSTRUIR",
+  "texto": "Qual a maior máquina que vai entrar no seu barracão?",
+  "size": 58,
+  "lista": [
+   "Colheitadeira",
+   "Trator",
+   "Caminhão",
+   "Ainda não sei"
+  ],
+  "lista_y": 1200,
+  "cta_txt": "Comenta aqui embaixo",
+  "cta_y": 1530
+ },
+ "ov_2.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "CHUVA FORTE DE VERÃO",
+  "texto": "Em Mato Grosso, dezembro a fevereiro é o auge das chuvas. Calha limpa e com caimento antes do temporal.",
+  "ponto": [
+   0.43,
+   0.42
+  ],
+  "size": 52
+ },
+ "ov_3.png": {
+  "layout": "topo",
+  "txt_y": 1400,
+  "titulo": "DICA PRA QUEM SOLDA",
+  "texto": "Quanto maior a amperagem, mais escura a lente da máscara. Siga a tabela do fabricante.",
+  "ponto": [
+   0.565,
+   0.62
+  ],
+  "size": 50
+ },
+ "ov_4.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "ALUGUEL DE MUNCK",
+  "texto": "Antes de içar, patolas abertas e apoiadas em chão firme. Içamento seguro do começo ao fim.",
+  "size": 52,
+  "botao": "Manda MUNCK no direct",
+  "botao_y": 1630,
+  "baixo": 1520
+ }
+}
