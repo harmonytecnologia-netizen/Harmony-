@@ -3,4 +3,5 @@ Depois de cada postagem: medir, ligar a queda ao segundo do roteiro, dizer o que
 
 | Reel | Postado em | Views | % não seguidores | Curtidas | Coment. (PROJETO) | Envios | Salvos | Seguidores + | Tempo médio | Queda no segundo | Acertou | Errou | Muda no próximo |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 O erro escondido na sua parede | — | | | | | | | | | | | | |
+| 1 O erro escondido na sua parede | 25/12 16h51 | 1.240 (em ~1 dia) | | 25 | | | | | | | | | |
+| 2 Cadê a caixa de som? (caixa invisível) | — | | | | | | | | | | | | |
