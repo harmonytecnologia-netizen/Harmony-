@@ -471,3 +471,8 @@
 
 - 2026-12-27 07h40 (Brasília) — PRODUÇÃO DIÁRIA (PC ligado). Pedido do João de 18/11 (trocar trilhas "MOVE Original" e efeitos básicos): já cumprido em 19/11 e regra permanente no README; não há Reel pendente na fila (27–30/12) — nada a trocar. Fila 27, 28 e 29/12 já completa; produzido 30/12.
 - 2026-12-27 (fila 30/12, quarta, véspera da virada) — 09h "Amanhã é festa. O som já foi testado?" (SOM área gourmet com caixas de embutir no forro, d30_st09, metade de baixo escurecida para leitura); 12h feed AUTOMAÇÃO "Meia-noite: a piscina acende." (cena Virada: piscina, deck e jardim, d30_feed) + story; 15h enquete "Meia-noite: fogos ou playlist?" (d30_st15); 19h carrossel 5 CINEMA "Dia de cinema. 4 ajustes antes do play." (blackout motorizado, tela na altura dos olhos, subwoofer fora do canto, luz de degrau; d30_c1–c5) + story; 21h enquete "1ª música de 2027: animada ou calma?" (d30_st21). **Sem Reel**: 30/12 reservado ao teste "casa em corte" (app do João) e vídeo pela API segue com erro interno na MOVE. Prompts em prompts_chatgpt/2026-12-27_lote.json; script planob/dia_3012_ia.py.
+| 2026-12-27 | ~12h10 (rodízio) | story 09h | story_09h_1 | — | 18087307865341907 |
+| 2026-12-27 | ~12h10 (rodízio) | feed + story | 'Viajou na virada? A casa continua acesa' (simulação de presença) | — | 18129873550901193 (story 18205928158381187) |
+| 2026-12-27 | ~12h10 (rodízio) | story 15h | story_15h_1 | — | 17965934655266837 |
+| 2026-12-27 | ~12h10 (rodízio) | carrossel + story | '3 rotinas que a casa faz sozinha em 2027' | — | 18124456549783077 (story 18135122899879026) |
+| 2026-12-27 | ~12h10 (rodízio) | story 21h | story_21h_1 | — | 18122034710613878 |

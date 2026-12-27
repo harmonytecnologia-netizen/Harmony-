@@ -4,24 +4,28 @@
  "09h": [
   {
    "acao": "create_story",
-   "arquivo": "story_09h_1.jpg"
+   "arquivo": "story_09h_1.jpg",
+   "media_id": "18087307865341907"
   }
  ],
  "12h": [
   {
    "acao": "create_image_post",
    "arquivo": "feed.jpg",
-   "legenda": "Viajou na virada? A casa continua acesa. 🌙\n\nCasa toda apagada por dias é o sinal que ninguém deveria dar. Com a simulação de presença, a automação acende o abajur da sala, a sanca e a luz do jardim em horários que mudam a cada noite, e a cortina abre e fecha como se alguém estivesse em casa. Tudo acompanhado pelo celular, de onde você estiver.\n\nVocê viaja no Réveillon ou fica em casa? Comenta 👇 Salve para programar antes de sair e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Seguranca #AutomacaoResidencial #CasaInteligente #AltoPadrao #BalnearioCamboriu #Itapema #MOVE"
+   "legenda": "Viajou na virada? A casa continua acesa. 🌙\n\nCasa toda apagada por dias é o sinal que ninguém deveria dar. Com a simulação de presença, a automação acende o abajur da sala, a sanca e a luz do jardim em horários que mudam a cada noite, e a cortina abre e fecha como se alguém estivesse em casa. Tudo acompanhado pelo celular, de onde você estiver.\n\nVocê viaja no Réveillon ou fica em casa? Comenta 👇 Salve para programar antes de sair e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Seguranca #AutomacaoResidencial #CasaInteligente #AltoPadrao #BalnearioCamboriu #Itapema #MOVE",
+   "media_id": "18129873550901193"
   },
   {
    "acao": "create_story",
-   "arquivo": "story_feed.jpg"
+   "arquivo": "story_feed.jpg",
+   "media_id": "18205928158381187"
   }
  ],
  "15h": [
   {
    "acao": "create_story",
-   "arquivo": "story_15h_1.jpg"
+   "arquivo": "story_15h_1.jpg",
+   "media_id": "17965934655266837"
   }
  ],
  "19h": [
@@ -34,17 +38,25 @@
     "carrossel_4.jpg",
     "carrossel_5.jpg"
    ],
-   "legenda": "3 rotinas que a casa faz sozinha em 2027. ✨\n\n1. Irrigação no horário: o jardim é regado às 5h e a rega pula os dias de chuva.\n2. Ar no ponto: o quarto já está fresco quando você chega, pela cena de chegada ou pelo app.\n3. Persiana com o sol: a tela solar desce quando o sol bate e protege móveis, piso e TV.\n\nProgramou uma vez, funciona o ano inteiro. Salve para o projeto de 2027. Qual delas você quer primeiro? Comenta 1, 2 ou 3 👇\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #SmartHome #AltoPadrao #LitoralSC #Itapema #MOVE"
+   "legenda": "3 rotinas que a casa faz sozinha em 2027. ✨\n\n1. Irrigação no horário: o jardim é regado às 5h e a rega pula os dias de chuva.\n2. Ar no ponto: o quarto já está fresco quando você chega, pela cena de chegada ou pelo app.\n3. Persiana com o sol: a tela solar desce quando o sol bate e protege móveis, piso e TV.\n\nProgramou uma vez, funciona o ano inteiro. Salve para o projeto de 2027. Qual delas você quer primeiro? Comenta 1, 2 ou 3 👇\n\nAmbiente conceito.\n\n#AutomacaoResidencial #CasaInteligente #SmartHome #AltoPadrao #LitoralSC #Itapema #MOVE",
+   "media_id": "18124456549783077"
   },
   {
    "acao": "create_story",
-   "arquivo": "story_carrossel.jpg"
+   "arquivo": "story_carrossel.jpg",
+   "media_id": "18135122899879026"
   }
  ],
  "21h": [
   {
    "acao": "create_story",
-   "arquivo": "story_21h_1.jpg"
+   "arquivo": "story_21h_1.jpg",
+   "media_id": "18122034710613878"
   }
- ]
+ ],
+ "publicado_09h": true,
+ "publicado_12h": true,
+ "publicado_15h": true,
+ "publicado_19h": true,
+ "publicado_21h": true
 }
