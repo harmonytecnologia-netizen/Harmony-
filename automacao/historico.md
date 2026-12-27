@@ -476,3 +476,5 @@
 | 2026-12-27 | ~12h10 (rodízio) | story 15h | story_15h_1 | — | 17965934655266837 |
 | 2026-12-27 | ~12h10 (rodízio) | carrossel + story | '3 rotinas que a casa faz sozinha em 2027' | — | 18124456549783077 (story 18135122899879026) |
 | 2026-12-27 | ~12h10 (rodízio) | story 21h | story_21h_1 | — | 18122034710613878 |
+
+- 2026-12-27 ~18h15 (Manaus) — ANÁLISE do Reel 1 da série em corte: 1.245 views (98,3% não seguidores), 25 curtidas, 2 salvos, 0 comentários, 0 envios, 0 seguidores novos. Detalhes em analise_reels.md. Reel 2 (caixa invisível) ainda NÃO está no perfil: aguarda postagem do João pelo app. Para o Reel 3: um pedido só, no meio e no fim; momento para enviar; motivo para seguir. Conta do Windsor usada para leitura e devolvida à Metalize.
