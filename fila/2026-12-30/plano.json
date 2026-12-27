@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-30",
+ "obs": "Produção diária 27/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d30_*; prompts_chatgpt/2026-12-27_lote.json; script planob/dia_3012_ia.py). Sem Reel: 30/12 reservado ao teste 'casa em corte' (postado pelo João no app) e vídeo pela API segue com erro interno na MOVE.",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Meia-noite chegou e a casa inteira entra no clima com você. ✨\n\nNa cena \"Virada\", a luz da piscina, os perfis de LED do deck e o jardim acendem juntos, no horário marcado ou num toque no celular. Sem procurar interruptor no escuro, sem ninguém sair da festa para ligar luz: a automação cuida do momento e você cuida dos brindes.\n\nQual luz você ligaria primeiro na virada: piscina ou jardim? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#AutomacaoResidencial #IluminacaoDePiscina #CasaInteligente #Reveillon #AltoPadrao #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Dia 1º de janeiro é dia de sofá e filme. Antes do play, 4 ajustes que mudam a sessão. 🎬\n\n1. Blackout de verdade: cortina motorizada que fecha junto com a cena \"Cinema\".\n2. Tela na altura dos olhos de quem está sentado: nada de pescoço dolorido.\n3. Subwoofer fora do canto: no canto o grave embola; teste posições até ficar firme.\n4. Luz de degrau em LED baixo: dá pra levantar sem acender a sala inteira.\n\nSalve para conferir no feriado. Qual desses a sua sala já tem? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#HomeTheater #SalaDeCinema #Subwoofer #CasaInteligente #AltoPadrao #LitoralSC #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
