@@ -19,12 +19,12 @@
   "layout": "faixa",
   "txt_y": 330,
   "titulo": "CHUVA FORTE DE VERÃO",
-  "texto": "Em Mato Grosso, dezembro a fevereiro é o auge das chuvas. Calha limpa e com caimento antes do temporal.",
+  "texto": "Dezembro a fevereiro é o auge das chuvas em MT. Calha limpa e com caimento antes do temporal.",
   "ponto": [
-   0.43,
-   0.42
+   0.36,
+   0.5
   ],
-  "size": 52
+  "size": 46
  },
  "ov_3.png": {
   "layout": "topo",
