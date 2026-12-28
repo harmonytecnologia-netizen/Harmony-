@@ -478,3 +478,5 @@
 | 2026-12-27 | ~12h10 (rodízio) | story 21h | story_21h_1 | — | 18122034710613878 |
 
 - 2026-12-27 ~18h15 (Manaus) — ANÁLISE do Reel 1 da série em corte: 1.245 views (98,3% não seguidores), 25 curtidas, 2 salvos, 0 comentários, 0 envios, 0 seguidores novos. Detalhes em analise_reels.md. Reel 2 (caixa invisível) ainda NÃO está no perfil: aguarda postagem do João pelo app. Para o Reel 3: um pedido só, no meio e no fim; momento para enviar; motivo para seguir. Conta do Windsor usada para leitura e devolvida à Metalize.
+
+- 2026-12-27 ~20h30 (Manaus) — João aprovou o Reel 2 (caixa invisível) e pediu bonecos da Tripo no próximo (regra no README). Reel 2 ainda NÃO está no perfil.
