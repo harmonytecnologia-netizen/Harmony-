@@ -119,3 +119,9 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 - João disse que conversou com as páginas e que elas liberam o uso, sem crédito, desde que a Metalize NÃO diga que o vídeo/obra é dela.
 - @j.m_funilariaa (JM Funilaria — Calheiro, 103 mil seguidores). NÃO usar trechos com rosto de frente. Estilo que o João gostou: voz/narração do próprio vídeo, meme com caixa branca de texto ("Eu às 6:59 da manhã no primeiro serviço do dia:"), frase de efeito na legenda, áudio em alta. Mais vistos (15/12): Dgn9coph_bm 98 mil (animação manta asfáltica x rufo), C2M8oCOAJI5 77 mil, Df-eMIYTtkW 66 mil (mãos fazendo rufo), DgDvncsB4Ll 37 mil (meme 6:59).
 - Texto da Metalize fala do SERVIÇO ("calha precisa de caimento"), nunca "nossa obra".
+
+
+## REEL 3D DE CINEMA COM BONECOS DA TRIPO — pedido do João no chat (28/12/2026)
+- O João pediu um Reel da Metalize "desse estilo" (o da MOVE em corte, com bonecos da Tripo). É uma EXCEÇÃO à regra "NADA 3D", que continua valendo para stories, feed e para todas as tarefas automáticas. AGUARDANDO o João ver o primeiro (animacoes/vento_telhado) antes de virar formato fixo. Nenhuma tarefa automática deve produzir ou publicar esse formato.
+- Base: animacoes/vento_telhado (cena.py, tempo.py, som.py, legenda.py, final.py) e animacoes/bonecos (fazendeiro.glb, metalurgico.glb, boneco.py com as poses).
+- Qualidade: textura procedural, desfoque de fundo, macros das peças, clima (temporal x dia), sons reais. Um pedido só, encenado no fim (comentário BARRACÃO sendo digitado).

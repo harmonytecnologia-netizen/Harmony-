@@ -1,0 +1,5 @@
+G/
+*.log
+a2.wav
+__pycache__/
+extra.txt
