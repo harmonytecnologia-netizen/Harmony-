@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-31",
+ "obs": "Produção diária 28/12 (PC ligado). Imagens ultrarrealistas do ChatGPT (planob/img_ia d31_*; prompts_chatgpt/2026-12-28_lote.json; script planob/dia_3112_ia.py). Sem Reel: vídeo pela API segue com erro interno na MOVE; Reels da série em corte são postados pelo João no app.",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Hoje a campainha não para de tocar. E você não precisa sair da festa para atender. 🥂\n\nCom o videoporteiro no celular, você vê quem chegou, fala com a pessoa e abre o portão pelo app, de onde estiver: na varanda, na piscina ou até fora de casa. Visita entra, portão fecha sozinho, e a noite segue sem ninguém correndo até a entrada.\n\nNa sua casa, quem abre o portão na virada: você ou o celular? Comenta 👇 Salve para o seu projeto e mande a planta pelo direct.\n\nAmbiente conceito.\n\n#Videoporteiro #PortaoAutomatico #SegurancaResidencial #CasaInteligente #Reveillon #BalnearioCamboriu #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Réveillon em casa, festa em três ambientes. O som certo faz cada um ter o seu clima. 🎶\n\n1. Uma zona por ambiente: living, varanda e piscina com volume próprio, ninguém precisa gritar.\n2. Caixa externa de verdade no jardim: feita para sol, chuva e maresia, escondida entre as plantas.\n3. Controle na mão: teclado na parede ou app, cada ambiente com a sua música.\n4. Zona do silêncio: quarto fora da festa e porta maciça, a criança dorme e a festa segue.\n\nSalve para conferir no seu projeto. Qual dessas a sua casa já tem? Comenta 1, 2, 3 ou 4 👇\n\nAmbiente conceito.\n\n#SomAmbiente #Multiroom #Sonorizacao #CasaInteligente #AltoPadrao #Itapema #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
