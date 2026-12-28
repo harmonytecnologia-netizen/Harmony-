@@ -125,3 +125,4 @@ data | hora | ação | pauta | media id
 2026-12-28 | 06h25 | feed (foto ChatGPT, rótulo IA) | tempo de colheita: barracão pronto com colheitadeira cinza guardada na sombra | 18137018836766748
 2026-12-28 | 06h25 | story do feed | tempo de colheita → Barracões | 18202950685396956
 2026-12-28 | 06h25 | obs | Segunda: feed publicado. Destaques não adicionados (pendentes pelo app). | —
+2026-12-28 | chat | regra nova do João | GRADE DE DIVERSIDADE no README, calha americana como modelo certo, 28 stories + 3 feeds novos e calendario.json de 29/12 a 04/01 | —

@@ -3,6 +3,22 @@
 # ⛔ REGRA MÁXIMA (João, 15/12/2026): NADA 3D NA METALIZE
 NUNCA publicar story, feed, carrossel ou Reel com fundo 3D/render (fundos/3d_*.jpg, animacoes/fundos3d.py, Blender) nem gerado pelo `scripts/produzir.py`. Só fotos ULTRARREALISTAS do ChatGPT do João (ou fotos reais) no padrão aprovado de 12/12. Se não der para gerar as fotos (PC desligado, ChatGPT fora), NÃO publique nada da fila antiga: deixe sem post e avise o João no celular. Em 15/12 a automação caiu na fila 3D e o João mandou apagar.
 
+# GRADE DE DIVERSIDADE (João, 28/12/2026 — PERMANENTE; VENCE qualquer regra antiga daqui ou do prompt da tarefa que peça barracão, calha ou solda todo dia)
+O João reclamou: "só fica em barracão, eletrodo, solda". O cliente enjoa.
+- Use primeiro `banco/calendario.json` (ids do dia -> `banco/pautas.json`). Não refaça a pauta se o dia já está lá.
+- 4 stories por dia = 4 categorias DIFERENTES. Categorias: telha isotérmica (venda), postes, barracão, calha/rufo, portão, cobertura, escada/corrimão, viga, munck, caixa d'água, lixeira, novidade de MT, aprendiz.
+- Limites: barracão no máximo 1 por dia e 4 por semana; calha/rufo no máximo 4 por semana; SOLDA/ELETRODO/EPI no máximo 1 por SEMANA; telha isotérmica 3 a 5 por semana; postes 2 a 3 por semana.
+- Feed: 3 por semana, 3 categorias diferentes, nunca a mesma do feed anterior.
+- NOVIDADES: a tarefa de pautas pesquisa (WebSearch) o que se usa e se vende em Mato Grosso (Sinop, Sorriso, Lucas, Cuiabá/Várzea Grande) e põe pelo menos 2 pautas novas por semana, com a fonte no campo "fonte". Só fato conferido; nunca citar concorrente; nunca dizer que a Metalize faz algo fora da lista de serviços confirmados.
+
+## CALHA CERTA = CALHA AMERICANA (João, 28/12/2026: é a mais usada em MT; o modelo que vinha saindo estava errado)
+Em toda foto de calha de beiral, peça ao ChatGPT exatamente: CALHA AMERICANA galvanizada (fundo reto, costas retas em pé, frente lisa que sobe inclinada para fora em UMA dobra só e termina em aba curta vertical com a borda virada; SEM degraus, SEM curva, SEM meia-cana).
+Referência de perfil: https://www.aecweb.com.br/produto/calhas-colonial-escadinha-e-americana/57941 (desenho "americana"). Colonial tem um degrau antes da inclinação; escadinha tem degraus: NÃO usar. Confira o perfil no screenshot; errado = gere de novo. Calha central de barracão geminado é outra peça (calha larga em U).
+
+## POSTES: cuidado com o que afirmar
+- Pode: postes de concreto até 8 m, para coluna de barracão, base de caixa d'água e apoio de cobertura.
+- Poste para PADRÃO DE ENERGIA: a norma ETU-180.1 da Energisa trata de concreto duplo T, com gravação de comprimento, carga, fabricante e data, e exige fornecedor homologado e selo ABNT PE-425. Até o Ricardo confirmar que os dele têm isso, só conteúdo informativo ("confira o que a Energisa aceita"); NUNCA "vendemos poste para padrão" nem "aprovado pela Energisa".
+
 # REGRA DE DIVERSIDADE (João, 24/12/2026 — PERMANENTE; continua valendo NADA 3D)
 Nunca repetir o mesmo processo. Reel novo diferente dos 5 últimos em formato, gancho, estrutura e música; nunca o mesmo formato 2 vezes seguidas (o modelo "barracão em etapas" passa a ser UM dos formatos, não o único). Rodízio: (1) historinha com o caminhão amarelo (ex.: Natal 24/12); (2) etapas com ponto e texto digitado; (3) erro x certo; (4) tela dividida serviço/solda; (5) clima do dia (chuva, sol, colheita) testando a peça; (6) quiz "qual peça falta?"; (7) obra real. Sempre olhar a DATA (Natal até 25/12, virada, chuva de janeiro, colheita). Fotos com vida (chuva, faísca, luz piscando): `reels/natal_fontes/vivo.py`.
 
@@ -86,13 +102,13 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 - Temas na fila: calha em etapas (medir, dobrar, caimento, condutor), barracão para gado/maquinário, portão que arria (diagonal), telha isotérmica x comum, poste de concreto como coluna, munck içando tesoura, solda com eletrodo (3 dicas), cobertura de posto, torre de caixa d'água, escada.
 
 ## STORIES DO DIA — padrão do João (12/12/2026)
-- Grade diversificada TODO DIA, girando os temas: **barracões** e **calhas** (os principais, todo dia pelo menos 1 de cada), solda com eletrodo, dobra de calha (dobradeira), e os outros serviços (portões, coberturas, escadas, corrimãos, pilares, vigas, lixeiras, cobertura de posto, torre de caixa d'água, bebedouro).
+- Grade diversificada TODO DIA, girando os temas: **barracões**, **calhas**, telha isotérmica, postes (limites na GRADE DE DIVERSIDADE), solda (máx. 1 por semana), dobra de calha (dobradeira), e os outros serviços (portões, coberturas, escadas, corrimãos, pilares, vigas, lixeiras, cobertura de posto, torre de caixa d'água, bebedouro).
 - Fotos NOVAS e ultrarrealistas do ChatGPT do João para cada story (nunca reaproveitar a imagem do Reel/vídeo), cenário de Mato Grosso, sem rosto. Script: metalize/scripts/stories_dia.py (config JSON: img, titulo, texto, ponto, txt_y, lista, botao). Logo oficial da Metalize sempre no topo. Sem "imagem ilustrativa" na arte.
 - Formato: título amarelo, texto branco com sombra (sem caixa), ponto amarelo na peça quando for dica, botão "Manda BARRACÃO no direct" + WhatsApp nos de venda; pergunta = lista simples + "Comenta aqui embaixo".
 - Cada item do plano.json leva "destaque": Barracões / Calhas / Dicas (solda e aprendiz) / Portões / Coberturas / Escadas / Vigas / Lixeiras / Nossos serviços. Depois de publicado, adicionar o story ao destaque certo pelo Instagram no navegador do PC (perfil > destaque > ... > Editar > Avançar > aba Stories > marcar > Avançar > Concluir). Se o destaque não existir (ex.: Dicas), criar com capa no padrão amarelo.
 
 - VARIEDADE (João 12/12/2026): não deixar saturado do mesmo jeito. Girar os layouts do stories_dia.py ("layout": topo | faixa | centro, txt_y alto ou baixo, com/sem ponto, com/sem botão, pergunta com lista) e nunca repetir o mesmo layout em 2 stories seguidos nem o mesmo tema/foto na semana. Variar ângulos das fotos (close de mão/peça, obra aberta, oficina, fachada pronta, caminhão/munck, dentro do barracão, de cima).
-- Temas extras na rotação: manutenção de portão (motor, roldana, trilho), controle de portão (cadastrar/configurar), postes de concreto até 8 m, aluguel de munck (caminhão amarelo), telha isotérmica (conforto térmico no calor de MT). Barracões e calhas continuam todo dia.
+- Temas extras na rotação: manutenção de portão (motor, roldana, trilho), controle de portão (cadastrar/configurar), postes de concreto até 8 m, aluguel de munck (caminhão amarelo), telha isotérmica (conforto térmico no calor de MT). (Limites na GRADE DE DIVERSIDADE.)
 
 - HORÁRIO DOS STORIES (João 12/12/2026): **4 stories por dia, todos às 07h** (chave "09h" do plano.json com 4 itens; chaves "15h" e "20h" sem stories próprios — a 20h só publica o post do dia seg/qua/sex e o story dele).
 - FOTO TEM QUE MOSTRAR EXATAMENTE O ASSUNTO (João 12/12/2026): telha isotérmica = telha sanduíche (duas chapas com miolo de espuma/EPS/PU aparecendo no corte); poste = poste de concreto servindo de coluna de barracão ou de base de caixa d'água; etc. NUNCA reaproveitar foto de outro post/story/Reel para outro assunto. Uma foto nova e específica por story.
