@@ -1,0 +1,47 @@
+{
+ "data": "2026-12-28",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_1.png)",
+   "pauta": "barracão com luz natural: telha translúcida intercalada no telhado, menos lâmpada acesa de dia (topo + ponto na telha translúcida)",
+   "destaque": "Barracões",
+   "media_id": "17975018609966151"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_2.png)",
+   "pauta": "calha: tela no bocal segura folha e galho, cano entupido faz a calha transbordar (faixa embaixo + ponto na tela do bocal)",
+   "destaque": "Calhas",
+   "media_id": "17918919231575019"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_3.png)",
+   "pauta": "dica de solda: chuva e eletrodo não combinam, eletrodo úmido dá poros, caixa fechada e em lugar seco (topo + ponto nos eletrodos)",
+   "destaque": "Dicas",
+   "media_id": "18424676116087160"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "composto no navegador (ChatGPT + foto/ov_4.png)",
+   "pauta": "pergunta: qual cobertura na garagem (telha metálica/telha sanduíche/ainda pesquisando) (faixa + lista + comenta)",
+   "destaque": "Coberturas",
+   "media_id": "18119361290272386"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "publicado_09h": true,
+ "post": {
+  "acao": "create_image_post",
+  "arquivo": "composto no navegador (ChatGPT + foto/ov_feed.png)",
+  "pauta": "feed: tempo de colheita, barracão pronto com colheitadeira guardada na sombra (rótulo IA)",
+  "destaque": "Barracões",
+  "media_id": "18137018836766748",
+  "story_do_post": "18202950685396956"
+ },
+ "obs": "Segunda: feed publicado. Destaques não adicionados (pendentes pelo app).",
+ "publicado_20h": true
+}

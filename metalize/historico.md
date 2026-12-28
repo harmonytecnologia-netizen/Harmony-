@@ -118,3 +118,10 @@ data | hora | ação | pauta | media id
 2026-12-27 | 06h40 | story (foto ChatGPT) | aluguel de munck: patolas abertas e apoiadas em chão firme antes de içar, caminhão amarelo (faixa + botão MUNCK) → Nossos serviços | 17946669249401651
 2026-12-27 | 06h40 | obs | Domingo: sem feed. Destaques não adicionados (pendentes pelo app). | —
 2026-12-27 | 07h35 | destaques | NÃO FEITO: o navegador do app Claude está logado na conta da MOVE (move.s.a), não na Metalize (perfil da Metalize aparece com 'Seguindo') — nada foi mexido na MOVE nem trocada a conta. Pendentes de hoje: maior máquina 18115035544900735 → Barracões; chuva de verão 18093134357302080 → Calhas; amperagem x lente 18103999841222621 → Dicas (criar); munck patolas 17946669249401651 → Nossos serviços. Seguem pendentes os de 16/12 a 26/12. João avisado no celular. | —
+2026-12-28 | 06h25 | story (foto ChatGPT) | barracão com luz natural: telha translúcida intercalada, menos lâmpada acesa de dia (topo + ponto na telha translúcida) → Barracões | 17975018609966151
+2026-12-28 | 06h25 | story (foto ChatGPT) | calha: tela no bocal segura folha e galho, cano entupido faz a calha transbordar (faixa embaixo + ponto na tela) → Calhas | 17918919231575019
+2026-12-28 | 06h25 | story (foto ChatGPT) | dica: chuva e eletrodo não combinam, eletrodo úmido dá poros, caixa fechada em lugar seco (topo + ponto nos eletrodos) → Dicas | 18424676116087160
+2026-12-28 | 06h25 | story (foto ChatGPT) | pergunta: qual cobertura na garagem (telha metálica/telha sanduíche/ainda pesquisando) (faixa + lista + comenta) → Coberturas | 18119361290272386
+2026-12-28 | 06h25 | feed (foto ChatGPT, rótulo IA) | tempo de colheita: barracão pronto com colheitadeira cinza guardada na sombra | 18137018836766748
+2026-12-28 | 06h25 | story do feed | tempo de colheita → Barracões | 18202950685396956
+2026-12-28 | 06h25 | obs | Segunda: feed publicado. Destaques não adicionados (pendentes pelo app). | —
