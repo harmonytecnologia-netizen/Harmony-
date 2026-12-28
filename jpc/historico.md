@@ -374,3 +374,4 @@
 | 2026-12-25 | ~12h02 (Brasília) | rodízio diário Windsor | JPC sem fila: não existe jpc/fila (filas antigas arquivadas em fila_arquivo/, proibido republicar — DIVERSIDADE.md 24/12). Nada publicado; Windsor não foi trocado para a JPC. | — | — |
 | 2026-12-26 | ~12h15 (Brasília) | rodízio diário Windsor | JPC sem fila: não existe jpc/fila (filas antigas em fila_arquivo/, proibido republicar). Nada publicado; Windsor não foi trocado para a JPC (MOVE → Metalize direto). | — | — |
 | 2026-12-27 | ~12h10 (Brasília) | rodízio diário Windsor | JPC sem fila: não existe jpc/fila (filas antigas em fila_arquivo/, proibido republicar). Nada publicado; Windsor não foi trocado para a JPC (MOVE → Metalize direto). | — | — |
+| 2026-12-28 | ~12h10 (Brasília) | rodízio diário Windsor | JPC sem fila: não existe jpc/fila (filas antigas em fila_arquivo/, proibido republicar). Nada publicado; Windsor não foi trocado para a JPC (MOVE → Metalize direto). | — | — |
