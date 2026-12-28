@@ -118,7 +118,6 @@ data | hora | ação | pauta | media id
 2026-12-27 | 06h40 | story (foto ChatGPT) | aluguel de munck: patolas abertas e apoiadas em chão firme antes de içar, caminhão amarelo (faixa + botão MUNCK) → Nossos serviços | 17946669249401651
 2026-12-27 | 06h40 | obs | Domingo: sem feed. Destaques não adicionados (pendentes pelo app). | —
 2026-12-27 | 07h35 | destaques | NÃO FEITO: o navegador do app Claude está logado na conta da MOVE (move.s.a), não na Metalize (perfil da Metalize aparece com 'Seguindo') — nada foi mexido na MOVE nem trocada a conta. Pendentes de hoje: maior máquina 18115035544900735 → Barracões; chuva de verão 18093134357302080 → Calhas; amperagem x lente 18103999841222621 → Dicas (criar); munck patolas 17946669249401651 → Nossos serviços. Seguem pendentes os de 16/12 a 26/12. João avisado no celular. | —
-<<<<<<< Updated upstream
 2026-12-28 | 06h25 | story (foto ChatGPT) | barracão com luz natural: telha translúcida intercalada, menos lâmpada acesa de dia (topo + ponto na telha translúcida) → Barracões | 17975018609966151
 2026-12-28 | 06h25 | story (foto ChatGPT) | calha: tela no bocal segura folha e galho, cano entupido faz a calha transbordar (faixa embaixo + ponto na tela) → Calhas | 17918919231575019
 2026-12-28 | 06h25 | story (foto ChatGPT) | dica: chuva e eletrodo não combinam, eletrodo úmido dá poros, caixa fechada em lugar seco (topo + ponto nos eletrodos) → Dicas | 18424676116087160
@@ -128,7 +127,5 @@ data | hora | ação | pauta | media id
 2026-12-28 | 06h25 | obs | Segunda: feed publicado. Destaques não adicionados (pendentes pelo app). | —
 2026-12-28 | chat | regra nova do João | GRADE DE DIVERSIDADE no README, calha americana como modelo certo, 28 stories + 3 feeds novos e calendario.json de 29/12 a 04/01 | —
 2026-12-28 | 07h35 | destaques | NÃO FEITO: o navegador do app Claude está logado na conta da MOVE (move.s.a), não na Metalize (perfil da Metalize aparece com 'Seguindo'/'Enviar mensagem') — nada foi mexido na MOVE nem trocada a conta. Pendentes de hoje: luz natural/telha translúcida 17975018609966151 e story do feed tempo de colheita 18202950685396956 → Barracões; tela no bocal 17918919231575019 → Calhas; eletrodo úmido 18424676116087160 → Dicas (criar); pergunta cobertura garagem 18119361290272386 → Coberturas. Seguem pendentes os de 16/12 a 27/12. João avisado no celular. | —
-=======
 
 - 2026-12-28 | ~8h30 (Manaus) | Reel PRODUZIDO, não publicado (chat) | O telhado voou: o vento puxa, não empurra (3D de cinema, bonecos da Tripo; 69 s; música Sagas — The Grey Room / Density & Time; animacoes/vento_telhado/reel.mp4) | aguardando o ok do João
->>>>>>> Stashed changes
