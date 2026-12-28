@@ -1,0 +1,50 @@
+{
+ "ov_1.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "BARRACÃO COM LUZ NATURAL",
+  "texto": "Telha translúcida intercalada no telhado deixa a luz do dia entrar. Menos lâmpada acesa de dia.",
+  "ponto": [
+   0.22,
+   0.535
+  ],
+  "size": 50
+ },
+ "ov_2.png": {
+  "layout": "faixa",
+  "txt_y": 1400,
+  "titulo": "TELA NO BOCAL DA CALHA",
+  "texto": "Segura folha e galho antes do condutor. Cano entupido faz a calha transbordar.",
+  "ponto": [
+   0.51,
+   0.447
+  ],
+  "size": 50
+ },
+ "ov_3.png": {
+  "layout": "topo",
+  "txt_y": 330,
+  "titulo": "CHUVA E ELETRODO NÃO COMBINAM",
+  "texto": "Eletrodo úmido dá solda com poros. Guarde a caixa fechada e em lugar seco.",
+  "ponto": [
+   0.42,
+   0.67
+  ],
+  "size": 52
+ },
+ "ov_4.png": {
+  "layout": "faixa",
+  "txt_y": 330,
+  "titulo": "PERGUNTA RÁPIDA",
+  "texto": "Na sua garagem, qual cobertura você prefere?",
+  "size": 58,
+  "lista": [
+   "Telha metálica",
+   "Telha sanduíche",
+   "Ainda estou pesquisando"
+  ],
+  "lista_y": 1230,
+  "cta_txt": "Comenta aqui embaixo",
+  "cta_y": 1500
+ }
+}
