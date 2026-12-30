@@ -1667,6 +1667,262 @@
    "titulo": "Trena, esquadro|e nível",
    "texto": "Antes de qualquer máquina, são eles que deixam o serviço certo.",
    "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: trena, esquadro e nível sobre bancada de metalurgia com perfis de aço"
+  },
+  {
+   "id": "x01",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "categoria": "barracao",
+   "titulo": "Beiral largo,|barracão seco",
+   "texto": "Mais beiral, menos chuva entrando de lado em cima do que está guardado.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: barracão metálico com beiral largo, chuva de lado, maquinário seco por dentro"
+  },
+  {
+   "id": "x02",
+   "tipo": "curiosidade",
+   "destaque": "Coberturas",
+   "categoria": "telha",
+   "titulo": "Janeiro quente|no norte de MT",
+   "texto": "O Inmet prevê calor e menos chuva por aqui. Telha isotérmica segura o calor lá fora.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: casa com telhado de telha sanduíche sob sol forte de meio-dia, céu limpo",
+   "fonte": "Inmet, previsão para janeiro de 2027 (Revista Cultivar, 28/12/2026): norte de MT com chuva abaixo da média e calor — https://revistacultivar.com.br/noticias/calor-e-chuvas-irregulares-marcam-previsao-para-janeiro-de-2027"
+  },
+  {
+   "id": "x03",
+   "tipo": "detalhe",
+   "destaque": "Portões",
+   "categoria": "portao",
+   "titulo": "Portão rangendo?|Não é normal",
+   "texto": "Roldana gasta ou trilho sujo. Manutenção de portão: chama no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: close de roldana de portão de correr metálico no trilho com terra vermelha"
+  },
+  {
+   "id": "x04",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "categoria": "aprendiz",
+   "titulo": "Disco de corte|não desbasta",
+   "texto": "Disco de corte trabalha só de frente. Para desbastar, use disco de desbaste.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: esmerilhadeira sobre bancada com disco de corte fino ao lado de disco de desbaste grosso"
+  },
+  {
+   "id": "x05",
+   "tipo": "detalhe",
+   "destaque": "Calhas",
+   "categoria": "calha",
+   "titulo": "Bocal no|ponto mais baixo",
+   "texto": "A calha americana leva a água até o bocal e dali para o condutor.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: CALHA AMERICANA galvanizada (fundo reto, costas retas, frente lisa inclinada em uma dobra, aba curta vertical; sem degraus, sem meia-cana) em beiral, close no bocal ligado ao condutor"
+  },
+  {
+   "id": "x06",
+   "tipo": "detalhe",
+   "destaque": "Nossos serviços",
+   "categoria": "munck",
+   "titulo": "Tesoura inteira|subindo",
+   "texto": "Com o munck, a tesoura do barracão sobe montada. Aluguel de munck: chama no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: caminhão amarelo antigo com munck vermelho e faixa METALIZE içando tesoura metálica de barracão"
+  },
+  {
+   "id": "x07",
+   "tipo": "detalhe",
+   "destaque": "Coberturas",
+   "categoria": "cobertura",
+   "titulo": "Área gourmet|coberta",
+   "texto": "Cobertura metálica sob medida para o churrasco não parar com chuva.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: área gourmet de casa com cobertura metálica, churrasqueira, fim de tarde"
+  },
+  {
+   "id": "x08",
+   "tipo": "curiosidade",
+   "destaque": "Nossos serviços",
+   "categoria": "poste",
+   "titulo": "Poste como coluna:|base certa",
+   "texto": "Quanto ele fica enterrado e como é a base sai do projeto. Postes de concreto até 8 m.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: poste de concreto sendo posicionado em cava na terra vermelha, obra de barracão começando"
+  },
+  {
+   "id": "x09",
+   "tipo": "curiosidade",
+   "destaque": "Barracões",
+   "categoria": "barracao",
+   "titulo": "MT lidera|armazém na fazenda",
+   "texto": "Pela Conab, é o estado com mais capacidade de armazenagem dentro das propriedades.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: barracão metálico grande em fazenda de soja, lavoura colhida ao redor, fim de tarde",
+   "fonte": "Conab, Anuário Agrologístico 2025 (Agrolink, 06/06/2025): MT é o estado com maior armazenagem nas propriedades, de 9,62 mi t (2017) para cerca de 14,7 mi t (2025) — https://www.agrolink.com.br/noticias/armazenagem-nas-fazendas-cresce-72--em-15-anos_502698.html"
+  },
+  {
+   "id": "x10",
+   "tipo": "pergunta",
+   "destaque": "Coberturas",
+   "categoria": "telha",
+   "titulo": "Barulho de chuva|no telhado?",
+   "texto": "Muito / Só em temporal / Uso telha isotérmica — comenta aqui embaixo.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: chuva forte caindo em telhado metálico de casa, gotas visíveis"
+  },
+  {
+   "id": "x11",
+   "tipo": "curiosidade",
+   "destaque": "Escadas",
+   "categoria": "escada",
+   "titulo": "Degrau confortável|tem conta",
+   "texto": "2 alturas + 1 piso entre 63 e 64 cm (fórmula de Blondel). Escada metálica sob medida.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: escada metálica reta com degraus em chapa, interior de casa alto padrão, luz natural",
+   "fonte": "Fórmula de Blondel: 2h + p = 63 a 64 cm (referência clássica de projeto de escadas)"
+  },
+  {
+   "id": "x12",
+   "tipo": "detalhe",
+   "destaque": "Nossos serviços",
+   "categoria": "caixa",
+   "titulo": "Torre de caixa d'água|que dura",
+   "texto": "Estrutura com pintura ou galvanizado para aguentar sol e chuva.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: torre metálica de caixa d'água em sede de fazenda, céu azul"
+  },
+  {
+   "id": "x13",
+   "tipo": "curiosidade",
+   "destaque": "Calhas",
+   "categoria": "calha",
+   "titulo": "Suporte da calha|faz diferença",
+   "texto": "Bem distribuídos no beiral, eles evitam a calha embarrigar com o peso da água.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: CALHA AMERICANA galvanizada (fundo reto, costas retas, frente lisa inclinada em uma dobra, aba curta vertical; sem degraus, sem meia-cana) vista por baixo do beiral mostrando suportes"
+  },
+  {
+   "id": "x14",
+   "tipo": "detalhe",
+   "destaque": "Portões",
+   "categoria": "portao",
+   "titulo": "Controle novo|no portão",
+   "texto": "Perdeu ou quebrou o controle? Configuramos o controle no motor.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: mão segurando controle remoto de portão em frente a portão metálico de correr"
+  },
+  {
+   "id": "x15",
+   "tipo": "aprendiz",
+   "destaque": "Dicas",
+   "categoria": "solda",
+   "titulo": "Tire a escória|antes do próximo passe",
+   "texto": "Escória que fica dentro vira defeito na solda. Picadeira e escova de aço.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: picadeira e escova de aço sobre cordão de solda com escória sendo removida, peça de aço"
+  },
+  {
+   "id": "x16",
+   "tipo": "detalhe",
+   "destaque": "Vigas",
+   "categoria": "viga",
+   "titulo": "Viga aparente|é acabamento",
+   "texto": "Perfil metálico à vista dá cara moderna ao ambiente. Sob medida.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: sala de pé-direito alto com viga metálica preta aparente no teto"
+  },
+  {
+   "id": "x17",
+   "tipo": "detalhe",
+   "destaque": "Barracões",
+   "categoria": "barracao",
+   "titulo": "Oficina na|fazenda",
+   "texto": "Barracão para consertar máquina na sombra, perto da lavoura.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: barracão metálico aberto usado como oficina de fazenda, trator dentro, bancada"
+  },
+  {
+   "id": "x18",
+   "tipo": "detalhe",
+   "destaque": "Calhas",
+   "categoria": "rufo",
+   "titulo": "Rufo capa|em cima do muro",
+   "texto": "Fecha o topo da platibanda e não deixa a água entrar na parede.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: close de rufo capa metálico no topo de platibanda de casa"
+  },
+  {
+   "id": "x19",
+   "tipo": "cta",
+   "destaque": "Coberturas",
+   "categoria": "telha",
+   "titulo": "Telha isotérmica|é com a gente",
+   "texto": "Para casa, comércio ou barracão. Manda TELHA no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: pilha de telhas sanduíche com miolo de espuma aparecendo no corte, pátio com terra vermelha"
+  },
+  {
+   "id": "x20",
+   "tipo": "detalhe",
+   "destaque": "Lixeiras",
+   "categoria": "lixeira",
+   "titulo": "Lixeira com|tampa",
+   "texto": "Cachorro não espalha e a chuva não molha o saco.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: lixeira metálica elevada com tampa na calçada de casa"
+  },
+  {
+   "id": "x21",
+   "tipo": "pergunta",
+   "destaque": "Calhas",
+   "categoria": "calha",
+   "titulo": "Sua calha já|transbordou?",
+   "texto": "Sim, em temporal / Nunca / Não tenho calha — comenta aqui embaixo.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: CALHA AMERICANA galvanizada (fundo reto, costas retas, frente lisa inclinada em uma dobra, aba curta vertical; sem degraus, sem meia-cana) com chuva forte, água entrando no condutor"
+  },
+  {
+   "id": "x22",
+   "tipo": "curiosidade",
+   "destaque": "Nossos serviços",
+   "categoria": "poste",
+   "titulo": "Concreto perto|do chão",
+   "texto": "Na base, onde tem terra e umidade, o poste de concreto não enferruja.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: base de poste de concreto em terra vermelha úmida segurando estrutura metálica de barracão"
+  },
+  {
+   "id": "x23",
+   "tipo": "pergunta",
+   "destaque": "Nossos serviços",
+   "categoria": "munck",
+   "titulo": "O que você|precisa içar?",
+   "texto": "Caixa d'água / Poste / Máquina / Estrutura — comenta aqui embaixo.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: caminhão amarelo antigo com munck vermelho e faixa METALIZE estacionado em fazenda, lança recolhida"
+  },
+  {
+   "id": "x24",
+   "tipo": "curiosidade",
+   "destaque": "Coberturas",
+   "categoria": "cobertura",
+   "titulo": "Cobertura sem|pilar na frente",
+   "texto": "Estrutura em balanço, calculada pelo engenheiro, deixa a entrada livre.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: cobertura metálica em balanço na entrada de casa alto padrão, sem pilar na frente"
+  },
+  {
+   "id": "x25",
+   "tipo": "cta",
+   "destaque": "Barracões",
+   "categoria": "barracao",
+   "titulo": "Barracão|sob medida",
+   "texto": "Pintura ou galvanizado, garantia e visita técnica. Manda BARRACÃO no direct.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: barracão metálico pronto visto de baixo, caminhão amarelo antigo com munck vermelho ao lado"
+  },
+  {
+   "id": "x26",
+   "tipo": "curiosidade",
+   "destaque": "Coberturas",
+   "categoria": "telha",
+   "titulo": "Telha isotérmica|não se corta com disco",
+   "texto": "Fabricantes pedem serra própria: o disco abrasivo queima o miolo e a pintura.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: corte de telha sanduíche com serra apropriada, miolo de espuma limpo no corte",
+   "fonte": "Manual de instalação Kingspan Isoeste Isotelha: não recomenda esmerilhadeira nem serra abrasiva (já usado no banco)"
+  },
+  {
+   "id": "x27",
+   "tipo": "detalhe",
+   "destaque": "Escadas",
+   "categoria": "escada",
+   "titulo": "Escada para|o mezanino",
+   "texto": "Metálica, com guarda-corpo, sob medida para o barracão.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: escada metálica com guarda-corpo subindo para mezanino dentro de barracão"
+  },
+  {
+   "id": "x28",
+   "tipo": "pergunta",
+   "destaque": "Nossos serviços",
+   "categoria": "servicos",
+   "titulo": "Qual obra sai|primeiro em 2027?",
+   "texto": "Barracão / Calha / Portão / Cobertura — comenta aqui embaixo.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: sede de fazenda com barracão, portão metálico e cobertura, amanhecer"
   }
  ],
  "carrosseis": [
@@ -1978,6 +2234,35 @@
    "texto": "Barracão, caixa d'água e cobertura.",
    "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: caminhão amarelo antigo com munck vermelho posicionando poste de concreto em obra de barracão",
    "legenda": "Pouca gente repara nele, mas o poste de concreto segura muita coisa: coluna de barracão, base de caixa d'água, apoio de cobertura.\n\nTrabalhamos com postes de até 8 metros. Onde você precisa de um?\n\nChama no direct ou no WhatsApp (66) 99632-0774.\n\nImagens ilustrativas.\n\n#postedeconcreto #barracao #caixadagua #matogrosso #marcelandia"
+  },
+  {
+   "id": "xf1",
+   "destaque": "Coberturas",
+   "categoria": "telha",
+   "titulo": "Janeiro quente:|telhado conta",
+   "texto": "Telha isotérmica segura o calor lá fora.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: casa térrea com telhado de telha sanduíche, sol forte, cerrado ao fundo, vista de baixo",
+   "fonte": "Inmet, previsão para janeiro de 2027 (Revista Cultivar, 28/12/2026): norte de MT com chuva abaixo da média e calor — https://revistacultivar.com.br/noticias/calor-e-chuvas-irregulares-marcam-previsao-para-janeiro-de-2027",
+   "legenda": "O Inmet prevê janeiro de 2027 com calor e chuva abaixo da média no norte de Mato Grosso.\n\nNesse clima, o telhado faz diferença: a telha isotérmica tem um miolo isolante entre duas chapas e segura boa parte do calor lá fora.\n\nÉ para casa, comércio ou barracão? Manda TELHA no direct ou chama no WhatsApp (66) 99632-0774.\n\nImagens ilustrativas.\n\n#telhaisotermica #telhasanduiche #calor #matogrosso #marcelandia"
+  },
+  {
+   "id": "xf2",
+   "destaque": "Barracões",
+   "categoria": "barracao",
+   "titulo": "Guardar na fazenda|virou estratégia",
+   "texto": "MT é o estado com mais armazenagem nas propriedades.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: barracão metálico grande ao lado de lavoura de soja colhida, caminhão amarelo antigo com munck vermelho, fim de tarde",
+   "fonte": "Conab, Anuário Agrologístico 2025 (Agrolink, 06/06/2025): MT é o estado com maior armazenagem nas propriedades, de 9,62 mi t (2017) para cerca de 14,7 mi t (2025) — https://www.agrolink.com.br/noticias/armazenagem-nas-fazendas-cresce-72--em-15-anos_502698.html",
+   "legenda": "Segundo a Conab, Mato Grosso é o estado com a maior capacidade de armazenagem dentro das propriedades rurais, e ela segue crescendo.\n\nGuardar máquina, insumo e produção perto da lavoura começa com um barracão do tamanho certo.\n\nPintura ou galvanizado, garantia e visita técnica. Manda BARRACÃO no direct ou chama no WhatsApp (66) 99632-0774.\n\nImagens ilustrativas.\n\n#barracao #estruturametalica #fazenda #agro #matogrosso #marcelandia"
+  },
+  {
+   "id": "xf3",
+   "destaque": "Calhas",
+   "categoria": "calha",
+   "titulo": "Calha americana:|a mais usada aqui",
+   "texto": "Fundo reto, frente lisa e sob medida.",
+   "foto": "foto ultrarrealista ChatGPT, Mato Grosso (terra vermelha, cerrado), sem rosto, sem texto: CALHA AMERICANA galvanizada (fundo reto, costas retas, frente lisa inclinada em uma dobra, aba curta vertical; sem degraus, sem meia-cana) em beiral de casa alto padrão, vista de baixo, céu de chuva chegando",
+   "legenda": "A calha americana tem fundo reto e frente lisa inclinada: limpa no visual e boa para levar a água até o condutor.\n\nFeita sob medida para o seu beiral, com caimento certo para a época de chuva.\n\nManda CALHA no direct ou chama no WhatsApp (66) 99632-0774.\n\nImagens ilustrativas.\n\n#calha #calhaamericana #rufo #matogrosso #marcelandia"
   }
  ],
  "reels": [
@@ -2390,6 +2675,56 @@
     ]
    ],
    "final": "Portões sob medida e manutenção. Chama no direct."
+  },
+  {
+   "id": "r18",
+   "tema": "Janeiro quente: telha comum x telha isotérmica",
+   "formato": "clima do dia (sol forte, calor tremulando com vivo.py)",
+   "etapas": [
+    [
+     "Sol de janeiro",
+     "Inmet prevê calor no norte de MT."
+    ],
+    [
+     "Telha comum",
+     "A chapa esquenta e passa o calor."
+    ],
+    [
+     "Isotérmica",
+     "Miolo isolante entre duas chapas."
+    ],
+    [
+     "Lá dentro",
+     "Ambiente mais fresco."
+    ]
+   ],
+   "final": "Telha isotérmica para casa, comércio e barracão. Manda TELHA no direct.",
+   "fonte": "Inmet, previsão para janeiro de 2027 (Revista Cultivar, 28/12/2026): norte de MT com chuva abaixo da média e calor — https://revistacultivar.com.br/noticias/calor-e-chuvas-irregulares-marcam-previsao-para-janeiro-de-2027"
+  },
+  {
+   "id": "r19",
+   "tema": "Do terreno ao barracão de armazém na fazenda",
+   "formato": "historinha com o caminhão amarelo",
+   "etapas": [
+    [
+     "Terreno",
+     "Marcação na terra vermelha."
+    ],
+    [
+     "Postes",
+     "Colunas de concreto até 8 m."
+    ],
+    [
+     "Estrutura",
+     "Munck içando as tesouras."
+    ],
+    [
+     "Cobertura",
+     "Telha e calha, pronto para guardar."
+    ]
+   ],
+   "final": "Barracões sob medida. Manda BARRACÃO no direct.",
+   "fonte": "Conab, Anuário Agrologístico 2025 (Agrolink, 06/06/2025): MT é o estado com maior armazenagem nas propriedades, de 9,62 mi t (2017) para cerca de 14,7 mi t (2025) — https://www.agrolink.com.br/noticias/armazenagem-nas-fazendas-cresce-72--em-15-anos_502698.html"
   }
  ],
  "_ajuda_reels": "reels: pautas de Reel no modelo aprovado do barracão em etapas (fotos ultrarrealistas do ChatGPT, ponto amarelo, texto digitado). NADA 3D (João 15/12/2026). Campo 'foto' nos stories novos = descrição para gerar a foto no ChatGPT."
