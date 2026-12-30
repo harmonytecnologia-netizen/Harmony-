@@ -122,6 +122,6 @@ Tom elegante e próximo, 3–5 linhas, uma pergunta ou "salve para conferir", CT
 
 
 ## REEL 3D DE CINEMA COM BONECOS DA TRIPO — pedido do João no chat (28/12/2026)
-- O João pediu um Reel da Metalize "desse estilo" (o da MOVE em corte, com bonecos da Tripo). É uma EXCEÇÃO à regra "NADA 3D", que continua valendo para stories, feed e para todas as tarefas automáticas. AGUARDANDO o João ver o primeiro (animacoes/vento_telhado) antes de virar formato fixo. Nenhuma tarefa automática deve produzir ou publicar esse formato.
+- O João pediu um Reel da Metalize "desse estilo" (o da MOVE em corte, com bonecos da Tripo). É uma EXCEÇÃO à regra "NADA 3D", que continua valendo para stories, feed e para todas as tarefas automáticas. O primeiro (animacoes/vento_telhado) foi publicado em 30/12/2026; ainda NÃO é formato fixo, depende do João e dos números dele. Nenhuma tarefa automática deve produzir ou publicar esse formato.
 - Base: animacoes/vento_telhado (cena.py, tempo.py, som.py, legenda.py, final.py) e animacoes/bonecos (fazendeiro.glb, metalurgico.glb, boneco.py com as poses).
 - Qualidade: textura procedural, desfoque de fundo, macros das peças, clima (temporal x dia), sons reais. Um pedido só, encenado no fim (comentário BARRACÃO sendo digitado).
