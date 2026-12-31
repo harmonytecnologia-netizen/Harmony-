@@ -30,3 +30,4 @@ Plano da semana: seg/qua/sex sai Reel novo; nos outros dias, 1 peça leve de for
 |---|---|---|---|---|---|---|
 | 2026-12-24 | série ep. 1, luta 3D narrada | rua + ringue no viaduto, Natal | Travão | "Só tem dois punhos!" | apanha, recebe a peça, vira a luta | Circuit Rush — The Mini Vandals |
 | 2026-12-30 | imagens reais, antes e depois | bancada (teclado, SSD, placa de vídeo) | — | "Olha o estado desse teclado!" | sujo, limpo, RGB, montagem | Bad News — Steve Kane |
+| 2026-12-31 | carrossel com fotos reais (peça leve) | setups e peças RGB | — | "5 coisas de graça" | lista numerada + CTA orçamento | sem música |
