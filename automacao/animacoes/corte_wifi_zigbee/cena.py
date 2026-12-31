@@ -179,24 +179,13 @@ for z in FZ:
     for i in range(3):x=CX[2]+(-1.0,.3,.95)[i];OB.append(box('rg',x-.09,x+.09,D-.02,D-.004,z+.3,z+2.2,br,.004))
 X1=mat('xis',(.9,.02,.02),.4,emis=(1,.02,.01),es=.9);XE=vazio('xe',(CX[1]+.95,D-.75,FZ[0]+.95));XX=[]
 for s in(-1,1):o=cube('x',(0,0,0),(.045,.03,.3),X1,.01);o.rotation_euler=(0,s*.78,0);o.parent=XE;XX.append(o)
-# pessoas
-P=c2.split('# --- pessoas',1)[1].split('# --- luz',1)[0]
-P=P.replace("DN=pessoa('dono',(.16,.27,.42),(.36,.29,.2),(.5,.33,.2),(.62,.36,.23),(.05,.028,.018))","DN=pessoa('dono',(.1,.2,.42),(.45,.38,.28),(.7,.66,.6),(.62,.36,.23),(.05,.028,.018))")
-P=P.replace('(.035,-.06,.245),hr,(1.4,1,.62)','(.042,-.05,.222),hr,(1.2,.95,.9)').replace('(-.04,-.055,.24),hr,(1.2,1,.6)','(-.046,-.048,.22),hr,(1.15,.95,.9)')
-exec('# '+P)
-VI=pessoa('vis',(.85,.42,.08),(.1,.12,.18),(.12,.06,.04),(.42,.22,.13),(.02,.012,.01))
-hr=mat('cabv',(.02,.012,.01),.6);h_=VI['head']
-for i in range(26):a=random.random()*6.28;b_=random.uniform(-.2,1.35);esf(.052,(.125*math.cos(a)*math.cos(b_),.045+.11*math.sin(a)*math.cos(b_)*(1 if math.sin(a)>0 else .15),.15+.14*math.sin(b_)),hr,(1,1,1),h_)
-for s in(-1,1):esf(.012,(s*.112,-.01,.07),latao,(1,1,1),h_)
-VI['objs']=[o for o in bpy.data.objects if o.type=='MESH' and any(p==VI['root'] for p in cadeia(o))]
-def boca(J,nm,tr):
-    cu=bpy.data.curves.new('sor','CURVE');cu.dimensions='3D';cu.bevel_depth=.0058;cu.bevel_resolution=3;cu.use_fill_caps=True;sp_=cu.splines.new('POLY');sp_.points.add(14)
-    for q_,i_ in zip(sp_.points,range(15)):x_=-.043+.086*i_/14;q_.co=(x_,-.1115+4.2*x_*x_,(.068+9.5*x_*x_) if not tr else (.084-7.5*x_*x_),1)
-    o=bpy.data.objects.new('sorriso',cu);bpy.context.collection.objects.link(o);cu.materials.append(J['boca'].data.materials[0]);o.parent=J['head'];return o
-for J,nm in((DN,'dono'),(IN,'inst'),(VI,'vis')):
-    J['sor']=boca(J,nm,0);J['tri']=boca(J,nm,1);J['objs'].append(esf(.06,(0,-.005,.56),mat(nm+'gl',(.92,.9,.86),.8),(1.15,1.05,.4),J['torso']))
-IN['objs']=[o for o in IN['objs'] if o not in FF+FM];DN['objs']=[o for o in DN['objs'] if o not in FC]
-IN['bz0']=IN['boca'].location.z;GE=5.6;IN['root'].scale=(GE,)*3
+# pessoas: bonecos da Tripo do Joao (uniforme, roupa e cabelo da MOVE em bonecos_move.py)
+sys.path.insert(0,os.path.join(A,'..','bonecos'));import bonecos_move as BM
+exec('def ver'+c2.split('def ver',1)[1].split("def pose",1)[0]);exec('def parado'+c2.split('def parado',1)[1].split("# --- luz",1)[0])
+GE=4.7
+DN,VI,IN=BM.morador(1.72),BM.vizinho(1.74),BM.instalador(1.74*GE)
+def pose(J,loc,rz,**k):
+    k=dict(k);J.pose(loc,rz,**k)
 # logo no peito do instalador: faixa clara
 # luz
 w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;bg=w.node_tree.nodes['Background'];LZ={}
@@ -209,7 +198,7 @@ SH=[(0,(m_+.6,-21,6.6),(m_,1,4.6),(m_+.2,-19.6,6.2),(m_,1,4.5)),
 (ini(1)-K,(m_-1.2,-13.5,3.2),(m_,0,1.75),(m_+.3,-12.4,2.9),(m_,0,1.7)),
 (ini(2)-K,(a_+.9,-9.4,2.6),(a_+.1,1.2,2.15),(a_+.4,-8.0,2.3),(a_+.15,1.2,1.9)),
 (ini(3)-K,(a_+.1,-4.4,1.9),(a_+.3,1.6,1.55),(a_+.2,-3.9,1.85),(a_+.32,1.6,1.6)),
-(ini(4)-K,(m_+1.6,-23,8.6),(m_,2.5,7.5),(m_-.6,-21,8.2),(m_,2.5,8.0)),
+(ini(4)-K,(m_+1.6,-25,9.6),(m_,2.5,8.2),(m_-.5,-22.5,9.4),(m_,2.5,8.7)),
 (ini(5)-K,(a_-1.6,-14.6,5.4),(a_,1,4.5),(a_+.8,-13.6,5.0),(a_,1,4.45)),
 (ini(6)-K,(a_+.9,-6.2,7.2),(a_-.1,1.4,6.75),(a_+.5,-5.6,4.4),(a_-.1,1.4,4.1)),
 (ini(7)-K,(a_+.2,-2.6,2.0),(a_+.85,2.2,1.25),(a_+.65,-1.5,1.65),(a_+.95,2.2,1.05)),
@@ -230,16 +219,17 @@ SH=[(0,(m_+.6,-21,6.6),(m_,1,4.6),(m_+.2,-19.6,6.2),(m_,1,4.5)),
 (ini(22)-K,(c_-.9,-8.2,2.3),(c_+.15,1,2.1),(c_+.7,-8.0,6.6),(c_,1,6.2)),
 (ini(23)-K,(c_-1.3,-8.6,2.3),(c_+.1,-.4,1.05),(c_+.2,-7.6,2.0),(c_+.1,-.4,.95)),
 (ini(24)-K,(b_-1.3,-7.2,2.5),(b_-.1,1.4,1.6),(b_+.5,-13.6,4.9),(b_,1.2,4.4)),
-(ini(25)-K,(1.8,-30,10.0),(0,1.5,7.0),(.3,-29,9.4),(0,1.5,6.9)),
-(ini(26)-.05,(.3,-28,8.6),(0,1.5,6.3),(-.3,-27.5,8.3),(0,1.5,6.2)),
-(ini(27)-K,(-1.5,-7.5,13.3),(0,4.6,11.6),(.4,-5.2,12.7),(0,4.6,11.9)),
-(ini(28)-K,(.6,-29.5,9.2),(0,1.5,7.6),(-.3,-28.3,8.9),(0,1.5,7.5)),(DUR+1,)]
+(ini(25)-K,(1.8,-31,10.6),(0,1.5,7.6),(.3,-29.5,10.0),(0,1.5,7.6)),
+(ini(26)-.05,(.3,-29.3,10.0),(0,1.5,7.6),(-.3,-28.6,9.8),(0,1.5,7.6)),
+(ini(27)-K,(-1.8,-8.2,12.6),(0,4.2,10.9),(.5,-5.4,12.0),(0,4.2,11.2)),
+(ini(28)-K,(.6,-31,10.4),(0,1.5,8.6),(-.3,-29.6,10.0),(0,1.5,8.6)),(DUR+1,)]
 rnd=[random.random() for _ in range(4000)]
 def cint(t,s=0):i=int(t*5)+s*97;return rnd[i%4000]
 BR_=dict(omE=(-22,30,0),omD=(-22,-30,0),ctE=(-70,0,48),ctD=(-70,0,-48))   # maos na cintura / bracos fechados
 def anel(L_,c,cor,n,v,al,cr,t,s0=1,e=4,fr=.0):
     for j in range(n):ph=(t*v+j/n)%1;L_.append(((c[0],c[1]-fr-al*ph,c[2]),s0+cr*ph,cor,e,1-ph))
 def upd(t):
+    nod=lambda a,b:any(x<=t<=y for x,y in I[a:b])
     k=max(i for i in range(len(SH)-1) if SH[i][0]<=t+1e-6);s=SH[k];t0,t1=s[0],SH[k+1][0];u=(t-t0)/(t1-t0)
     if k==13:u=ss(.12,.8,u)
     elif k==17:u=ss(-.05,1.0,u)
@@ -368,13 +358,13 @@ def upd(t):
         vd=True;tri=True;q=max(0,math.sin((t-ini(10))*9)) if t<fim(10)-.3 else 0;z=ss(fim(10)-.45,fim(10)-.1,t);pose(DN,(CX[0]+1.1,1.75,FZ[1]),180-14+110*z*.6,**mix(dict(omD=(-86-9*q,-4,0),ctD=(-6+16*q,0,0),torso=(4,0,0),head=(-4,0,-8),omE=(-10,14,0),ctE=(-20,0,0)),dict(omE=(-18,32,0),omD=(-18,-32,0),ctE=(-82,-28,0),ctD=(-82,28,0),head=(-3,8,-20)),z))
     elif k==12:vd=True;tri=True;q=ss(ini(12),ini(12)+.4,t);pose(DN,(CX[0]+.62,1.35,FZ[0]),165-130*q,**mix(parado(t),dict(omE=(-20,142,0),omD=(-20,-142,0),ctE=(0,78,0),ctD=(0,-78,0),head=(6,9*math.sin(t*5),0)),q))
     elif k==13:vv=vd=True;tri=True;pose(DN,(CX[0]+.62,1.35,FZ[0]),20,**mix(parado(t),BR_,1));pose(VI,(CX[1]-.45,.62,FZ[0]),180,**{**SENTA,'head':(0,0,20)})
-    elif k in(15,18,17):vv=True;pose(VI,(CX[1]+.2,1.45,FZ[1]),14,**mix(parado(t),dict(omD=(-50,-16,0),ctD=(-95,0,0),omE=(-14,10,0),ctE=(-30,0,0),head=(3,0,8*math.sin(t*1.6))),1))
+    elif k in(15,18,17):vv=True;pose(VI,(CX[1]+1.02,1.0,FZ[1]),-16,**mix(parado(t),dict(omD=(-50,-16,0),ctD=(-95,0,0),omE=(-14,10,0),ctE=(-30,0,0),head=(3,0,8*math.sin(t*1.6))),1))
     elif k==20:
         vv=True;tp=ini(20)+.55;q=ss(ini(20)-.1,tp-.05,t);z=ss(tp+1.1,tp+1.5,t);pose(VI,(CX[1]+1.1,1.72,FZ[0]),180-14+150*z,**mix(mix(parado(t),dict(omD=(-86,-4,0),ctD=(-4,0,0),torso=(4,0,0)),q),dict(omE=(-20,150+8*beat,0),omD=(-20,-150-8*beat,0),ctE=(0,14,0),ctD=(0,-14,0),head=(-6,0,0)),z))
     elif k==24:vv=True;pose(VI,(CX[1]-.45,.62,FZ[0]),180,**{**SENTA,'omE':(0,72,0),'omD':(-30,-20,0),'ctE':(0,22,0),'ctD':(-60,0,0),'head':(-6,0,12*math.sin(t*1.4)),'torso':(-8,0,0)})
     elif k>=25:
         vi=vd=vv=True;tri=T_(27) and t>fim(27)-.9 and False;pose(DN,(CX[0]+.2,1.1,FZ[0]),0,**mix(parado(t),BR_,.8));pose(VI,(CX[1]-.1,1.4,FZ[0]),0,**parado(t,1))
-    zi=2.9;yi=5.0
+    zi=5.0;yi=4.4
     if vi:
         g=dict(omE=(-14,16,0),omD=(-14,-16,0),ctE=(-40,0,0),ctD=(-40,0,0),torso=(6,0,0),head=(10,0,0))
         if k==4:nao=22*math.sin(t*7);g=mix(g,dict(omD=(-58,-18,0),ctD=(-98,10*math.sin(t*9),0),head=(8,0,nao)),1);xi=m_
@@ -383,8 +373,7 @@ def upd(t):
         elif k==27:xi=0;z=ss(fim(27)-1.0,fim(27)-.75,t);g=mix(dict(omE=(-20,30,0),omD=(-20,-30,0),ctE=(-60,0,38),ctD=(-60,0,-38),torso=(3,0,0),head=(2,0,8*math.sin(t*3))),dict(omE=(-20,30,0),ctE=(-60,0,38),omD=(-50,-22,0),ctD=(-112,6*math.sin(t*11),0),torso=(9,0,0),head=(3,0,12*math.sin(t*9))),z)
         else:xi=0;z=ss(ini(29)-.1,ini(29)+.25,t);g=mix(dict(omE=(-30,16,0),omD=(-74,-22,0),ctE=(-50,0,0),ctD=(-60+18*beat,0,0),torso=(4,0,0),head=(8,0,0)),dict(omE=(-44+5*beat,38,0),omD=(-44-5*beat,-38,0),ctE=(-55,0,0),ctD=(-55,0,0),torso=(6,0,0),head=(9,0,8*math.sin(t*2.2))),z)
         pose(IN,(xi,yi,zi),0,**g)
-    fala=vi and any(x<=t<=y for x,y in I);bz=1+(2.6*abs(math.sin(t*17)) if fala else 0);IN['boca'].scale=(1,1,bz);IN['boca'].location.z=IN['bz0']+.075*(1-bz)
-    ver(DN['objs'],vd);ver(VI['objs'],vv);ver(IN['objs'],vi);ver([DN['boca'],VI['boca'],IN['tri'],VI['tri']],False);ver([DN['sor']],vd and not tri);ver([DN['tri']],vd and tri);ver([VI['sor']],vv);ver([IN['sor']],vi and not fala);ver([IN['boca']],vi and fala);ver(FF+FM+FC,False)
+    DN.ver(vd);VI.ver(vv);IN.ver(vi)
 S_=int(os.environ.get('S',3))
 sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=S_;sc.cycles.use_denoising=True;sc.cycles.use_adaptive_sampling=False;sc.cycles.denoising_quality='BALANCED';sc.cycles.denoising_prefilter='FAST'
 sc.cycles.max_bounces=2;sc.cycles.diffuse_bounces=1;sc.cycles.glossy_bounces=1;sc.cycles.transmission_bounces=0;sc.cycles.sample_clamp_indirect=3;sc.cycles.use_fast_gi=True;sc.cycles.fast_gi_method='ADD';w.light_settings.ao_factor=.35;w.light_settings.distance=1.5

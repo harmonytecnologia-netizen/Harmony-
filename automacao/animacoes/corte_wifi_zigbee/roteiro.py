@@ -11,3 +11,5 @@ R=[("Duas casas iguais.",.18),("Mesmo preço na automação.",.28),("Só que uma
 ("Em casa pronta, o Zigbee costuma valer muito mais a pena.",.5),
 ("Então, antes de fechar o orçamento, pergunta:",.25),("é Wi-Fi, Zigbee ou cabeada?",.4),("Se disserem que é tudo a mesma coisa... desconfia!",.5),
 ("Comenta ZIGBEE,",.2),("que a MOVE te mostra qual combina com a sua casa.",1.3)]
+# falas dos personagens, logo depois da linha i: (voz, texto). 9 = morador, 5 = vizinho
+FALAS={2:(9,"De novo, não!"),10:(9,"Ué... cadê a luz?"),12:(9,"Caiu tudo!"),20:(5,"Olha aí, acendeu!")}
