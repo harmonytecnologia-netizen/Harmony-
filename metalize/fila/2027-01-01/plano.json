@@ -1,0 +1,45 @@
+{
+ "data": "2027-01-01",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-01/s1.jpg",
+   "pauta": "Feliz 2027! Bora construir?",
+   "destaque": "Nossos serviços",
+   "foto": "Pexels 26863887 (foto real, liberada)"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-01/s2.jpg",
+   "pauta": "Barulho de chuva no telhado?",
+   "destaque": "Coberturas",
+   "foto": "Pexels 9586507 (foto real, liberada)"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-01/s3.jpg",
+   "pauta": "Criação na sombra",
+   "destaque": "Coberturas",
+   "foto": "Pexels 5953664 (foto real, liberada)"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-01/s4.jpg",
+   "pauta": "Portão com o seu desenho",
+   "destaque": "Portões",
+   "foto": "Pexels 35098942 (foto real, liberada)"
+  }
+ ],
+ "15h": [],
+ "20h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-01/feed.jpg",
+   "pauta": "2027 começa com projeto",
+   "foto": "Pexels 37692154 (foto real, liberada)",
+   "legenda": "Ano novo, obra nova. Qual projeto sai do papel em 2027: barracão, cobertura, portão ou caixa d'água?\n\nConta aqui nos comentários ou chama no WhatsApp (66) 99632-0774.\n\nImagens ilustrativas.\n\n#metalurgica #estruturametalica #matogrosso #marcelandia #fazenda"
+  }
+ ],
+ "obs": "Foto real do Pexels, aprovada para publicar (PC do João desligado até 08/01)."
+}

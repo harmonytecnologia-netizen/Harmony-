@@ -3,6 +3,12 @@
 # ⛔ REGRA MÁXIMA (João, 15/12/2026): NADA 3D NA METALIZE
 NUNCA publicar story, feed, carrossel ou Reel com fundo 3D/render (fundos/3d_*.jpg, animacoes/fundos3d.py, Blender) nem gerado pelo `scripts/produzir.py`. Só fotos ULTRARREALISTAS do ChatGPT do João (ou fotos reais) no padrão aprovado de 12/12. Se não der para gerar as fotos (PC desligado, ChatGPT fora), NÃO publique nada da fila antiga: deixe sem post e avise o João no celular. Em 15/12 a automação caiu na fila 3D e o João mandou apagar.
 
+# SEM O PC (João, 31/12/2026): nenhum dia pode ficar sem post
+"Não pode ficar um dia sem postar; se não der de um jeito, dá de outro." PC do João desligado até depois de 08/01/2027.
+- ChatGPT fora: use foto REAL do Pexels (licença livre, https://www.pexels.com/license/), nunca 3D, nunca dizer que a obra da foto é da Metalize. Foto usada uma vez (banco/fotos_usadas.json).
+- Arte: `scripts/story_pexels.py` (foto 1080x992 + painel) ou `overlay_story.py` (foto cheia). Fila sempre pelo menos 1 dia à frente.
+- Sem plano para hoje: publique o próximo dia já pronto da fila (data futura, sem "publicado_09h") e marque o plano dele como publicado.
+
 # GRADE DE DIVERSIDADE (João, 28/12/2026 — PERMANENTE; VENCE qualquer regra antiga daqui ou do prompt da tarefa que peça barracão, calha ou solda todo dia)
 O João reclamou: "só fica em barracão, eletrodo, solda". O cliente enjoa.
 - Use primeiro `banco/calendario.json` (ids do dia -> `banco/pautas.json`). Não refaça a pauta se o dia já está lá.

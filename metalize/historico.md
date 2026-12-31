@@ -138,3 +138,4 @@ data | hora | ação | pauta | media id
 2026-12-31 | 07h40 (Manaus) | story (foto real Pexels 38143081, chat) | escada metálica externa (faixa + botão ESCADA) → Escadas | 18408279616201940
 2026-12-31 | 07h40 (Manaus) | story (foto real Pexels 34006092, chat) | viga metálica vence o vão (texto embaixo + ponto) → Vigas | 18194586169424089
 2026-12-31 | obs | PC desligado: ChatGPT não abre no navegador da nuvem. Saída usada: foto real do Pexels (images.pexels.com/photos/ID/pexels-photo-ID.jpeg?fit=crop&w=1080&h=1920) capturada no navegador da nuvem em 2 metades e montada aqui com overlay_story.py. n09, n10 e n12 não usadas. | —
+2026-12-31 | 08h (Manaus) | fila | 01/01 (4 stories + feed 20h) e 02/01 (4 stories) prontos com fotos reais do Pexels; tarefas das 7h e 20h passam a aceitar essas fotos (PC desligado até 08/01) | —
