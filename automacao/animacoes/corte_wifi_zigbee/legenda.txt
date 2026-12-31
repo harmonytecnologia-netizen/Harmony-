@@ -1,0 +1,17 @@
+Duas casas iguais. Mesmo preço na automação. Só uma trava todo dia. 😬
+
+A diferença não está no app nem no interruptor bonito. Está em COMO os aparelhos conversam:
+
+🔵 Wi-Fi: cada luz, tomada e cortina vira mais um aparelho no seu roteador. Com poucos pontos, funciona bem. Com a casa inteira, um roteador comum pode não dar conta.
+
+🟢 Zigbee: uma rede só da automação, com uma central. Os pontos ligados na energia passam o sinal um pro outro. E, com uma central que funciona localmente, a luz obedece mesmo sem internet.
+
+🟠 Cabeada: a mais firme de todas. Em compensação, pede obra e pode custar o dobro. Vale olhar na planta, antes do gesso.
+
+Não existe "a melhor". Existe a certa pra sua casa. Antes de fechar o orçamento, pergunta qual das três estão te vendendo.
+
+Quer saber qual combina com a sua? Comenta ZIGBEE 👇
+
+Ambiente conceito.
+
+#AutomaçãoResidencial #Zigbee #CasaInteligente #SmartHome #MOVE
