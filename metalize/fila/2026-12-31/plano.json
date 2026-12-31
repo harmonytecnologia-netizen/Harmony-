@@ -1,0 +1,43 @@
+{
+ "data": "2026-12-31",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-31/story_1_barracao.jpg",
+   "pauta": "barracão modular que cresce (n23, faixa embaixo + ponto)",
+   "destaque": "Barracões",
+   "media_id": "18186322816435652",
+   "foto": "Pexels 13261149"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-31/story_2_telhado.jpg",
+   "pauta": "pergunta: seu telhado esquenta muito (n11, lista + comenta)",
+   "destaque": "Coberturas",
+   "media_id": "17903002728412852",
+   "foto": "Pexels 34597567"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-31/story_3_escada.jpg",
+   "pauta": "escada metálica externa (faixa + botão ESCADA)",
+   "destaque": "Escadas",
+   "media_id": "18408279616201940",
+   "foto": "Pexels 38143081"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2026-12-31/story_4_viga.jpg",
+   "pauta": "viga metálica vence o vão (texto embaixo + ponto)",
+   "destaque": "Vigas",
+   "media_id": "18194586169424089",
+   "foto": "Pexels 34006092"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "publicado_09h": true,
+ "publicado_20h": true,
+ "obs": "Feito no chat, PC desligado: foto REAL do Pexels (licença livre), sem ChatGPT. Quinta: sem feed."
+}

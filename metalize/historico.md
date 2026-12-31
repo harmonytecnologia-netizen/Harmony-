@@ -133,3 +133,8 @@ data | hora | ação | pauta | media id
 2026-12-30 | manhã | Reel (chat, publicado pelo Windsor, rótulo IA) | O telhado voou: o vento puxa, não empurra (3D de cinema, bonecos da Tripo, 69 s) — João perguntou se já tinha sido postado | 18007081088809963
 2026-12-30 | 20h | obs | Sem metalize/fila/2026-12-30/plano.json: nada publicado às 20h (quarta, dia de carrossel). João avisado no celular. Reel 'O telhado voou' já tinha saído de manhã. | —
 2026-12-31 | 07h | obs | Sem metalize/fila/2026-12-31/plano.json: nenhum story publicado na conferência das 07h (nada 3D, nada da fila antiga). João avisado no celular. | —
+2026-12-31 | 07h40 (Manaus) | story (foto real Pexels 13261149, chat) | barracão modular que cresce (n23, faixa embaixo + ponto) → Barracões | 18186322816435652
+2026-12-31 | 07h40 (Manaus) | story (foto real Pexels 34597567, chat) | pergunta: seu telhado esquenta muito (n11, lista + comenta) → Coberturas | 17903002728412852
+2026-12-31 | 07h40 (Manaus) | story (foto real Pexels 38143081, chat) | escada metálica externa (faixa + botão ESCADA) → Escadas | 18408279616201940
+2026-12-31 | 07h40 (Manaus) | story (foto real Pexels 34006092, chat) | viga metálica vence o vão (texto embaixo + ponto) → Vigas | 18194586169424089
+2026-12-31 | obs | PC desligado: ChatGPT não abre no navegador da nuvem. Saída usada: foto real do Pexels (images.pexels.com/photos/ID/pexels-photo-ID.jpeg?fit=crop&w=1080&h=1920) capturada no navegador da nuvem em 2 metades e montada aqui com overlay_story.py. n09, n10 e n12 não usadas. | —
