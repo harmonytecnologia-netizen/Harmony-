@@ -1,0 +1,4 @@
+{"ov_1.png":{"layout":"faixa","txt_y":1400,"titulo":"BARRACÃO QUE CRESCE COM VOCÊ","texto":"Estrutura pensada em módulos permite aumentar o comprimento depois.","ponto":[0.605,0.52],"size":52},
+"ov_2.png":{"layout":"topo","txt_y":330,"titulo":"PERGUNTA DO CALOR","texto":"Seu telhado esquenta muito?","size":66,"lista":["Demais","Só à tarde","Já uso telha isotérmica"],"lista_y":1290,"cta_txt":"Comenta aqui embaixo","cta_y":1545},
+"ov_3.png":{"layout":"faixa","txt_y":330,"titulo":"ESCADA DO LADO DE FORA","texto":"Libera o espaço lá dentro. Metálica, com corrimão, sob medida.","size":50,"botao":"Manda ESCADA no direct","botao_y":1500},
+"ov_4.png":{"layout":"topo","txt_y":1410,"titulo":"VIGA METÁLICA VENCE O VÃO","texto":"Sem pilar no meio, sobra espaço. O tamanho certo sai do cálculo do engenheiro.","ponto":[0.3,0.36],"size":50}}
