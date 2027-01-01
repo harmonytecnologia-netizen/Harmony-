@@ -1,0 +1,50 @@
+{
+ "data": "2027-01-01",
+ "obs": "Produzido no chat (PC desligado), fotos Pexels: 13722886, 13752348, 39829265, 26859066, 39733022, 41491654, 36601409, 41491585, 6940347. Sem Reel: vídeo pela API falha na MOVE.",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Primeiro dia do ano pede sofá. 🎬\n\nCom a sala automatizada, um toque fecha a cortina, baixa a luz e liga TV e som já na entrada certa. Sem procurar controle, sem levantar.\n\nQual filme abre o seu 2027? Comenta 👇\n\nQuer a sua sala assim? Manda a planta ou uma foto no direct.\n\nImagem ilustrativa.\n\n#AutomaçãoResidencial #CasaInteligente #HomeTheater #SmartHome #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "Vai construir ou reformar em 2027? Quatro pontos para resolver antes do gesso fechar. 🏗️\n\n1. Som: cabo das caixas de teto passado antes do forro.\n2. TV: tomada, rede e eletroduto atrás do painel.\n3. Interruptor: fio neutro na caixa, porque boa parte dos modelos inteligentes precisa dele.\n4. Cortina: ponto de energia no cortineiro para o motor.\n\nSalve para mostrar ao seu arquiteto e ao eletricista. Está na fase de projeto? Manda a planta no direct que a gente olha com você.\n\nImagens ilustrativas.\n\n#AutomaçãoResidencial #CasaInteligente #HomeTheater #SmartHome #MOVE #Sonorização"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
