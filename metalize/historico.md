@@ -143,3 +143,4 @@ data | hora | ação | pauta | media id
 2027-01-01 | 06h57 (Brasília) | story (Pexels 9586507, tarefa) | Barulho de chuva no telhado? → Coberturas | 17899540515433065
 2027-01-01 | 06h57 (Brasília) | story (Pexels 5953664, tarefa) | Criação na sombra → Coberturas | 18661100257007601
 2027-01-01 | 06h57 (Brasília) | story (Pexels 35098942, tarefa) | Portão com o seu desenho → Portões | 18204484468390558
+2027-01-01 | 19h55 (Brasília) | feed (Pexels 37692154, tarefa) | 2027 começa com projeto | 18413142253206886
