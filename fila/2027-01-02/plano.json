@@ -1,0 +1,50 @@
+{
+ "data": "2027-01-02",
+ "obs": "Produzido no chat (PC desligado), fotos Pexels: 5044288, 20326399, 41389785, 31737860, 31737861, 31737859, 24805054, 26859048, 34675222. Sem Reel: vídeo pela API falha na MOVE.",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_09h_1.jpg"
+  }
+ ],
+ "12h": [
+  {
+   "acao": "create_image_post",
+   "arquivo": "feed.jpg",
+   "legenda": "Cozinha é onde a casa se encontra. E o som pode estar lá sem ocupar a bancada. 🎶\n\nA caixa fica embutida no forro, a playlist sai do celular e o volume da cozinha é só dela: dá para ouvir música ali enquanto a sala vê TV.\n\nO que toca na sua cozinha no sábado? Comenta 👇\n\nQuer som ambiente na sua casa? Manda a planta no direct.\n\nImagem ilustrativa.\n\n#AutomaçãoResidencial #CasaInteligente #Sonorização #SmartHome #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_feed.jpg"
+  }
+ ],
+ "15h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_15h_1.jpg"
+  }
+ ],
+ "19h": [
+  {
+   "acao": "create_carousel_post",
+   "arquivos": [
+    "carrossel_1.jpg",
+    "carrossel_2.jpg",
+    "carrossel_3.jpg",
+    "carrossel_4.jpg",
+    "carrossel_5.jpg"
+   ],
+   "legenda": "A luz de fora também trabalha por cena. 🌙\n\n1. Chegada: o sensor percebe você e a entrada acende.\n2. Anoiteceu: o jardim liga pelo horário do pôr do sol, que muda ao longo do ano.\n3. Visita: um toque ajusta piscina e varanda juntas.\n4. Madrugada: fica só o essencial, o resto apaga no horário.\n\nQual desses momentos faz falta na sua casa? Comenta 1, 2, 3 ou 4 👇\n\nSalve para o seu projeto e chama no direct para conversar sobre a sua área externa.\n\nImagens ilustrativas.\n\n#AutomaçãoResidencial #CasaInteligente #Sonorização #SmartHome #MOVE"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "story_carrossel.jpg"
+  }
+ ],
+ "21h": [
+  {
+   "acao": "create_story",
+   "arquivo": "story_21h_1.jpg"
+  }
+ ]
+}
