@@ -144,9 +144,7 @@ data | hora | ação | pauta | media id
 2027-01-01 | 06h57 (Brasília) | story (Pexels 5953664, tarefa) | Criação na sombra → Coberturas | 18661100257007601
 2027-01-01 | 06h57 (Brasília) | story (Pexels 35098942, tarefa) | Portão com o seu desenho → Portões | 18204484468390558
 2027-01-01 | 19h55 (Brasília) | feed (Pexels 37692154, tarefa) | 2027 começa com projeto | 18413142253206886
-
-## 02/01/2027 — stories 09h (automático, 06:57 Brasília)
-- S1 Calhas "O acabamento segura a água" (Pexels 34418303) — media_id 18110270927364660
-- S2 Portões "Portão rangendo? Não é normal" (Pexels 3964634) — media_id 18447849553196843
-- S3 Barracões "Todo barracão começa assim" (Pexels 36003978) — media_id 18682056832045303
-- S4 Coberturas "Cor clara esquenta menos" (Pexels 13111710) — media_id 17968000532997986
+2027-01-02 | 06h57 (Brasília) | story (Pexels 34418303, tarefa) | O acabamento segura a água → Calhas | 18110270927364660
+2027-01-02 | 06h57 (Brasília) | story (Pexels 3964634, tarefa) | Portão rangendo? Não é normal → Portões | 18447849553196843
+2027-01-02 | 06h57 (Brasília) | story (Pexels 36003978, tarefa) | Todo barracão começa assim → Barracões | 18682056832045303
+2027-01-02 | 06h57 (Brasília) | story (Pexels 13111710, tarefa) | Cor clara esquenta menos → Coberturas | 17968000532997986
