@@ -32,3 +32,4 @@ Plano da semana: seg/qua/sex sai Reel novo; nos outros dias, 1 peça leve de for
 | 2026-12-30 | imagens reais, antes e depois | bancada (teclado, SSD, placa de vídeo) | — | "Olha o estado desse teclado!" | sujo, limpo, RGB, montagem | Bad News — Steve Kane |
 | 2026-12-31 | carrossel com fotos reais (peça leve) | setups e peças RGB | — | "5 coisas de graça" | lista numerada + CTA orçamento | sem música |
 | 2027-01-01 | foto única, quiz nos comentários (peça leve) | bancada, placa-mãe real | — | "O que falta aqui pra virar um PC?" | pergunta + CTA orçamento | sem música |
+| 2027-01-02 | duelo A x B em foto única (peça leve) | coolers: ar x água | — | "Ar ou água?" | comparação + votação nos comentários | sem música |
