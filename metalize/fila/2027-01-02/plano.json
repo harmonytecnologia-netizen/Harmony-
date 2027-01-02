@@ -7,31 +7,36 @@
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-02/s1.jpg",
    "pauta": "O acabamento segura a água",
    "destaque": "Calhas",
-   "foto": "Pexels 34418303 (foto real, liberada)"
+   "foto": "Pexels 34418303 (foto real, liberada)",
+   "media_id": "18110270927364660"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-02/s2.jpg",
    "pauta": "Portão rangendo? Não é normal",
    "destaque": "Portões",
-   "foto": "Pexels 3964634 (foto real, liberada)"
+   "foto": "Pexels 3964634 (foto real, liberada)",
+   "media_id": "18447849553196843"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-02/s3.jpg",
    "pauta": "Todo barracão começa assim",
    "destaque": "Barracões",
-   "foto": "Pexels 36003978 (foto real, liberada)"
+   "foto": "Pexels 36003978 (foto real, liberada)",
+   "media_id": "18682056832045303"
   },
   {
    "acao": "create_story",
    "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-02/s4.jpg",
    "pauta": "Cor clara esquenta menos",
    "destaque": "Coberturas",
-   "foto": "Pexels 13111710 (foto real, liberada)"
+   "foto": "Pexels 13111710 (foto real, liberada)",
+   "media_id": "17968000532997986"
   }
  ],
  "15h": [],
  "20h": [],
- "obs": "Foto real do Pexels, aprovada para publicar (PC do João desligado até 08/01)."
+ "obs": "Foto real do Pexels, aprovada para publicar (PC do João desligado até 08/01).",
+ "publicado_09h": true
 }
