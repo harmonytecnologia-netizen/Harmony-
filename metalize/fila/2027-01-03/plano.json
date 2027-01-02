@@ -1,0 +1,37 @@
+{
+ "data": "2027-01-03",
+ "conta": "17841449079341071",
+ "09h": [
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-03/s1.jpg",
+   "pauta": "O que falta na sua fazenda?",
+   "destaque": "Nossos serviços",
+   "foto": "Pexels 16903313 (foto real, liberada)"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-03/s2.jpg",
+   "pauta": "Viga metálica na reforma",
+   "destaque": "Vigas",
+   "foto": "Pexels 2464417 (foto real, liberada)"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-03/s3.jpg",
+   "pauta": "Fechamento lateral: 3 caminhos",
+   "destaque": "Barracões",
+   "foto": "Pexels 9704349 (foto real, liberada)"
+  },
+  {
+   "acao": "create_story",
+   "arquivo": "https://raw.githubusercontent.com/harmonytecnologia-netizen/Harmony-/metalize/metalize/fila/2027-01-03/s4.jpg",
+   "pauta": "Trena, esquadro e nível",
+   "destaque": "Dicas",
+   "foto": "Pexels 9729566 (foto real, liberada)"
+  }
+ ],
+ "15h": [],
+ "20h": [],
+ "obs": "Foto real do Pexels, aprovada para publicar (PC do João desligado até 08/01)."
+}
